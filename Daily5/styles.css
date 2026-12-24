@@ -114,3 +114,15 @@ h1 em { color: var(--accent); font-weight: 500; }
 .spotify-existing select { flex:1 1 240px; min-width:0; height:42px; padding:0 10px; border:1px solid var(--line); background:#fffefa; color:var(--ink); font:12px var(--sans); }
 .spotify-result-link { color:var(--accent); font-weight:700; text-decoration:underline; }
 @media (max-width:680px) { .playlist-export { display:block; } .playlist-export-actions { margin-top:16px; } .spotify-button { flex:1 1 100%; } .spotify-existing .spotify-button { flex-basis:100%; } }
+
+/* Compact homepage introduction */
+body[data-page="home"] main { padding-top: 38px; }
+body[data-page="home"] .intro-row { display: block; margin-bottom: 28px; }
+body[data-page="home"] h1 { font-size: clamp(38px, 4.8vw, 52px); line-height: 1.02; letter-spacing: -1.4px; }
+body[data-page="home"] h1 em { display: inline-block; margin-top: 5px; font-size: .58em; line-height: 1.15; letter-spacing: -.4px; }
+@media (max-width: 680px) {
+  body[data-page="home"] main { padding-top: 30px; }
+  body[data-page="home"] .intro-row { margin-bottom: 22px; }
+  body[data-page="home"] h1 { font-size: 43px; line-height: 1.02; }
+  body[data-page="home"] h1 em { font-size: .62em; }
+}
