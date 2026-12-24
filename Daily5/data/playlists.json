@@ -4,7 +4,7 @@
     {
       "date": "2026-12-24",
       "title": "Daily5 #1 — A little bit of everywhere",
-      "note": "I built this from the range in your archive: adventurous alternative music, atmospheric electronics, thoughtful instrumentals and songs that don't sit neatly in one genre. I’ve added a few new paths rather than simply repeating familiar names.",
+      "note": "Five tracks across genres and eras—from slow-burning art rock to intimate electronics and Ethiopian piano.",
       "image": {
         "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg",
         "alt": "Landscape painting by Jacob van Ruisdael, circa 1670",
@@ -24,7 +24,7 @@
           "album": "Laughing Stock",
           "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/d3/44/4ed34448-31df-5d76-5043-77c1dc257575/00042284771726.rgb.jpg/600x600bf-60.jpg",
           "artwork_alt": "Talk Talk — Laughing Stock album cover",
-          "apple_music_url": "https://music.apple.com/il/search?term=Talk%20Talk%20New%20Grass"
+          "apple_music_url": "https://music.apple.com/il/song/1444218874"
         },
         {
           "title": "Anywhere on This Road",
@@ -37,7 +37,7 @@
           "album": "The Living Road",
           "artwork_url": "https://f4.bcbits.com/img/0013567438_10.jpg",
           "artwork_alt": "Lhasa de Sela — The Living Road album cover",
-          "apple_music_url": "https://music.apple.com/il/search?term=Lhasa%20de%20Sela%20Anywhere%20on%20This%20Road"
+          "apple_music_url": "https://music.apple.com/il/song/1551593638"
         },
         {
           "title": "Mohabbat",
@@ -50,7 +50,7 @@
           "album": "Vulture Prince",
           "artwork_url": "https://f4.bcbits.com/img/0024566886_0",
           "artwork_alt": "Arooj Aftab — Vulture Prince album cover",
-          "apple_music_url": "https://music.apple.com/il/search?term=Arooj%20Aftab%20Mohabbat"
+          "apple_music_url": "https://music.apple.com/il/song/1598994872"
         },
         {
           "title": "The Homeless Wanderer",
@@ -63,7 +63,7 @@
           "album": "Éthiopiques, Vol. 21: Piano Solo",
           "artwork_url": "https://f4.bcbits.com/img/a2246515789_10.jpg",
           "artwork_alt": "Emahoy Tsege-Maryam Guebrou — Éthiopiques 21 album cover",
-          "apple_music_url": "https://music.apple.com/il/search?term=Emahoy%20Tsege%20Mariam%20Gebru%20The%20Homeless%20Wanderer"
+          "apple_music_url": "https://music.apple.com/il/song/113757286"
         },
         {
           "title": "Archangel",
@@ -76,7 +76,7 @@
           "album": "Untrue",
           "artwork_url": "https://coldcutshotwax.uk/cdn/shop/products/burial-untrue-7802834.png?v=1755330962",
           "artwork_alt": "Burial — Untrue album cover",
-          "apple_music_url": "https://music.apple.com/il/search?term=Burial%20Archangel"
+          "apple_music_url": "https://music.apple.com/il/song/893175788"
         }
       ]
     }
