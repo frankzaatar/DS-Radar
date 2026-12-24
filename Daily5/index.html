@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Five songs a day. A little discovery, every day.">
+  <title>Daily5 — Five songs, every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Daily5 home"><span class="wordmark-mark">5</span><span>daily<span class="wordmark-light">five</span></span></a>
+    <nav><a class="active" href="./">Today</a><a href="archive.html">Archive</a></nav>
+  </header>
+
+  <main>
+    <section class="intro-row">
+      <div>
+        <p class="eyebrow">A daily listening ritual</p>
+        <h1>Five songs.<br><em>One small adventure.</em></h1>
+      </div>
+      <p class="intro-copy">A fresh handful of music every day. Different eras, unexpected corners, and things worth listening to twice.</p>
+    </section>
+
+    <section id="latest-playlist" class="playlist-wrap" aria-live="polite">
+      <div class="loading-state">Finding today's five…</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>DAILY5</span><span>Made for curious ears.</span><a href="archive.html">Explore the archive ↗</a></footer>
+</body>
+</html>
