@@ -4,7 +4,7 @@
     {
       "date": "2026-12-24",
       "title": "Daily5 #1 — A little bit of everywhere",
-      "note": "Five different ways into a good listening session: spacious art-rock, wandering folk, a modern ghazal, Ethiopian piano, and shadowy UK electronics. A first edition with no fixed genre or decade.",
+      "note": "I built this from the range in your archive: adventurous alternative music, atmospheric electronics, thoughtful instrumentals and songs that don't sit neatly in one genre. I’ve added a few new paths rather than simply repeating familiar names.",
       "image": {
         "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg",
         "alt": "Landscape painting by Jacob van Ruisdael, circa 1670",
@@ -18,45 +18,60 @@
           "artist": "Talk Talk",
           "year": 1991,
           "genre": "Art rock / post-rock",
-          "why": "A slow-burning, almost weightless piece that gradually opens into something immense.",
+          "why": "Your archive has plenty of adventurous alternative music and patient, atmospheric tracks. This is one of the great slow-burners: I thought its space, detail and gradual build might really click with you.",
           "spotify_url": "https://open.spotify.com/track/3MSXyJUuFs9SZ7K5hd54nA",
-          "youtube_url": "https://www.youtube.com/results?search_query=Talk+Talk+New+Grass+official+audio"
+          "youtube_url": "https://www.youtube.com/results?search_query=Talk+Talk+New+Grass+official+audio",
+          "album": "Laughing Stock",
+          "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/d3/44/4ed34448-31df-5d76-5043-77c1dc257575/00042284771726.rgb.jpg/600x600bf-60.jpg",
+          "artwork_alt": "Talk Talk — Laughing Stock album cover"
         },
         {
           "title": "Anywhere on This Road",
           "artist": "Lhasa de Sela",
           "year": 2003,
           "genre": "Folk / world",
-          "why": "Intimate, dusky songwriting with a melody that feels as if it has travelled a long way.",
+          "why": "A different kind of left turn from the electronic and alternative music you often collect. I picked it for the emotional directness, unusual atmosphere and the way the song quietly draws you in.",
           "spotify_url": "https://open.spotify.com/track/32MoeMOabjFd92XBhrhCgM",
-          "youtube_url": "https://www.youtube.com/watch?v=KnzuUCoUIjU"
+          "youtube_url": "https://www.youtube.com/watch?v=KnzuUCoUIjU",
+          "album": "The Living Road",
+          "artwork_url": "https://f4.bcbits.com/img/0013567438_10.jpg",
+          "artwork_alt": "Lhasa de Sela — The Living Road album cover"
         },
         {
           "title": "Mohabbat",
           "artist": "Arooj Aftab",
           "year": 2021,
           "genre": "Contemporary ghazal / jazz",
-          "why": "A hypnotic, beautifully restrained vocal performance, suspended between intimacy and atmosphere.",
+          "why": "You make room in your archive for music from well outside the usual indie-rock map. This felt like a natural new discovery: understated, beautifully arranged, and full of atmosphere.",
           "spotify_url": "https://open.spotify.com/track/4lcQHckNMeUkM8jx67j28G",
-          "youtube_url": "https://www.youtube.com/watch?v=iRZ98HX1MO8"
+          "youtube_url": "https://www.youtube.com/watch?v=iRZ98HX1MO8",
+          "album": "Vulture Prince",
+          "artwork_url": "https://f4.bcbits.com/img/0024566886_0",
+          "artwork_alt": "Arooj Aftab — Vulture Prince album cover"
         },
         {
           "title": "The Homeless Wanderer",
           "artist": "Emahoy Tsege Mariam Gebru",
           "year": 1963,
           "genre": "Ethiopian piano / classical",
-          "why": "A delicate, quietly adventurous piano miniature with a distinctive Ethiopian melodic sensibility.",
+          "why": "Your playlists include instrumental detours and music with a strong sense of place. This is a tiny piano world of its own—melancholic, melodic and quietly surprising.",
           "spotify_url": "https://open.spotify.com/track/5P8UnnGI08TcPqxAD2T84C",
-          "youtube_url": "https://www.youtube.com/watch?v=nKU7iz9RYV0"
+          "youtube_url": "https://www.youtube.com/watch?v=nKU7iz9RYV0",
+          "album": "Éthiopiques, Vol. 21: Piano Solo",
+          "artwork_url": "https://f4.bcbits.com/img/a2246515789_10.jpg",
+          "artwork_alt": "Emahoy Tsege-Maryam Guebrou — Éthiopiques 21 album cover"
         },
         {
           "title": "Archangel",
           "artist": "Burial",
           "year": 2007,
           "genre": "UK garage / dubstep",
-          "why": "Ghostly vocal fragments and restless, broken rhythms: electronic music that feels strangely human.",
+          "why": "Given how often your archive moves between electronic music, leftfield pop and darker textures, I couldn't leave out Burial. This track turns fragmented voices and broken beats into something strangely intimate.",
           "spotify_url": "https://open.spotify.com/track/55gnBQAhU5rGzLsXTAx2MM",
-          "youtube_url": "https://www.youtube.com/results?search_query=Burial+Archangel+official+audio"
+          "youtube_url": "https://www.youtube.com/results?search_query=Burial+Archangel+official+audio",
+          "album": "Untrue",
+          "artwork_url": "https://coldcutshotwax.uk/cdn/shop/products/burial-untrue-7802834.png?v=1755330962",
+          "artwork_alt": "Burial — Untrue album cover"
         }
       ]
     }
