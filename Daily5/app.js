@@ -178,6 +178,7 @@ function setupSpotifyPlaylistActions(playlist) {
   if(!spotifyConfigured()) setSpotifyStatus("One-time setup needed: add your Spotify Client ID to app.js, then connect your account.");
   else if(localStorage.getItem("daily5_spotify_refresh_token")) setSpotifyStatus("Spotify is connected in this browser. Choose either action below.");
   create.addEventListener("click",async()=>{
+    sessionStorage.setItem("daily5_spotify_pending_action","create");
     create.disabled=true;
     try {
       setSpotifyStatus("Creating your new Spotify playlist…");
@@ -187,16 +188,17 @@ function setupSpotifyPlaylistActions(playlist) {
       setSpotifyStatus("Done — today's five songs are in your new public playlist.");
       if(made.external_urls?.spotify){const link=document.createElement("a");link.href=made.external_urls.spotify;link.target="_blank";link.rel="noopener noreferrer";link.className="spotify-result-link";link.textContent="Open playlist in Spotify ↗";document.getElementById("spotify-status").append(" ",link);}
     } catch(error) { setSpotifyStatus(error.message,true); }
-    finally { create.disabled=false; }
+    finally { create.disabled=false; sessionStorage.removeItem("daily5_spotify_pending_action"); }
   });
   add.addEventListener("click",async()=>{
+    sessionStorage.setItem("daily5_spotify_pending_action","add");
     add.disabled=true; panel.hidden=false; select.innerHTML="<option value=''>Loading your playlists…</option>";
     try {
       const playlists=await getSpotifyPlaylists();
       select.innerHTML=playlists.length?"<option value=''>Select a playlist…</option>"+playlists.map(p=>'<option value="'+escapeHTML(p.id)+'">'+escapeHTML(p.name)+'</option>').join(""):"<option value=''>No editable playlists found</option>";
       setSpotifyStatus("Choose one of your playlists below. Its visibility setting will remain unchanged.");
     } catch(error) { select.innerHTML="<option value=''>Could not load playlists</option>"; setSpotifyStatus(error.message,true); }
-    finally { add.disabled=false; }
+    finally { add.disabled=false; sessionStorage.removeItem("daily5_spotify_pending_action"); }
   });
   confirm.addEventListener("click",async()=>{
     if(!select.value){setSpotifyStatus("Please choose a playlist first.",true);return;}
@@ -219,6 +221,9 @@ async function initHome() {
     if (selected) {
       await handleSpotifyCallback();
       setupSpotifyPlaylistActions(selected);
+      const pendingAction = sessionStorage.getItem("daily5_spotify_pending_action");
+      if (pendingAction === "create") document.getElementById("spotify-create")?.click();
+      if (pendingAction === "add") document.getElementById("spotify-add")?.click();
     }
   } catch (error) {
     root.innerHTML = renderEmpty();
