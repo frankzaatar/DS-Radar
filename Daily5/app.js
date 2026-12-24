@@ -95,7 +95,7 @@ async function loadData() {
 
 function spotifyRedirectUri() { return window.location.origin + window.location.pathname; }
 function spotifyConfigured() { return SPOTIFY_CLIENT_ID && SPOTIFY_CLIENT_ID !== "PASTE_SPOTIFY_CLIENT_ID_HERE"; }
-function base64Url(bytes) { return btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\\+/g,"-").replace(/\\//g,"_").replace(/=+$/g,""); }
+function base64Url(bytes) { return btoa(String.fromCharCode(...new Uint8Array(bytes))).split("+").join("-").split("/").join("_").replace(/=+$/g,""); }
 function randomVerifier(length=64) {
   const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~";
   const bytes=crypto.getRandomValues(new Uint8Array(length));
@@ -151,7 +151,7 @@ async function spotifyApi(path,options={}) {
   return data;
 }
 function spotifyTrackUris(playlist) {
-  return (playlist.tracks||[]).map(track=>{const match=(track.spotify_url||"").match(/open\\.spotify\\.com\\/track\\/([A-Za-z0-9]+)/);return match?"spotify:track:"+match[1]:null;}).filter(Boolean);
+  return (playlist.tracks||[]).map(track=>{ try { const url=new URL(track.spotify_url); const parts=url.pathname.split("/"); return url.hostname==="open.spotify.com" && parts[1]==="track" && parts[2] ? "spotify:track:"+parts[2] : null; } catch { return null; } }).filter(Boolean);
 }
 function setSpotifyStatus(message,isError=false) {
   const status=document.getElementById("spotify-status");
