@@ -73,7 +73,11 @@ async function initHome() {
   const root = document.getElementById("latest-playlist");
   try {
     const items = await loadData();
-    root.innerHTML = items.length ? renderPlaylist(items[0]) : renderEmpty();
+    const requestedDate = new URLSearchParams(window.location.search).get("date");
+    const selected = requestedDate ? items.find(item => item.date === requestedDate) : items[0];
+    root.innerHTML = selected
+      ? (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") + renderPlaylist(selected)
+      : renderEmpty();
   } catch {
     root.innerHTML = renderEmpty();
   }
