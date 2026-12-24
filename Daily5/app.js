@@ -222,7 +222,7 @@ async function initHome() {
       let callbackError = "";
       try { await handleSpotifyCallback(); } catch (error) { callbackError = error.message; }
       setupSpotifyPlaylistActions(selected);
-      if (callbackError) setSpotifyStatus(callbackError, true);
+      if (callbackError) { setSpotifyStatus(callbackError, true); sessionStorage.removeItem("daily5_spotify_pending_action"); }
       const pendingAction = sessionStorage.getItem("daily5_spotify_pending_action");
       if (pendingAction === "create") document.getElementById("spotify-create")?.click();
       if (pendingAction === "add") document.getElementById("spotify-add")?.click();
