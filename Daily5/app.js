@@ -1,4 +1,6 @@
 const DATA_URL = "data/playlists.json";
+const SPOTIFY_CLIENT_ID = "PASTE_SPOTIFY_CLIENT_ID_HERE";
+const SPOTIFY_SCOPES = ["playlist-read-private","playlist-read-collaborative","playlist-modify-public","playlist-modify-private"].join(" ");
 const FALLBACK_IMAGE = "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg";
 
 const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, ch => ({
@@ -56,6 +58,22 @@ function renderPlaylist(item) {
       <p class="playlist-note">${escapeHTML(item.note || "Five songs selected for a little daily discovery.")}</p>
     </div>
     <ol class="track-list">${tracks.map(renderTrack).join("")}</ol>
+    <section class="playlist-export" aria-label="Create or update a Spotify playlist">
+      <div class="playlist-export-copy">
+        <p class="eyebrow">Take the music with you</p>
+        <h3>Today's five, on Spotify.</h3>
+        <p id="spotify-status" class="spotify-status">Connect your Spotify account to create a playlist or add these songs to one you already have.</p>
+      </div>
+      <div class="playlist-export-actions">
+        <button class="spotify-button" id="spotify-create" type="button">Create new playlist</button>
+        <button class="spotify-button spotify-button-secondary" id="spotify-add" type="button">Add to existing playlist</button>
+      </div>
+      <div id="spotify-existing" class="spotify-existing" hidden>
+        <label for="spotify-playlist-select">Choose a playlist</label>
+        <select id="spotify-playlist-select"><option value="">Loading your playlists…</option></select>
+        <button class="spotify-button" id="spotify-add-confirm" type="button">Add today's five songs</button>
+      </div>
+    </section>
   </article>`;
 }
 
@@ -74,6 +92,121 @@ async function loadData() {
   return sortedPlaylists(Array.isArray(data.playlists) ? data.playlists : []);
 }
 
+
+function spotifyRedirectUri() { return window.location.origin + window.location.pathname; }
+function spotifyConfigured() { return SPOTIFY_CLIENT_ID && SPOTIFY_CLIENT_ID !== "PASTE_SPOTIFY_CLIENT_ID_HERE"; }
+function base64Url(bytes) { return btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\\+/g,"-").replace(/\\//g,"_").replace(/=+$/g,""); }
+function randomVerifier(length=64) {
+  const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~";
+  const bytes=crypto.getRandomValues(new Uint8Array(length));
+  return Array.from(bytes,b=>chars[b%chars.length]).join("");
+}
+async function spotifyLogin() {
+  if(!spotifyConfigured()) throw new Error("Spotify setup isn't finished yet. Add your Spotify Client ID in app.js first.");
+  const verifier=randomVerifier();
+  const challenge=base64Url(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(verifier)));
+  const state=randomVerifier(32);
+  sessionStorage.setItem("daily5_spotify_verifier",verifier);
+  sessionStorage.setItem("daily5_spotify_state",state);
+  const params=new URLSearchParams({client_id:SPOTIFY_CLIENT_ID,response_type:"code",redirect_uri:spotifyRedirectUri(),code_challenge_method:"S256",code_challenge:challenge,state,scope:SPOTIFY_SCOPES});
+  window.location.href="https://accounts.spotify.com/authorize?"+params.toString();
+}
+async function spotifyTokenRequest(params) {
+  const response=await fetch("https://accounts.spotify.com/api/token",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(params)});
+  const data=await response.json();
+  if(!response.ok) throw new Error(data.error_description||data.error||"Spotify sign-in failed.");
+  return data;
+}
+async function handleSpotifyCallback() {
+  const query=new URLSearchParams(window.location.search), code=query.get("code"), error=query.get("error");
+  if(!code&&!error) return;
+  const savedState=sessionStorage.getItem("daily5_spotify_state"), state=query.get("state"), verifier=sessionStorage.getItem("daily5_spotify_verifier");
+  const date=query.get("date");
+  history.replaceState({},document.title,window.location.pathname+(date?"?date="+encodeURIComponent(date):""));
+  sessionStorage.removeItem("daily5_spotify_state"); sessionStorage.removeItem("daily5_spotify_verifier");
+  if(error) throw new Error("Spotify authorization was cancelled.");
+  if(!savedState||state!==savedState||!verifier) throw new Error("Spotify sign-in could not be verified. Please try again.");
+  const token=await spotifyTokenRequest({grant_type:"authorization_code",code,redirect_uri:spotifyRedirectUri(),client_id:SPOTIFY_CLIENT_ID,code_verifier:verifier});
+  localStorage.setItem("daily5_spotify_refresh_token",token.refresh_token||"");
+  localStorage.setItem("daily5_spotify_refresh_expiry",String(Date.now()+token.expires_in*1000));
+  window.daily5SpotifyAccessToken=token.access_token;
+}
+async function spotifyAccessToken() {
+  const expiry=Number(localStorage.getItem("daily5_spotify_refresh_expiry")||0);
+  if(window.daily5SpotifyAccessToken&&expiry>Date.now()+60000) return window.daily5SpotifyAccessToken;
+  const refreshToken=localStorage.getItem("daily5_spotify_refresh_token");
+  if(!refreshToken) { await spotifyLogin(); return null; }
+  const token=await spotifyTokenRequest({grant_type:"refresh_token",refresh_token:refreshToken,client_id:SPOTIFY_CLIENT_ID});
+  if(token.refresh_token) localStorage.setItem("daily5_spotify_refresh_token",token.refresh_token);
+  localStorage.setItem("daily5_spotify_refresh_expiry",String(Date.now()+token.expires_in*1000));
+  window.daily5SpotifyAccessToken=token.access_token;
+  return token.access_token;
+}
+async function spotifyApi(path,options={}) {
+  const token=await spotifyAccessToken(); if(!token) return null;
+  const response=await fetch("https://api.spotify.com/v1"+path,{...options,headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",...(options.headers||{})}});
+  const data=response.status===204?{}:await response.json().catch(()=>({}));
+  if(response.status===401) { window.daily5SpotifyAccessToken=null; localStorage.removeItem("daily5_spotify_refresh_token"); throw new Error("Spotify connection expired. Please connect again."); }
+  if(!response.ok) throw new Error(data.error?.message||"Spotify request failed ("+response.status+").");
+  return data;
+}
+function spotifyTrackUris(playlist) {
+  return (playlist.tracks||[]).map(track=>{const match=(track.spotify_url||"").match(/open\\.spotify\\.com\\/track\\/([A-Za-z0-9]+)/);return match?"spotify:track:"+match[1]:null;}).filter(Boolean);
+}
+function setSpotifyStatus(message,isError=false) {
+  const status=document.getElementById("spotify-status");
+  if(status){status.textContent=message;status.classList.toggle("is-error",isError);}
+}
+async function getSpotifyPlaylists() {
+  const profile=await spotifyApi("/me"); if(!profile) return [];
+  let url="/me/playlists?limit=50"; const playlists=[];
+  while(url) {
+    const page=await spotifyApi(url.replace("https://api.spotify.com/v1",""));
+    if(!page) break;
+    playlists.push(...(page.items||[]).filter(item=>item.owner?.id===profile.id||item.collaborative));
+    url=page.next||"";
+  }
+  return playlists;
+}
+async function addTracksToSpotifyPlaylist(id,uris) {
+  if(!uris.length) throw new Error("No Spotify track links were found in today's playlist.");
+  await spotifyApi("/playlists/"+encodeURIComponent(id)+"/items",{method:"POST",body:JSON.stringify({uris})});
+}
+function setupSpotifyPlaylistActions(playlist) {
+  const create=document.getElementById("spotify-create"), add=document.getElementById("spotify-add"), panel=document.getElementById("spotify-existing"), select=document.getElementById("spotify-playlist-select"), confirm=document.getElementById("spotify-add-confirm");
+  if(!create||!add||!panel||!select||!confirm) return;
+  if(!spotifyConfigured()) setSpotifyStatus("One-time setup needed: add your Spotify Client ID to app.js, then connect your account.");
+  else if(localStorage.getItem("daily5_spotify_refresh_token")) setSpotifyStatus("Spotify is connected in this browser. Choose either action below.");
+  create.addEventListener("click",async()=>{
+    create.disabled=true;
+    try {
+      setSpotifyStatus("Creating your new Spotify playlist…");
+      const made=await spotifyApi("/me/playlists",{method:"POST",body:JSON.stringify({name:"Daily5 — "+prettyDate(playlist.date),description:"Five songs selected for you by Daily5.",public:true})});
+      if(!made) return;
+      await addTracksToSpotifyPlaylist(made.id,spotifyTrackUris(playlist));
+      setSpotifyStatus("Done — today's five songs are in your new public playlist.");
+      if(made.external_urls?.spotify){const link=document.createElement("a");link.href=made.external_urls.spotify;link.target="_blank";link.rel="noopener noreferrer";link.className="spotify-result-link";link.textContent="Open playlist in Spotify ↗";document.getElementById("spotify-status").append(" ",link);}
+    } catch(error) { setSpotifyStatus(error.message,true); }
+    finally { create.disabled=false; }
+  });
+  add.addEventListener("click",async()=>{
+    add.disabled=true; panel.hidden=false; select.innerHTML="<option value=''>Loading your playlists…</option>";
+    try {
+      const playlists=await getSpotifyPlaylists();
+      select.innerHTML=playlists.length?"<option value=''>Select a playlist…</option>"+playlists.map(p=>'<option value="'+escapeHTML(p.id)+'">'+escapeHTML(p.name)+'</option>').join(""):"<option value=''>No editable playlists found</option>";
+      setSpotifyStatus("Choose one of your playlists below. Its visibility setting will remain unchanged.");
+    } catch(error) { select.innerHTML="<option value=''>Could not load playlists</option>"; setSpotifyStatus(error.message,true); }
+    finally { add.disabled=false; }
+  });
+  confirm.addEventListener("click",async()=>{
+    if(!select.value){setSpotifyStatus("Please choose a playlist first.",true);return;}
+    confirm.disabled=true;
+    try { await addTracksToSpotifyPlaylist(select.value,spotifyTrackUris(playlist)); setSpotifyStatus("Done — today's five songs have been added to your selected playlist."); panel.hidden=true; }
+    catch(error){setSpotifyStatus(error.message,true);}
+    finally{confirm.disabled=false;}
+  });
+}
+
 async function initHome() {
   const root = document.getElementById("latest-playlist");
   try {
@@ -83,7 +216,11 @@ async function initHome() {
     root.innerHTML = selected
       ? (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") + renderPlaylist(selected)
       : renderEmpty();
-  } catch {
+    if (selected) {
+      await handleSpotifyCallback();
+      setupSpotifyPlaylistActions(selected);
+    }
+  } catch (error) {
     root.innerHTML = renderEmpty();
   }
 }
