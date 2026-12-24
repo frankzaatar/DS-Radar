@@ -45,8 +45,8 @@ h1 em { color: var(--accent); font-weight: 500; }
 .track-why { margin: 8px 0 0; max-width: 600px; color: #77776e; font-size: 13px; line-height: 1.65; }
 .track-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
 .track-tag { padding: 4px 8px; border-radius: 2px; background: var(--soft); color: #777469; font-size: 10px; }
-.track-links { grid-column: 3; display: flex; flex-wrap: wrap; gap: 8px; margin-top: -2px; }
-.listen-link { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; height: 34px; padding: 0 10px; border: 1px solid var(--line); border-radius: 2px; color: var(--muted); text-decoration: none; font-size: 10px; font-weight: 700; transition: .2s; }
+.track-links { grid-column: 3; display: flex; flex-wrap: wrap; gap: 6px; margin-top: -2px; }
+.listen-link { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 27px; padding: 0 7px; border: 1px solid var(--line); border-radius: 2px; color: var(--muted); text-decoration: none; font-size: 9px; font-weight: 700; letter-spacing: .2px; transition: .2s; }
 .listen-link:hover { border-color: var(--accent); color: var(--accent); }
 .empty-state { padding: 62px 30px; border: 1px dashed #cbc6b9; text-align: center; }
 .empty-symbol { color: var(--accent); font: 50px var(--serif); }
