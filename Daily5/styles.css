@@ -87,3 +87,7 @@ h1 em { color: var(--accent); font-weight: 500; }
   .archive-toolbar { align-items: start; flex-direction: column; }
   .site-footer { padding: 22px 21px 28px; flex-wrap: wrap; }
 }
+
+.archive-back { margin: 0 0 20px; font-size: 12px; }
+.archive-back a { color: var(--accent); text-decoration: none; }
+.archive-back a:hover { text-decoration: underline; }
