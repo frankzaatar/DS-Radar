@@ -25,11 +25,15 @@ function renderTrack(track, index) {
   if (track.spotify_url) links.push(`<a class="listen-link" href="${escapeHTML(track.spotify_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">SPOTIFY ↗</a>`);
   if (track.youtube_url) links.push(`<a class="listen-link" href="${escapeHTML(track.youtube_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on YouTube">YOUTUBE ↗</a>`);
   const tags = [track.year, track.genre].filter(Boolean).map(tag => `<span class="track-tag">${escapeHTML(tag)}</span>`).join("");
+  const artwork = track.artwork_url
+    ? `<img class="track-artwork" src="${escapeHTML(track.artwork_url)}" alt="${escapeHTML(track.artwork_alt || (track.album ? track.album + " album cover" : "Album artwork"))}" loading="lazy" onerror="this.style.visibility='hidden'">`
+    : `<span class="track-artwork track-artwork-placeholder" aria-hidden="true">♪</span>`;
   return `<li class="track">
     <span class="track-number">${String(index + 1).padStart(2, "0")}</span>
-    <div>
+    ${artwork}
+    <div class="track-info">
       <p class="track-title">${escapeHTML(track.title || "Untitled")}</p>
-      <p class="track-artist">${escapeHTML(track.artist || "Unknown artist")}</p>
+      <p class="track-artist">${escapeHTML(track.artist || "Unknown artist")}${track.album ? " · " + escapeHTML(track.album) : ""}</p>
       ${track.why ? `<p class="track-why">${escapeHTML(track.why)}</p>` : ""}
       ${tags ? `<div class="track-tags">${tags}</div>` : ""}
     </div>
