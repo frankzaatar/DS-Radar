@@ -1,5 +1,5 @@
 const DATA_URL = "data/playlists.json";
-const SPOTIFY_CLIENT_ID = "PASTE_SPOTIFY_CLIENT_ID_HERE";
+const SPOTIFY_CLIENT_ID = "ddbbbc2a421e4b34b02e531baa925db1";
 const SPOTIFY_SCOPES = ["playlist-read-private","playlist-read-collaborative","playlist-modify-public","playlist-modify-private"].join(" ");
 const FALLBACK_IMAGE = "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg";
 
