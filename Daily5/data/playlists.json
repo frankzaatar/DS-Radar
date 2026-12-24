@@ -1,4 +1,64 @@
 {
   "version": 1,
-  "playlists": []
+  "playlists": [
+    {
+      "date": "2026-12-24",
+      "title": "Daily5 #1 — A little bit of everywhere",
+      "note": "Five different ways into a good listening session: spacious art-rock, wandering folk, a modern ghazal, Ethiopian piano, and shadowy UK electronics. A first edition with no fixed genre or decade.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg",
+        "alt": "Landscape painting by Jacob van Ruisdael, circa 1670",
+        "credit": "Jacob van Ruisdael, Landscape, c. 1670 — National Gallery of Art",
+        "license": "CC0 1.0 Public Domain Dedication",
+        "source": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg"
+      },
+      "tracks": [
+        {
+          "title": "New Grass",
+          "artist": "Talk Talk",
+          "year": 1991,
+          "genre": "Art rock / post-rock",
+          "why": "A slow-burning, almost weightless piece that gradually opens into something immense.",
+          "spotify_url": "https://open.spotify.com/track/3MSXyJUuFs9SZ7K5hd54nA",
+          "youtube_url": "https://www.youtube.com/results?search_query=Talk+Talk+New+Grass+official+audio"
+        },
+        {
+          "title": "Anywhere on This Road",
+          "artist": "Lhasa de Sela",
+          "year": 2003,
+          "genre": "Folk / world",
+          "why": "Intimate, dusky songwriting with a melody that feels as if it has travelled a long way.",
+          "spotify_url": "https://open.spotify.com/track/32MoeMOabjFd92XBhrhCgM",
+          "youtube_url": "https://www.youtube.com/watch?v=KnzuUCoUIjU"
+        },
+        {
+          "title": "Mohabbat",
+          "artist": "Arooj Aftab",
+          "year": 2021,
+          "genre": "Contemporary ghazal / jazz",
+          "why": "A hypnotic, beautifully restrained vocal performance, suspended between intimacy and atmosphere.",
+          "spotify_url": "https://open.spotify.com/track/4lcQHckNMeUkM8jx67j28G",
+          "youtube_url": "https://www.youtube.com/watch?v=iRZ98HX1MO8"
+        },
+        {
+          "title": "The Homeless Wanderer",
+          "artist": "Emahoy Tsege Mariam Gebru",
+          "year": 1963,
+          "genre": "Ethiopian piano / classical",
+          "why": "A delicate, quietly adventurous piano miniature with a distinctive Ethiopian melodic sensibility.",
+          "spotify_url": "https://open.spotify.com/track/5P8UnnGI08TcPqxAD2T84C",
+          "youtube_url": "https://www.youtube.com/watch?v=nKU7iz9RYV0"
+        },
+        {
+          "title": "Archangel",
+          "artist": "Burial",
+          "year": 2007,
+          "genre": "UK garage / dubstep",
+          "why": "Ghostly vocal fragments and restless, broken rhythms: electronic music that feels strangely human.",
+          "spotify_url": "https://open.spotify.com/track/55gnBQAhU5rGzLsXTAx2MM",
+          "youtube_url": "https://www.youtube.com/results?search_query=Burial+Archangel+official+audio"
+        }
+      ]
+    }
+  ]
 }
