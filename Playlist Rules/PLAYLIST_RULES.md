@@ -1,0 +1,61 @@
+# Playlist & Music Discovery Rules
+
+This document is the canonical ruleset for any AI, agent, script, or person creating music recommendations or playlists for the user. Read it together with `Personal Archive/playlist-archive.json` before making recommendations. Do not rely on chat history when these files are available.
+
+## 1. Source of truth
+
+- The personal archive at `Personal Archive/playlist-archive.json` is the source of truth for the user's historical playlists and listening selections.
+- Treat it as a taste reference, not a complete or restrictive definition of the user's taste.
+- Preserve the original archive data and provenance. Never rewrite, clean, normalize, delete, or otherwise modify the source archive as part of recommendation work.
+- The website's own playlist history is separate: `Daily5/data/playlists.json`. Do not confuse it with the personal archive and do not merge the two.
+- If the archive or this rules file cannot be accessed, do not pretend to have analyzed them. State the limitation and do not invent archive-derived conclusions.
+
+## 2. Which archive material counts
+
+Use only the user's own selections from these show series:
+1. הקונכיה — 50%
+2. ספיישלים — 25%
+3. פרויקט הניינטיז — 25%
+
+Exclude the following completely from taste profiling:
+- inDbox
+- אתם
+- Guest playlists / selections that are not the user's own.
+
+Normalize each series' contribution before applying the 50/25/25 weighting, so different archive sizes do not distort the intended balance.
+
+For artist affinity, calculate the percentage of distinct playlists/episodes in each series that contain the artist, then apply the series weights. Multiple tracks by the same artist in one episode count as one playlist appearance, not several.
+
+## 3. Interpret the user's taste carefully
+
+- The user's taste is broad and eclectic. Preserve breadth across genres, decades, countries, languages, scenes, and levels of popularity.
+- Relevant areas include (but are not limited to) electronic music, alternative, indie, rock, pop, hip-hop, experimental music, and Israeli music.
+- Do not let the top 10 most frequent artists dominate recommendations.
+- Artist frequency is a signal of affinity, not a hard ranking or an instruction to recommend the same artists repeatedly. Apply diminishing returns to very frequent artists.
+- One-off selections matter: an unusual single appearance may reveal an important interest and should not be discarded as noise.
+- Interpret ספיישלים in their editorial context. Distinguish genuine musical taste from a one-time subject, tribute, theme, or editorial requirement.
+- Do not assume that absence from the archive means dislike. Use the archive to discover affinities and useful connections, while remaining open to unexpected discoveries.
+- Avoid recommending exact tracks already present in the personal archive or Daily5 history when practical. Do not impose a blanket ban on an artist simply because that artist appears in the archive.
+
+## 4. Daily5 playlist format and curation
+
+For each Daily5 edition:
+- Select exactly five tracks.
+- Build a genuinely mixed bag: varied genres and eras, with both older discoveries and contemporary music. Do not force a single genre, mood, country, or decade.
+- At least one of the five tracks must have been originally released within the 12 months immediately preceding the playlist date.
+- Verify the original release date for that recent track. A reissue, remaster, anniversary edition, or newly uploaded video does not count as a recent release.
+- If a suitable recent track is not immediately apparent, research further. Never quietly waive the recent-release requirement.
+- Avoid repeating tracks from previous Daily5 editions.
+- Choose tracks that are interesting and beautiful in their own right, not merely statistically similar to the archive.
+- For every track, write a short, specific explanation of why it might appeal to this user, grounded in musical qualities or relevant taste connections. Avoid generic promotional language and do not claim certainty about subjective taste.
+- Verify the artist, exact track identity, original release year/date, and listening links.
+- Include direct, working Spotify, YouTube, and Apple Music links for every track when available. Check the correct track and storefront; do not invent IDs or substitute an unrelated recording.
+- Include a suitable public-domain artwork image for the playlist. Verify the artwork's source and license and record the source/credit/license.
+
+## 5. Publishing and file boundaries
+
+- Publish Daily5 editions only in `Daily5/data/playlists.json` (and any other explicitly designated Daily5 website files when needed).
+- Keep the personal archive unchanged.
+- Do not change unrelated files or projects.
+- Do not claim that a playlist was published unless the GitHub write succeeded and was confirmed.
+- If a required track detail, link, release date, artwork license, or source file cannot be verified, be transparent; do not fabricate it.
