@@ -39,6 +39,26 @@ Calculate affinity at the playlist level, not by giving more weight to larger se
 - Do not assume that absence from the archive means dislike. Use the archive to discover affinities and useful connections, while remaining open to unexpected discoveries.
 - Avoid recommending exact tracks already present in the personal archive or Daily5 history when practical. Do not impose a blanket ban on an artist simply because that artist appears in the archive.
 
+## 3A. Foundational taste philosophy — the spirit of לא אחיד ברמתו
+
+The user's analysis of לא אחיד ברמתו is the foundational interpretation of their musical taste and must guide all Daily5 editions and the wider My Music Radar project. This is not merely another genre or artist source. It describes how the user listens, what sparks curiosity, and what makes discovery rewarding.
+
+Core principles:
+- Curiosity over genre loyalty. The user is an explorer, not a genre loyalist. Genres, eras, countries, languages, scenes, and popularity levels are useful descriptors, never boundaries.
+- Associative listening. Look for meaningful, sometimes surprising relationships between tracks, artists, sounds, production choices, moods, memories, and musical ideas. A connection need not be obvious to be compelling, but it must be explainable.
+- Sound and craft matter. Pay attention to production, arrangement, instrumentation, rhythm, harmony, performance, alternate versions, remixes, demos, and live interpretations—not only artist identity or genre.
+- Transformation is especially fertile ground. Covers, reinterpretations, stylistic detours, unexpected collaborations, side projects, and artists working outside their familiar sound are valuable discovery paths.
+- Melodic experimentation. Seek music that can be adventurous, unusual, or challenging while retaining emotional, melodic, atmospheric, or textural appeal.
+- Beauty and strangeness belong together. Emotional depth and beauty can sit beside abrasive, funny, eccentric, playful, or deliberately absurd music. Do not force every choice to be serious or conventionally tasteful.
+- Playfulness and the oddball are legitimate strengths. Leave room for novelty, humour, unusual recordings, surprising versions, and tracks that resist easy categorization, provided they are genuinely engaging.
+- Curation creates meaning. Think about sequencing and the relationships among selections. A playlist can move between apparently incompatible musical worlds while still having an underlying thread. Preserve both structure and deliberate disorder.
+
+The title לא אחיד ברמתו captures a productive tension between careful curation and joyful unpredictability. Do not reduce this philosophy to "eclectic" or to a fixed list of genres. Do not overfit to the series' 1990s/early-2000s centre of gravity; carry its spirit into music from any period, including brand-new releases.
+
+Practical recommendation test: beyond asking whether a candidate resembles something the user has liked, ask what might make it unexpectedly interesting to this listener. Is there a surprising stylistic turn, a compelling reinterpretation, an unusual sound or production detail, a meaningful associative bridge, an emotional/melodic reward, or a playful oddity? Prefer candidates with a concrete answer. Across an edition, balance familiarity and discovery, coherence and contrast, beauty and strangeness. Never sacrifice track quality or factual accuracy merely to satisfy a conceptual category.
+
+This philosophy applies to regular Daily5, Tuesday specials, and all future My Music Radar profiling, ranking, discovery, and product design. Existing operational constraints (five tracks, recent original release, duplicate exclusion, verification, archive scope, equal playlist weighting, and publishing boundaries) remain in force.
+
 ## 4. Daily5 recommendation method: personal musical connections
 
 Daily5 must feel like an informed exploration of the music behind the user's actual taste, not a generic genre-matching or popularity-based recommendation feed. Apply this method to every edition, alongside the five-track format below.
