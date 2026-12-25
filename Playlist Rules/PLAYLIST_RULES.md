@@ -37,7 +37,22 @@ For artist affinity, calculate the percentage of distinct playlists/episodes in 
 - Do not assume that absence from the archive means dislike. Use the archive to discover affinities and useful connections, while remaining open to unexpected discoveries.
 - Avoid recommending exact tracks already present in the personal archive or Daily5 history when practical. Do not impose a blanket ban on an artist simply because that artist appears in the archive.
 
-## 4. Daily5 playlist format and curation
+## 4. Daily5 recommendation method: personal musical connections
+
+Daily5 must feel like an informed exploration of the music behind the user's actual taste, not a generic genre-matching or popularity-based recommendation feed. Apply this method to every edition, alongside the five-track format below.
+
+- Start from concrete evidence in the personal archive: specific tracks, artists, unusual one-off selections, recurring musical qualities, eras, scenes, and the weighted show-series context. Do not reduce the profile to a list of the most frequent artists or broad genre labels.
+- Research musical relationships that can lead to genuinely new listening. Look beyond the headline artist to band members and their earlier/later bands, solo work, side projects, collaborations, production and remix credits, songwriting, labels, recurring musicians, local scenes, and musical lineages.
+- When a track or artist in the archive provides a promising starting point, ask: who made this music, what else have those people made, who did they work with, and what scenes or labels connect them? A member's later or earlier project can be as relevant as the band's best-known work.
+- Explore connections at several levels: (1) direct personnel links such as members, collaborators, producers, writers, and remixers; (2) scene, label, influence, and stylistic-lineage links; and (3) adjacent discoveries that share a specific musical quality without a direct personnel connection.
+- Use the archive as a launchpad, not a cage. Recommendations should often be unfamiliar to the user and should not simply recycle artists or tracks already prominent in the archive. Do not assume a connected project is automatically a good recommendation: listen/research the actual candidate track and explain why that particular music is compelling.
+- Preserve breadth and surprise. Across five tracks, aim for a varied combination of meaningful connections, adjacent discoveries, and at least occasional left-field finds with a clear musical rationale. Do not force all five tracks into one lineage, genre, era, or mood, and do not apply a rigid quota if it would weaken the edition.
+- For every proposed connection, verify the relationship with reliable sources such as official artist/label biographies, release credits, liner notes, label catalogues, interviews, or reputable music databases/publications. Do not infer band membership, production, songwriting, or influence from name similarity or unsourced claims. If a relationship cannot be verified, do not present it as fact.
+- Keep a lightweight internal discovery trail for each candidate: the archive starting point or musical clue, the verified relationship/adjacency, and why the selected track itself is worth hearing. The published explanation should communicate the most interesting specific reason naturally, without turning into a research report.
+- Do not make every explanation say "because you like X". Vary the language and focus on the musical bridge: a shared musician, a production signature, a label/scene, an unusual rhythmic or harmonic quality, a related period, or a surprising contrast.
+- A recommendation may be outside the user's established territory, but it must have a concrete musical reason for being included. Avoid generic statements such as "you like experimental music" or "this is similar to your taste" without identifying what connects it.
+
+## 5. Daily5 playlist format and curation
 
 For each Daily5 edition:
 - Select exactly five tracks.
