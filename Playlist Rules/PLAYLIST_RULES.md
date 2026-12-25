@@ -52,11 +52,26 @@ Daily5 must feel like an informed exploration of the music behind the user's act
 - Do not make every explanation say "because you like X". Vary the language and focus on the musical bridge: a shared musician, a production signature, a label/scene, an unusual rhythmic or harmonic quality, a related period, or a surprising contrast.
 - A recommendation may be outside the user's established territory, but it must have a concrete musical reason for being included. Avoid generic statements such as "you like experimental music" or "this is similar to your taste" without identifying what connects it.
 
-## 5. Daily5 playlist format and curation
+## 5. Tuesday Specials — Gafrurim
+
+Every Tuesday, Daily5 is a themed special edition inspired by the user's former radio mixtape series גפרורים. This is a standing weekly editorial format, not an occasional theme chosen at random.
+
+- Choose one clear, interesting theme for the entire five-track edition. The theme may be broad or highly specific: a genre (jazz, metal), musicals or film scores, languages, a subject (space, aliens), or a precise musical idea (for example, contemporary songs that incorporate or reinterpret classical music).
+- Treat the theme as a creative curatorial prompt. It should create a meaningful thread across all five tracks, not merely be a label that loosely fits unrelated songs.
+- Explore different angles within the theme. A jazz special, for example, need not be five obvious standards; a space theme can include unexpected musical interpretations; a language theme can cross countries, eras, and genres. Avoid the most predictable choices when more interesting discoveries exist.
+- Preserve the project's discovery principles within the theme: research musical connections, follow artists and collaborators, seek independent and hard-to-find recordings, and include unfamiliar but compelling music.
+- The Tuesday edition is intentionally more cohesive than the regular Daily5 mix. The normal requirement for a broad mixed bag of genres and eras is relaxed for Tuesday: thematic coherence takes priority, while variety within the theme remains desirable.
+- Keep the five tracks musically engaging as individual selections. Do not include a weak track merely because it technically fits the theme; prefer a precise, surprising, or illuminating fit.
+- At least one track must still meet the regular requirement of an original release within the preceding 12 months. Find a genuinely recent track that fits the theme; a reissue or new upload does not qualify.
+- Give the edition a clear theme title and a short introduction explaining the curatorial idea. Each track's explanation should say how it fits the theme and, where useful, why this particular recording is an interesting choice.
+- Themes should vary from week to week. Do not repeat a theme or recycle the same obvious angle too soon. Keep a lightweight record of previous Tuesday themes by checking the complete Daily5 history before choosing the next one.
+- The user has described the concept and examples of גפרורים, but its mixtape tracklists are not yet in the personal archive. Do not claim to have analyzed those mixtapes or use nonexistent tracklists as taste evidence. When they are eventually added to the archive, incorporate them according to their actual metadata and provenance.
+
+## 6. Daily5 playlist format and curation
 
 For each Daily5 edition:
 - Select exactly five tracks.
-- Build a genuinely mixed bag: varied genres and eras, with both older discoveries and contemporary music. Do not force a single genre, mood, country, or decade.
+- On Monday, Wednesday, Thursday, Friday, Saturday, and Sunday, build a genuinely mixed bag: varied genres and eras, with both older discoveries and contemporary music. Do not force a single genre, mood, country, or decade. Tuesday is the dedicated Gafrurim Specials day and follows the themed-edition rules in Section 5 instead.
 - At least one of the five tracks must have been originally released within the 12 months immediately preceding the playlist date.
 - Verify the original release date for that recent track. A reissue, remaster, anniversary edition, or newly uploaded video does not count as a recent release.
 - If a suitable recent track is not immediately apparent, research further. Never quietly waive the recent-release requirement.
