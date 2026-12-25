@@ -12,19 +12,20 @@ This document is the canonical ruleset for any AI, agent, script, or person crea
 
 ## 2. Which archive material counts
 
-Use only the user's own selections from these show series:
-1. הקונכיה — 50%
-2. ספיישלים — 25%
-3. פרויקט הניינטיז — 25%
+Every included playlist has equal importance in the taste profile, regardless of which show series it belongs to or how many playlists that series contains.
+
+Include the user's own selections from the archive, including:
+- הקונכיה
+- ספיישלים
+- פרויקט הניינטיז
+- גפרורים, once its mixtapes are added to the archive with their provenance identified.
 
 Exclude the following completely from taste profiling:
 - inDbox
 - אתם
 - Guest playlists / selections that are not the user's own.
 
-Normalize each series' contribution before applying the 50/25/25 weighting, so different archive sizes do not distort the intended balance.
-
-For artist affinity, calculate the percentage of distinct playlists/episodes in each series that contain the artist, then apply the series weights. Multiple tracks by the same artist in one episode count as one playlist appearance, not several.
+Calculate affinity at the playlist level, not by giving more weight to larger series or playlists with more tracks. Each included playlist contributes the same total amount of evidence; when a playlist contains multiple tracks, distribute that playlist's contribution across its selections rather than allowing long playlists to count more. For artist affinity, count the distinct included playlists containing the artist; multiple tracks by the same artist in one playlist count as one appearance, not several. Series labels may still provide editorial context (especially for themed or special editions), but must not change a playlist's statistical weight.
 
 ## 3. Interpret the user's taste carefully
 
