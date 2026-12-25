@@ -79,6 +79,71 @@
           "apple_music_url": "https://music.apple.com/il/song/893175788"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Daily5 #2 — Five ways into the unknown",
+      "note": "A little Israeli indie, a long-form electronic drift, Malian kora, and two very different shades of leftfield dance music.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/French_19th_Century,_Rustic_Landscape,_1830,_NGA_130914.jpg",
+        "alt": "Anonymous French 19th-century watercolor and gouache of a rustic landscape",
+        "credit": "Anonymous, French 19th Century, Rustic Landscape, 1830 — National Gallery of Art",
+        "license": "CC0 1.0 Public Domain Dedication",
+        "source": "https://commons.wikimedia.org/wiki/File:French_19th_Century,_Rustic_Landscape,_1830,_NGA_130914.jpg"
+      },
+      "tracks": [
+        {
+          "title": "אור מאמריקה",
+          "artist": "קורדרוי",
+          "year": 2026,
+          "release_date": "2026-10-13",
+          "genre": "Israeli indie rock / alternative",
+          "why": "Your archive has a real affection for Israeli alternative with personality, from the off-kilter to the melodic. This one balances a catchy, almost casual surface with surreal, darker turns in the Hebrew lyrics; it feels like a good contemporary local discovery rather than a safe familiar name.",
+          "bandcamp_url": "https://corduroyband1111.bandcamp.com/track/--22",
+          "album": "כולכם אשמים"
+        },
+        {
+          "title": "Tide",
+          "artist": "Klara Lewis",
+          "year": 2026,
+          "release_date": "2026-09-04",
+          "genre": "Experimental electronic / ambient",
+          "why": "Your electronic side isn't limited to dance-floor tracks: the archive also makes room for patient, exploratory instrumental music. This eleven-minute piece keeps reshaping its sounds instead of settling into a conventional beat, but it retains enough melodic and rhythmic clues to stay inviting.",
+          "bandcamp_url": "https://klaralewis.bandcamp.com/track/tide",
+          "spotify_url": "https://open.spotify.com/album/2A5pQEn7L2DgcKzMyfEKVo",
+          "album": "Opening"
+        },
+        {
+          "title": "Khasso",
+          "artist": "Ballaké Sissoko",
+          "year": 2026,
+          "release_date": "2026-11-27",
+          "genre": "Malian kora / chamber music",
+          "why": "Your archive occasionally steps well outside Western indie and electronic music, and the instrumental selections suggest you enjoy melody that can carry a whole piece without lyrics. The interlocking kora lines here are delicate but rhythmically alive—a fresh doorway into Mandé musical tradition.",
+          "bandcamp_url": "https://ballake.bandcamp.com/track/khasso",
+          "amazon_music_url": "https://music.amazon.com/tracks/B0HKZVQMTT",
+          "album": "Djelimady N°1"
+        },
+        {
+          "title": "Charles (Original Version)",
+          "artist": "Beanfield",
+          "year": 1995,
+          "genre": "Downtempo / future jazz / leftfield house",
+          "why": "There is a strong thread of leftfield electronic and groove-led music in your archive. Beanfield make that connection through warm jazz phrasing, loose percussion and a deep, unhurried electronic pulse—more after-hours glide than obvious club anthem.",
+          "bandcamp_url": "https://beanfield.bandcamp.com/track/charles-original-version",
+          "album": "Charles"
+        },
+        {
+          "title": "The Voice Of Q (Original 12\" Mix)",
+          "artist": "Q",
+          "year": 1982,
+          "genre": "Electro disco / boogie",
+          "why": "This reaches into the older dance-music side of your eclectic archive without repeating a familiar classic. Its lean electro-funk bassline and strange, futuristic synth touches make it feel like a missing link between early electro and the more leftfield club sounds you often gravitate toward. The current Bandcamp edition is an official reissue; the recording itself dates to 1982.",
+          "bandcamp_url": "https://qvoiceofq.bandcamp.com/track/the-voice-of-q-original-12-mix",
+          "youtube_url": "https://www.youtube.com/watch?v=UvEIXfy_Ga8",
+          "album": "The Voice Of Q"
+        }
+      ]
     }
   ]
 }
