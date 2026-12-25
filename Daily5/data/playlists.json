@@ -111,7 +111,9 @@
           "why": "Your electronic side isn't limited to dance-floor tracks: the archive also makes room for patient, exploratory instrumental music. This eleven-minute piece keeps reshaping its sounds instead of settling into a conventional beat, but it retains enough melodic and rhythmic clues to stay inviting.",
           "bandcamp_url": "https://klaralewis.bandcamp.com/track/tide",
           "album": "Opening",
-          "spotify_album_url": "https://open.spotify.com/album/2A5pQEn7L2DgcKzMyfEKVo"
+          "spotify_album_url": "https://open.spotify.com/album/2A5pQEn7L2DgcKzMyfEKVo",
+          "artwork_url": "https://coverartarchive.org/release/5e1f5cf0-22f3-4f05-8671-20439f977105/front-500",
+          "artwork_alt": "Klara Lewis — Opening album cover"
         },
         {
           "title": "Khasso",
@@ -141,7 +143,9 @@
           "why": "This reaches into the older dance-music side of your eclectic archive without repeating a familiar classic. Its lean electro-funk bassline and strange, futuristic synth touches make it feel like a missing link between early electro and the more leftfield club sounds you often gravitate toward. The current Bandcamp edition is an official reissue; the recording itself dates to 1982.",
           "bandcamp_url": "https://qvoiceofq.bandcamp.com/track/the-voice-of-q-original-12-mix",
           "youtube_url": "https://www.youtube.com/watch?v=UvEIXfy_Ga8",
-          "album": "The Voice Of Q"
+          "album": "The Voice Of Q",
+          "artwork_url": "https://f4.bcbits.com/img/0011859954_10.jpg",
+          "artwork_alt": "Q — The Voice Of Q album cover"
         }
       ]
     }
