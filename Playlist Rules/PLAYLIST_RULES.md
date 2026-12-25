@@ -18,6 +18,7 @@ Include the user's own selections from the archive, including:
 - הקונכיה
 - ספיישלים
 - פרויקט הניינטיז
+- לא אחיד ברמתו — Dovi's personal mixtape series, originally compiled for Erez and later published on his blog (1999–2011).
 - גפרורים, once its mixtapes are added to the archive with their provenance identified.
 
 Exclude the following completely from taste profiling:
