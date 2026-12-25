@@ -48,9 +48,12 @@ For each Daily5 edition:
 - Avoid repeating tracks from previous Daily5 editions.
 - Choose tracks that are interesting and beautiful in their own right, not merely statistically similar to the archive.
 - For every track, write a short, specific explanation of why it might appeal to this user, grounded in musical qualities or relevant taste connections. Avoid generic promotional language and do not claim certainty about subjective taste.
+- Keep explanations natural and varied. Do not repeatedly use formulaic phrases such as "your archive" or begin every description by referencing the user's historical selections. Mention the archive only when a specific connection genuinely adds value; otherwise focus on the music itself.
 - Verify the artist, exact track identity, original release year/date, and listening links.
 - Include direct, working Spotify, YouTube, and Apple Music links for every track when available. Check the correct track and storefront; do not invent IDs or substitute an unrelated recording.
 - Include a suitable public-domain artwork image for the playlist. Verify the artwork's source and license and record the source/credit/license.
+- Vary the visual material across editions. Do not default repeatedly to landscapes or to one familiar art-historical style. Explore a broad range of subjects, media, periods, and visual traditions, including (for example) portraits, photography, abstract art, illustration, architecture, still life, nature, historical prints, and more. Choose artwork that suits the edition when possible, while maintaining variety over time.
+- Use trustworthy public-domain collections and verify the specific item's public-domain status or license before publishing. Record accurate artist/creator, title, date (when known), source, and license/rights information.
 
 ## 5. Publishing and file boundaries
 
@@ -82,3 +85,11 @@ Daily5 is a music-discovery project, not a streaming-platform availability chart
 - Include Spotify, YouTube, and Apple Music links when the exact track is available there, but these are not mandatory prerequisites. If a service does not carry the track, omit that service link and use the available direct source instead.
 - Verify that the source is legitimate and that the recording identity is clear. Prefer official artist/label uploads or pages; where an unofficial YouTube upload is the only accessible source, assess its provenance carefully and label it accurately.
 - Apply all existing requirements equally to every source: exactly five tracks, the recent-original-release requirement, full Daily5 duplicate exclusion, accurate metadata, and a specific explanation of the selection.
+
+## 8. Artwork and image handling
+
+- For tracks with an official Bandcamp track or album page, inspect the page for its release artwork and use the artwork image from Bandcamp when it is available and clearly associated with the exact release.
+- Prefer the original Bandcamp artwork image URL exposed by the page metadata (for example, its Open Graph image) rather than guessing image URLs or substituting unrelated cover art.
+- Apply the same identity check to artwork from other sources. Never attach an image unless it is clearly the correct release or track artwork.
+- If the image URL cannot be reliably retrieved or verified, report that limitation and leave the artwork unset rather than inventing a URL.
+- Keep playlist-level public-domain artwork separate from track-level commercial release artwork. The public-domain license requirement applies to playlist-level artwork; track covers should be accurately attributed to their actual release/source.
