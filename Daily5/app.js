@@ -24,9 +24,11 @@ function imageFor(item) {
 
 function renderTrack(track, index) {
   const links = [];
-  if (track.spotify_url) links.push(`<a class="listen-link" href="${escapeHTML(track.spotify_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">SP ↗</a>`);
-  if (track.youtube_url) links.push(`<a class="listen-link" href="${escapeHTML(track.youtube_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on YouTube">YT ↗</a>`);
+  if (track.spotify_url || track.spotify_album_url) links.push(`<a class="listen-link" href="${escapeHTML(track.spotify_url || track.spotify_album_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify">SP ↗</a>`);
   if (track.apple_music_url) links.push(`<a class="listen-link" href="${escapeHTML(track.apple_music_url)}" aria-label="Listen on Apple Music">APL ↗</a>`);
+  if (track.youtube_url) links.push(`<a class="listen-link" href="${escapeHTML(track.youtube_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on YouTube">YT ↗</a>`);
+  if (track.bandcamp_url) links.push(`<a class="listen-link" href="${escapeHTML(track.bandcamp_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Bandcamp">BC ↗</a>`);
+  if (track.amazon_music_url) links.push(`<a class="listen-link" href="${escapeHTML(track.amazon_music_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Amazon Music">AM ↗</a>`);
   const tags = [track.year, track.genre].filter(Boolean).map(tag => `<span class="track-tag">${escapeHTML(tag)}</span>`).join("");
   const artwork = track.artwork_url
     ? `<img class="track-artwork" src="${escapeHTML(track.artwork_url)}" alt="${escapeHTML(track.artwork_alt || (track.album ? track.album + " album cover" : "Album artwork"))}" loading="lazy" onerror="this.style.visibility='hidden'">`
