@@ -30,6 +30,9 @@ function renderTrack(track, index) {
   if (track.bandcamp_url) links.push(`<a class="listen-link" href="${escapeHTML(track.bandcamp_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Bandcamp">BC ↗</a>`);
   if (track.amazon_music_url) links.push(`<a class="listen-link" href="${escapeHTML(track.amazon_music_url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on Amazon Music">AM ↗</a>`);
   const tags = [track.year, track.genre].filter(Boolean).map(tag => `<span class="track-tag">${escapeHTML(tag)}</span>`).join("");
+  const bandcampPlayer = track.bandcamp_url
+    ? `<div class="bandcamp-player" data-bandcamp-url="${escapeHTML(track.bandcamp_url)}"><button class="bandcamp-play" type="button">Play on Bandcamp</button></div>`
+    : "";
   const artwork = track.artwork_url
     ? `<img class="track-artwork" src="${escapeHTML(track.artwork_url)}" alt="${escapeHTML(track.artwork_alt || (track.album ? track.album + " album cover" : "Album artwork"))}" loading="lazy" onerror="this.style.visibility='hidden'">`
     : `<span class="track-artwork track-artwork-placeholder" aria-hidden="true">♪</span>`;
@@ -41,6 +44,7 @@ function renderTrack(track, index) {
       <p class="track-artist">${escapeHTML(track.artist || "Unknown artist")}${track.album ? " · " + escapeHTML(track.album) : ""}</p>
       ${track.why ? `<p class="track-why">${escapeHTML(track.why)}</p>` : ""}
       ${tags ? `<div class="track-tags">${tags}</div>` : ""}
+      ${bandcampPlayer}
     </div>
     <div class="track-links">${links.join("")}</div>
   </li>`;
@@ -77,6 +81,35 @@ function renderPlaylist(item) {
       </div>
     </section>
   </article>`;
+}
+
+async function setupBandcampPlayers(root) {
+  const players = [...root.querySelectorAll(".bandcamp-player[data-bandcamp-url]")];
+  for (const container of players) {
+    const button = container.querySelector("button");
+    button.addEventListener("click", async () => {
+      if (container.querySelector("iframe")) return;
+      button.disabled = true;
+      button.textContent = "Loading player…";
+      try {
+        const response = await fetch("/.netlify/functions/bandcamp-embed?url=" + encodeURIComponent(container.dataset.bandcampUrl));
+        const data = await response.json();
+        if (!response.ok || !data.embedUrl) throw new Error(data.error || "Player unavailable");
+        const frame = document.createElement("iframe");
+        frame.src = data.embedUrl;
+        frame.title = "Bandcamp player";
+        frame.loading = "lazy";
+        frame.allow = "autoplay";
+        frame.setAttribute("seamless", "");
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        container.replaceChildren(frame);
+      } catch (error) {
+        button.disabled = false;
+        button.textContent = "Bandcamp player unavailable";
+        button.title = error.message;
+      }
+    }, { once: true });
+  }
 }
 
 function renderEmpty() {
@@ -221,6 +254,7 @@ async function initHome() {
       ? (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") + renderPlaylist(selected)
       : renderEmpty();
     if (selected) {
+      setupBandcampPlayers(root);
       let callbackError = "";
       try { await handleSpotifyCallback(); } catch (error) { callbackError = error.message; }
       setupSpotifyPlaylistActions(selected);
