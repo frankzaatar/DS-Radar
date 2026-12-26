@@ -125,17 +125,18 @@ Before creating every new Daily5 edition, read the current complete `Daily5/data
 - If `Daily5/data/playlists.json` cannot be fetched or parsed completely, do not create or publish a playlist until the issue is resolved. Report the limitation instead.
 - This exclusion applies to all historical Daily5 editions, not only the most recent one. The personal archive remains a separate taste reference and its duplicate-avoidance guidance remains as described above.
 
-## 7. Open music discovery and platform-independent eligibility
+## 7. Broad, balanced, platform-independent music discovery
 
-Daily5 is a music-discovery project, not a streaming-platform availability chart. Do not limit research or selections to Spotify, Apple Music, or other major streaming services.
+Daily5 is a music-discovery project, not a streaming-platform availability chart. Search the whole music ecosystem, while preserving a balanced view of what is available across it. The instruction to include sources beyond mainstream streaming services means **do not overlook those sources**; it does not mean favor them, make the playlist obscure, or reduce the role of mainstream services.
 
-- Search broadly across the music ecosystem. Sources may include official artist and label websites, Bandcamp, YouTube (prioritizing official artist/label channels and clearly identified uploads), SoundCloud, independent labels, specialist music publications, radio shows, online archives, and other credible music sources.
-- Actively consider independent, self-released, regional, underground, archival, and otherwise hard-to-find music. A track must not be overlooked merely because it has limited distribution or is available on only one platform.
-- A track available only on YouTube, Bandcamp, SoundCloud, or an artist's/label's own website is fully eligible if it meets the same musical, release-date, identity, and duplicate-exclusion rules as every other track.
-- Streaming availability affects the listening links we provide, not the track's eligibility or ranking. Never reject a strong candidate solely because it lacks Spotify, Apple Music, or another major-service listing.
-- Provide the best direct, working listening link(s) that actually exist for the exact recording. This may be a Bandcamp track/album page, an official YouTube video, SoundCloud page, or the artist/label's own page. Do not fabricate missing links or point to unrelated versions.
-- Include Spotify, YouTube, and Apple Music links when the exact track is available there, but these are not mandatory prerequisites. If a service does not carry the track, omit that service link and use the available direct source instead.
-- Verify that the source is legitimate and that the recording identity is clear. Prefer official artist/label uploads or pages; where an unofficial YouTube upload is the only accessible source, assess its provenance carefully and label it accurately.
+- Spotify, Apple Music, YouTube Music, Deezer and other widely used services remain important discovery and listening sources. Mainstream, well-distributed and familiar releases are fully eligible and should continue to appear whenever they are musically compelling.
+- Also search and consider official artist and label websites, Bandcamp, SoundCloud, independent labels, specialist music publications, radio shows, online archives, DJ mixes and other credible sources. These are additional discovery routes, not preferred destinations or a quota to fill.
+- Do not give a track extra credit merely because it is obscure, independent, self-released, difficult to find, or absent from major streaming services. Do not exclude or downgrade a strong track because it is popular or widely available.
+- Preserve the full range of music: familiar and unfamiliar, popular and underground, major-label and independent, old and new. The quality and musical interest of the exact recording, its connection to the listener's taste, and the strength of the overall sequence determine selection.
+- A track available only on YouTube, Bandcamp, SoundCloud, or an artist's/label's own website is fully eligible if it meets the same musical, release-date, identity, and duplicate-exclusion rules as every other track. It does not become more likely to be selected simply because it is exclusive to that source.
+- Use the best direct, working listening link(s) that actually exist for the exact recording. Include Spotify, Apple Music, YouTube/YouTube Music or other mainstream-service links whenever the exact recording is available there. Add Bandcamp, SoundCloud, label/artist pages or other direct sources when useful or when those are the best/only legitimate places to hear it.
+- Do not make every track's primary link Bandcamp by default. Equally, do not hide or omit a useful Bandcamp/independent link merely to make the playlist look mainstream. Link order should reflect the most useful verified listening options for that particular track, not a platform quota.
+- Never invent links, IDs, availability, or substitute an unrelated recording/version. Verify that the source is legitimate and the recording identity is clear. Prefer official artist/label pages and channels; assess and label unofficial uploads accurately.
 - Apply all existing requirements equally to every source: exactly five tracks, the recent-original-release requirement, full Daily5 duplicate exclusion, accurate metadata, and a specific explanation of the selection.
 
 ## 8. Artwork and image handling
