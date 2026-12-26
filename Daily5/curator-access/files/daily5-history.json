@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "playlists": [
+    {
+      "date": "2026-12-24",
+      "title": "Daily5 #1 — A little bit of everywhere",
+      "note": "Five tracks across genres and eras—from slow-burning art rock to intimate electronics and Ethiopian piano.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg",
+        "alt": "Landscape painting by Jacob van Ruisdael, circa 1670",
+        "credit": "Jacob van Ruisdael, Landscape, c. 1670 — National Gallery of Art",
+        "license": "CC0 1.0 Public Domain Dedication",
+        "source": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael,_Landscape,_c._1670,_NGA_46184.jpg"
+      },
+      "tracks": [
+        {
+          "title": "New Grass",
+          "artist": "Talk Talk",
+          "year": 1991,
+          "genre": "Art rock / post-rock",
+          "why": "The patient build, open spaces and finely shifting textures make this a particularly good fit for your adventurous side. It takes its time, but every small change feels purposeful.",
+          "spotify_url": "https://open.spotify.com/track/3MSXyJUuFs9SZ7K5hd54nA",
+          "youtube_url": "https://www.youtube.com/results?search_query=Talk+Talk+New+Grass+official+audio",
+          "album": "Laughing Stock",
+          "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/d3/44/4ed34448-31df-5d76-5043-77c1dc257575/00042284771726.rgb.jpg/600x600bf-60.jpg",
+          "artwork_alt": "Talk Talk — Laughing Stock album cover",
+          "apple_music_url": "https://music.apple.com/us/song/1444218874"
+        },
+        {
+          "title": "Anywhere on This Road",
+          "artist": "Lhasa de Sela",
+          "year": 2003,
+          "genre": "Folk / world",
+          "why": "A turn away from electronics and alternative rock, chosen for its emotional directness, unusual atmosphere and the way it quietly draws you in.",
+          "spotify_url": "https://open.spotify.com/track/32MoeMOabjFd92XBhrhCgM",
+          "youtube_url": "https://www.youtube.com/watch?v=KnzuUCoUIjU",
+          "album": "The Living Road",
+          "artwork_url": "https://f4.bcbits.com/img/0013567438_10.jpg",
+          "artwork_alt": "Lhasa de Sela — The Living Road album cover",
+          "apple_music_url": "https://music.apple.com/il/song/1551593638"
+        },
+        {
+          "title": "Mohabbat",
+          "artist": "Arooj Aftab",
+          "year": 2021,
+          "genre": "Contemporary ghazal / jazz",
+          "why": "A beautiful meeting of ghazal phrasing and restrained contemporary jazz. Its understatement and spacious arrangement make the song feel intimate without becoming slight.",
+          "spotify_url": "https://open.spotify.com/track/4lcQHckNMeUkM8jx67j28G",
+          "youtube_url": "https://www.youtube.com/watch?v=iRZ98HX1MO8",
+          "album": "Vulture Prince",
+          "artwork_url": "https://f4.bcbits.com/img/0024566886_0",
+          "artwork_alt": "Arooj Aftab — Vulture Prince album cover",
+          "apple_music_url": "https://music.apple.com/il/song/1598994872"
+        },
+        {
+          "title": "The Homeless Wanderer",
+          "artist": "Emahoy Tsege Mariam Gebru",
+          "year": 1963,
+          "genre": "Ethiopian piano / classical",
+          "why": "A tiny piano world of its own: melancholic, melodic and quietly surprising. A good instrumental detour, with a strong sense of place.",
+          "spotify_url": "https://open.spotify.com/track/5P8UnnGI08TcPqxAD2T84C",
+          "youtube_url": "https://www.youtube.com/watch?v=nKU7iz9RYV0",
+          "album": "Éthiopiques, Vol. 21: Piano Solo",
+          "artwork_url": "https://f4.bcbits.com/img/a2246515789_10.jpg",
+          "artwork_alt": "Emahoy Tsege-Maryam Guebrou — Éthiopiques 21 album cover",
+          "apple_music_url": "https://music.apple.com/il/song/113757286"
+        },
+        {
+          "title": "Archangel",
+          "artist": "Burial",
+          "year": 2007,
+          "genre": "UK garage / dubstep",
+          "why": "Burial turns fragmented voices and broken beats into something strangely intimate. The darker textures and restless electronic pulse should sit naturally alongside the leftfield sounds you enjoy.",
+          "spotify_url": "https://open.spotify.com/track/55gnBQAhU5rGzLsXTAx2MM",
+          "youtube_url": "https://www.youtube.com/results?search_query=Burial+Archangel+official+audio",
+          "album": "Untrue",
+          "artwork_url": "https://coldcutshotwax.uk/cdn/shop/products/burial-untrue-7802834.png?v=1755330962",
+          "artwork_alt": "Burial — Untrue album cover",
+          "apple_music_url": "https://music.apple.com/il/song/893175788"
+        }
+      ],
+      "curator": "ChatGPT"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Daily5 #2 — Five ways into the unknown",
+      "note": "A little Israeli indie, a long-form electronic drift, Malian kora, and two very different shades of leftfield dance music.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/French_19th_Century,_Rustic_Landscape,_1830,_NGA_130914.jpg",
+        "alt": "Anonymous French 19th-century watercolor and gouache of a rustic landscape",
+        "credit": "Anonymous, French 19th Century, Rustic Landscape, 1830 — National Gallery of Art",
+        "license": "CC0 1.0 Public Domain Dedication",
+        "source": "https://commons.wikimedia.org/wiki/File:French_19th_Century,_Rustic_Landscape,_1830,_NGA_130914.jpg"
+      },
+      "tracks": [
+        {
+          "title": "אור מאמריקה",
+          "artist": "קורדרוי",
+          "year": 2026,
+          "release_date": "2026-10-13",
+          "genre": "Israeli indie rock / alternative",
+          "why": "Israeli alternative with personality, balancing a catchy, almost casual surface with surreal, darker turns in the Hebrew lyrics. A contemporary local discovery rather than a safe familiar name.",
+          "bandcamp_url": "https://corduroyband1111.bandcamp.com/track/--22",
+          "album": "כולכם אשמים"
+        },
+        {
+          "title": "Tide",
+          "artist": "Klara Lewis",
+          "year": 2026,
+          "release_date": "2026-09-04",
+          "genre": "Experimental electronic / ambient",
+          "why": "Your electronic taste has room for more than dance-floor tracks. This eleven-minute piece keeps reshaping its sounds instead of settling into a conventional beat, while retaining enough melodic and rhythmic clues to stay inviting.",
+          "bandcamp_url": "https://klaralewis.bandcamp.com/track/tide",
+          "album": "Opening",
+          "spotify_album_url": "https://open.spotify.com/album/2A5pQEn7L2DgcKzMyfEKVo",
+          "artwork_url": "https://coverartarchive.org/release/5e1f5cf0-22f3-4f05-8671-20439f977105/front-500",
+          "artwork_alt": "Klara Lewis — Opening album cover"
+        },
+        {
+          "title": "Khasso",
+          "artist": "Ballaké Sissoko",
+          "year": 2026,
+          "release_date": "2026-11-27",
+          "genre": "Malian kora / chamber music",
+          "why": "The interlocking kora lines are delicate but rhythmically alive. A fresh doorway into Mandé musical tradition, and a reminder of how much melody can say without lyrics.",
+          "bandcamp_url": "https://ballake.bandcamp.com/track/khasso",
+          "amazon_music_url": "https://music.amazon.com/tracks/B0HKZVQMTT",
+          "album": "Djelimady N°1"
+        },
+        {
+          "title": "Charles (Original Version)",
+          "artist": "Beanfield",
+          "year": 1995,
+          "genre": "Downtempo / future jazz / leftfield house",
+          "why": "Warm jazz phrasing, loose percussion and a deep, unhurried electronic pulse make this more after-hours glide than obvious club anthem. A natural fit for your leftfield, groove-led side.",
+          "bandcamp_url": "https://beanfield.bandcamp.com/track/charles-original-version",
+          "album": "Charles"
+        },
+        {
+          "title": "The Voice Of Q (Original 12\" Mix)",
+          "artist": "Q",
+          "year": 1982,
+          "genre": "Electro disco / boogie",
+          "why": "A trip into older dance music without reaching for an obvious classic. Its lean electro-funk bassline and futuristic synth touches feel like a missing link between early electro and the leftfield club sounds you gravitate toward. The current Bandcamp edition is an official reissue; the recording itself dates to 1982.",
+          "bandcamp_url": "https://qvoiceofq.bandcamp.com/track/the-voice-of-q-original-12-mix",
+          "youtube_url": "https://www.youtube.com/watch?v=UvEIXfy_Ga8",
+          "album": "The Voice Of Q",
+          "artwork_url": "https://f4.bcbits.com/img/0011859954_10.jpg",
+          "artwork_alt": "Q — The Voice Of Q album cover"
+        }
+      ],
+      "curator": "ChatGPT"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #3 — A crooked route through the familiar",
+      "note": "A carol turned into a dark soundscape, an Arthur Russell reinterpretation, abrasive electronics, an unruly instrumental collision and a long, warm house glide. Five different kinds of detour, all in the spirit of לא אחיד ברמתו.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/4a006f29-91f2-4428-80c4-281c88803a07/full/full/0/default.jpg?attachment_filename=amida_buddha_1980.45.67.jpg",
+        "alt": "Repeated rows of seated figures in a thirteenth-century Japanese woodcut fragment",
+        "credit": "Japanese 13th Century, Amida Buddha, woodcut fragment — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access (CC0)",
+        "source": "https://www.nga.gov/artworks/57716-amida-buddha"
+      },
+      "tracks": [
+        {
+          "title": "Lucky Cloud (feat. Peter Zummo)",
+          "artist": "Glissandro 70",
+          "year": 2026,
+          "release_date": "2026-05-01",
+          "genre": "Leftfield electronic / dub / art-pop",
+          "why": "A beautiful example of the mixtape's love of transformation: Glissandro 70 recast Arthur Russell's song as an eight-minute, gently hypnotic piece, with Peter Zummo's trombone gradually opening up the second half. It belongs beside the series' covers and unexpected reinterpretations, without merely repeating one of them.",
+          "bandcamp_url": "https://glissandro70.bandcamp.com/track/lucky-cloud-feat-peter-zummo",
+          "album": "G70 2: Bones Of Dundasa"
+        },
+        {
+          "title": "Winter",
+          "artist": "Scanner",
+          "year": 2026,
+          "release_date": "2026-12-18",
+          "genre": "Experimental electronic / ambient / sound art",
+          "why": "A 16-minute, tape-loop-shaped reimagining of the traditional carol 'In the Bleak Midwinter'—dark, patient and cinematic. It connects with the mixtapes' soundtrack and instrumental detours, while taking the idea of a familiar song being transformed somewhere much stranger.",
+          "bandcamp_url": "https://scanner.bandcamp.com/track/winter",
+          "album": "WINTER"
+        },
+        {
+          "title": "Signal",
+          "artist": "Monoconda",
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "genre": "Experimental electronic / distorted bass / breakbeat",
+          "why": "A more physical, abrasive turn: distorted electronic textures with a strong rhythmic pull. It picks up the harder-edged energy found in selections such as The Faint, Xploding Plastix and Infectious Organisms, but comes from a new corner of the current underground.",
+          "bandcamp_url": "https://katharsis-label.bandcamp.com/track/signal",
+          "album": "SATURA"
+        },
+        {
+          "title": "New Monster Drink",
+          "artist": "Joyfultalk vs. Dungeon Eye",
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "genre": "Experimental / analogue electronic / jazz",
+          "why": "Guitar and guitar-synth from Jay Crocker collide with Eric Hamelin's drums in a compact, unruly instrumental. The pleasure is in the live, human interplay meeting electronic sound design—a bridge to the mixtapes' more playful jazz/rock/electronic hybrids.",
+          "bandcamp_url": "https://joyfultalk.bandcamp.com/track/new-monster-drink",
+          "album": "MIND TELLER"
+        },
+        {
+          "title": "The Countryside",
+          "artist": "DJ Sabrina The Teenage DJ",
+          "year": 2026,
+          "release_date": "2026-12-24",
+          "genre": "Lo-fi house / Chicago house / Detroit house",
+          "why": "A ten-minute house excursion that lets the groove stretch out rather than rushing toward a hook. It gives the edition a warmer, more melodic dancefloor turn, in the spirit of the mixtapes' Lindstrøm & Prins Thomas, Black Devil Disco Club and Señor Coconut selections.",
+          "bandcamp_url": "https://djsabrinatheteenagedj.bandcamp.com/track/the-countryside",
+          "album": "Mystic"
+        }
+      ],
+      "curator": "ChatGPT"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #3A — A wider field of view",
+      "note": "A broader cross-section: contemporary indie songwriting, widescreen Irish art-rock, Neapolitan disco, Montreal leftfield electronics, and playful folktronica. Mainstream services and independent discovery sit side by side; neither gets preference over the music.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/5cbb7d21-8c3d-48f4-a728-d71f28ae36b2/full/!800,800/0/default.jpg",
+        "alt": "Patrick Henry Bruce's abstract still life, built from vivid geometric shapes and bands of color",
+        "credit": "Patrick Henry Bruce, Peinture/Nature Morte, c. 1924 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access",
+        "source": "https://www.nga.gov/artworks/166434-peinturenature-morte"
+      },
+      "tracks": [
+        {
+          "title": "I'll Change for You",
+          "artist": "Mitski",
+          "year": 2026,
+          "release_date": "2026-02-03",
+          "genre": "Alternative pop / bossa nova",
+          "why": "A gently swaying bossa-nova pulse carries a wonderfully over-arranged vocal performance: piano, vibraphone, flute and strings gather around a song whose emotional desperation is undercut by Mitski's dry humour. The contrast between elegant arrangement and messy feeling makes it more than a straightforward indie ballad.",
+          "youtube_url": "https://www.youtube.com/watch?v=BPy1NIiKKW0",
+          "apple_music_url": "https://music.apple.com/us/song/1860622841",
+          "album": "Nothing's About to Happen to Me"
+        },
+        {
+          "title": "Marianne",
+          "artist": "Fontaines D.C.",
+          "year": 2026,
+          "release_date": "2026-08-18",
+          "genre": "Alternative rock / art rock",
+          "why": "A more cinematic, escapist turn from a band whose sound keeps expanding beyond its post-punk beginnings. The track's widescreen melody and restless atmosphere make it a strong counterweight to the more intimate and rhythm-led selections around it.",
+          "youtube_url": "https://www.youtube.com/watch?v=lWNxWy012Ro",
+          "spotify_album_url": "https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci",
+          "album": "Dopamine Chamber"
+        },
+        {
+          "title": "People of the Moon",
+          "artist": "Nu Genea",
+          "year": 2026,
+          "release_date": "2026-05-01",
+          "genre": "Neapolitan disco / global groove",
+          "why": "Nu Genea turn a space-age refrain into a warm, communal dance track, with a buoyant groove and Spanish-language vocal that feels both playful and instantly melodic. It brings a brighter, more open-air energy into the sequence.",
+          "spotify_url": "https://open.spotify.com/track/0hnet7s0hzoSWozISu4TQ8",
+          "youtube_url": "https://www.youtube.com/watch?v=AvwDtCwOEAg",
+          "album": "People of the Moon"
+        },
+        {
+          "title": "Shattered (feat. Helena Deland & Ross Meen)",
+          "artist": "Jump Source",
+          "year": 2026,
+          "release_date": "2026-02-26",
+          "genre": "Leftfield house / indie dance",
+          "why": "A dance track that gradually loosens its grip on the floor: Helena Deland's voice and Ross Meen's contribution give the production a song-like, human centre, while the arrangement moves between hazy melody and club momentum. A useful reminder that a leftfield release can be both exploratory and immediately inviting.",
+          "apple_music_url": "https://music.apple.com/us/song/1876022819",
+          "bandcamp_url": "https://jumpsource.bandcamp.com/track/shattered-ft-helena-deland-ross-meen",
+          "album": "Fold"
+        },
+        {
+          "title": "Enjoy Your Worries, You May Never Have Them Again",
+          "artist": "The Books",
+          "year": 2002,
+          "genre": "Folktronica / sound collage",
+          "why": "Acoustic guitar and cello fragments, found voices and tiny sonic details are assembled into something funny, oddly tender and meticulously constructed. It is a natural bridge between melodic songwriting and the playful, collage-minded side of experimental music.",
+          "youtube_url": "https://www.youtube.com/watch?v=cxEkP_19QsM",
+          "apple_music_url": "https://music.apple.com/us/album/thought-for-food-remastered/409826323",
+          "album": "Thought for Food",
+          "release_date": "2002-06-03",
+          "spotify_album_url": "https://open.spotify.com/album/48a3f6QKcnP6Wuo4P96Uvj"
+        }
+      ],
+      "curator": "ChatGPT"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #4 — Sea anemones, Moog beasts, and thumb pianos",
+      "note": "Five very different detours across 57 years: shimmering contemporary sound design, Anatolian psych-folk, an early modular Moog single, Cameroonian sanza-pop, and Parisian jazz-funk.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Haeckel_Actiniae.jpg",
+        "alt": "Ernst Haeckel color lithograph showing diverse sea anemones in coral, gold, green, and violet",
+        "credit": "Ernst Haeckel, Kunstformen der Natur (1904), plate 49: Actiniae — Wikimedia Commons",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg"
+      },
+      "tracks": [
+        {
+          "title": "Disque (feat. Motion Graphics)",
+          "artist": "Visible Cloaks",
+          "year": 2026,
+          "release_date": "2026-02-17",
+          "genre": "Electronic / ambient / digital sound design",
+          "why": "Hyperreal synth miniature worlds—piano cascades, bubbly digital percussion, and woodwinds—echoing Yellow Magic Orchestra, Logic System, Isao Tomita, and Ryuichi Sakamoto without feeling like retro cosplay.",
+          "album": "Paradessence",
+          "youtube_url": "https://www.youtube.com/watch?v=mzXMkCXfGoU",
+          "apple_music_url": "https://music.apple.com/gb/song/disque-feat-motion-graphics/1874379254",
+          "smart_link_url": "https://orcd.co/jbgxnr8"
+        },
+        {
+          "title": "Zülüf Dökülmüş Yüze",
+          "artist": "Altın Gün",
+          "year": 2026,
+          "release_date": "2026-02-17",
+          "genre": "Anatolian psychedelic rock / Turkish folk",
+          "why": "Following their one-off appearance with 'Goca Dünya' in 2018, Altın Gün devote their entire 2026 album Garip to reimagining Neşet Ertaş. Crisp electric saz, nimble bass, and taut psychedelic groove turn tradition inside out.",
+          "album": "Garip",
+          "youtube_url": "https://www.youtube.com/watch?v=LYh7EzBWNPw",
+          "apple_music_url": "https://music.apple.com/au/song/z%C3%BCl%C3%BCf-d%C3%B6k%C3%BClm%C3%BC%C5%9F-y%C3%BCze/1853799075",
+          "bandcamp_album_url": "https://altingun.bandcamp.com/album/garip"
+        },
+        {
+          "title": "The Minotaur",
+          "artist": "Dick Hyman",
+          "year": 1969,
+          "release_date": "1969-01-01",
+          "genre": "Early modular Moog / jazz-psych electronic",
+          "why": "A playful cousin to The Moog Cookbook, First Moog Quartet, and Hot Butter: jazz pianist Dick Hyman wrestles a modular Moog into a goofy, elastic, unexpectedly funky 8-minute creature feature whose edited single hit #38 on the Billboard Hot 100.",
+          "album": "Moog: The Electric Eclectics of Dick Hyman",
+          "youtube_url": "https://www.youtube.com/watch?v=m14ycwf8kbQ",
+          "apple_music_url": "https://music.apple.com/us/song/the-minotaur/1450025456"
+        },
+        {
+          "title": "The Coffee Cola Song",
+          "artist": "Francis Bebey",
+          "year": 1982,
+          "release_date": "1982-01-01",
+          "genre": "Afro-electronic / sanza / eccentric pop",
+          "why": "Sparkling thumb-piano loops meet early drum machines and deadpan humor. A warm, oddball gem from Cameroon's polymath musician that feels right at home alongside the playful surprises of לא אחיד ברמתו.",
+          "album": "Pygmy Love Song",
+          "youtube_url": "https://www.youtube.com/watch?v=xHBEvLNE27Q",
+          "apple_music_url": "https://music.apple.com/us/song/the-coffee-cola-song/6784026950",
+          "bandcamp_album_url": "https://francisbebey.bandcamp.com/album/african-electronic-music-1975-1982"
+        },
+        {
+          "title": "Huit octobre 1971",
+          "artist": "Cortex",
+          "year": 1975,
+          "release_date": "1975-07-15",
+          "genre": "French jazz-funk / electric piano groove",
+          "why": "Tracing the Madlib/MF DOOM thread from 'Madvillain - Rainbows' in show #111 leads straight here: the glowing 1975 Parisian jazz-funk cut sampled for 'One Beer' and Tyler, the Creator's 'Odd Toddlers,' carried by warm Rhodes chords and Mireille Dalbray's wordless vocals.",
+          "album": "Troupeau bleu",
+          "youtube_url": "https://www.youtube.com/watch?v=-VqRYD4qPmI",
+          "apple_music_url": "https://music.apple.com/us/song/1154111662"
+        }
+      ],
+      "curator": "Gemini"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Daily5 #5 — Made of other things",
+      "note": "A choir that turns out to be one woman, a pop song assembled with a razor blade, a guitar with extra notes in it. Five tracks where part of the pleasure is working out what you are hearing, and the rest is that they are good tunes.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Arcimboldo_Librarian_Stokholm.jpg",
+        "alt": "Giuseppe Arcimboldo's portrait of a man assembled from books",
+        "credit": "Giuseppe Arcimboldo, The Librarian, c. 1566 — Skokloster Castle",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_Librarian_Stokholm.jpg"
+      },
+      "tracks": [
+        {
+          "title": "Armenia City in the Sky",
+          "artist": "Petra Haden",
+          "year": 2005,
+          "release_date": "2005-02-22",
+          "genre": "A cappella / psychedelic pop",
+          "why": "Haden rebuilds the opener of The Who Sell Out using only her voice, including the parts that imitate the original's backwards tape. Funny for about ten seconds, then properly thrilling as an arrangement.",
+          "spotify_url": "https://open.spotify.com/track/2CoytauuSx4ET2LDhDsbDX",
+          "apple_music_url": "https://music.apple.com/us/album/sings-the-who-sell-out/1518061492",
+          "album": "Petra Haden Sings: The Who Sell Out",
+          "artwork_url": "https://storage.googleapis.com/shfl-music-images-25118359223/7c3913bb890cefc4e0d18f815d1b615202f8975ae86cb42a3a1a34c93b8cff26.jpg",
+          "artwork_alt": "Petra Haden — Sings: The Who Sell Out album cover"
+        },
+        {
+          "title": "Firebird",
+          "artist": "White Noise",
+          "year": 1969,
+          "release_date": "1969-06",
+          "genre": "Experimental pop / early electronics",
+          "why": "From human voice as machinery to tape as an instrument. Delia Derbyshire and David Vorhaus co-wrote this short, bright song, made in the cut-and-splice days of electronic music: sunshine pop with the seams showing.",
+          "spotify_url": "https://open.spotify.com/track/4fjvoc3BZJGdtHbynH9gCg",
+          "apple_music_url": "https://music.apple.com/au/album/an-electric-storm/1443189179",
+          "album": "An Electric Storm",
+          "artwork_url": "https://cdn.shoplightspeed.com/shops/621399/files/64434892/white-noise-an-electric-storm-proper.jpg",
+          "artwork_alt": "White Noise — An Electric Storm album cover"
+        },
+        {
+          "title": "Sports Men",
+          "artist": "Haruomi Hosono",
+          "year": 1982,
+          "release_date": "1982-05-21",
+          "genre": "Synth-pop",
+          "why": "A solo corner of the Yellow Magic Orchestra co-founder's catalogue. A wistful, very catchy melody sits inside a playful electronic construction, and it is the emotional centre of the set.",
+          "spotify_album_url": "https://open.spotify.com/album/2TaSn6wK5NfIZqhVQRMV0w",
+          "youtube_url": "https://www.youtube.com/watch?v=-uv-FhIOPvE",
+          "album": "Philharmony",
+          "artwork_url": "https://organicmusic.jp/cdn/shop/products/152521296_1000x.jpg?v=1609922562",
+          "artwork_alt": "Haruomi Hosono — Philharmony album cover",
+          "note": "Links are to the 2019 remaster; the Spotify link is the album."
+        },
+        {
+          "title": "Sarniezz",
+          "artist": "Angine de Poitrine",
+          "year": 2026,
+          "release_date": "2026-04-03",
+          "genre": "Microtonal math rock",
+          "why": "The recent release. A masked Quebec duo, microtonal guitar and drums, building knotty loops that are absurd and danceable at once. Picked over the better-known Fabienk for being tighter.",
+          "spotify_url": "https://open.spotify.com/track/6iDKiCR13L8Ba6bkK6cqqt",
+          "apple_music_url": "https://music.apple.com/us/song/sarniezz/1876355944",
+          "album": "Vol.II",
+          "artwork_url": "https://resources.tidal.com/images/3a55b060/b718/465c/a140/f08eaaeff80c/1280x1280.jpg",
+          "artwork_alt": "Angine de Poitrine — Vol.II album cover"
+        },
+        {
+          "title": "The Moving Finger",
+          "artist": "Dorothy Ashby",
+          "year": 1970,
+          "genre": "Spiritual jazz / soul",
+          "why": "Ashby plays harp and koto and sings, with vibraphone, oboe and kalimba around her in Richard Evans's production. After four kinds of trickery, a room full of players opening outwards.",
+          "spotify_url": "https://open.spotify.com/track/2CPFaD7XlLP1ahIhjrvR84",
+          "youtube_url": "https://music.youtube.com/playlist?list=OLAK5uy_moI_1oqFwhbnOGrLLE-40MBBvSdSdR_dg",
+          "apple_music_url": "https://music.apple.com/il/song/the-moving-finger/1497564792",
+          "album": "The Rubáiyát of Dorothy Ashby",
+          "artwork_url": "https://encorerecords.ca/cdn/shop/files/91a9DS3wzWL._AC_SL1500.jpg?v=1683823027",
+          "artwork_alt": "Dorothy Ashby — The Rubáiyát of Dorothy Ashby album cover",
+          "note": "The YouTube Music link is the album; first-release year is listed as 1970, though some catalogues date the single to 1969."
+        }
+      ],
+      "curator": "Claude"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Daily5 #6 — Greenhouse, Orchestra, Remix",
+      "note": "Two 1976 oddities open the edition: a Brazilian songwriter dismantling the samba, and a Moog concerto written for houseplants. A 2026 orchestral tribute to Isao Tomita swells the middle. The most tender reading follows, and a brand-new Cornelius remix of Sparks closes with a grin.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Exotic_flora_%28Plate_206%29_%289145460542%29.jpg",
+        "alt": "Hand-coloured botanical engraving of Philodendron pedatum, labelled Caladium pedatum, from Exotic Flora, plate 206",
+        "credit": "W. J. Hooker, Exotic Flora, vol. 3, plate 206 (1827), engraved by Joseph Swan; scan from the Biodiversity Heritage Library, via Wikimedia Commons",
+        "license": "Public domain scan of a public-domain 1827 work (PD-scan); Wikimedia Commons file additionally licensed CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exotic_flora_(Plate_206)_(9145460542).jpg"
+      },
+      "tracks": [
+        {
+          "title": "Tô",
+          "artist": "Tom Zé",
+          "year": 1976,
+          "release_date": "1976-01-01",
+          "genre": "Experimental samba / Brazilian",
+          "why": "Tom Zé takes samba apart and rebuilds it as a lean, eccentric study: playful and strange without losing its melodic pull. It belongs to the same off-centre family as the archive's Zappa, Residents and Weird Al selections.",
+          "album": "Estudando o Samba",
+          "spotify_url": "https://open.spotify.com/track/4ItcrabKnoojgDQHwxvbw",
+          "apple_music_url": "https://music.apple.com/us/song/1272259456",
+          "youtube_url": "https://www.youtube.com/watch?v=f4_HhejGaQg"
+        },
+        {
+          "title": "Concerto for Philodendron & Pothos",
+          "artist": "Mort Garson",
+          "year": 1976,
+          "release_date": "1976-01-01",
+          "genre": "Moog / electronic",
+          "why": "Moog music written for plants: deadpan and tender at once. It continues the archive's Moog strand, running from the Moog Cookbook and First Moog Quartet through Perrey & Kingsley.",
+          "album": "Mother Earth's Plantasia",
+          "spotify_url": "https://open.spotify.com/track/46MqtjQLk79eOkbgfPU8IX",
+          "apple_music_url": "https://music.apple.com/us/song/1454691601",
+          "bandcamp_url": "https://mortgarson.bandcamp.com/track/concerto-for-philodendron-and-pothos"
+        },
+        {
+          "title": "Tomita (Live)",
+          "artist": "Jaga Jazzist",
+          "year": 2026,
+          "release_date": "2026-08-25",
+          "genre": "Orchestral jazz / post-rock",
+          "why": "A 15-minute orchestral expansion of a piece the band wrote as a nod to synth pioneer Isao Tomita, whose recordings appear in the mixtape series and several playlists. Huge, melodic and patient.",
+          "album": "Live with the Norwegian Radio Orchestra",
+          "bandcamp_url": "https://jagajazzist.bandcamp.com/album/live-with-the-norwegian-radio-orchestra",
+          "youtube_url": "https://www.youtube.com/watch?v=-dN9ZeHmYi8"
+        },
+        {
+          "title": "Shipbuilding",
+          "artist": "Robert Wyatt",
+          "year": 1982,
+          "release_date": "1982-08-20",
+          "genre": "Art-pop / original recording",
+          "why": "Wyatt's was the first recording of Clive Langer and Elvis Costello's song, and became its definitive reading. After the orchestral swell, this is the tender centre of the edition.",
+          "album": "EPs",
+          "apple_music_url": "https://music.apple.com/us/album/eps/293741028",
+          "youtube_url": "https://www.youtube.com/watch?v=3HgtvQdwW8A",
+          "note": "The streaming copy is the 1998 remaster of the original 1982 recording."
+        },
+        {
+          "title": "Do Things My Own Way (Cornelius Remix)",
+          "artist": "Sparks",
+          "year": 2026,
+          "release_date": "2026-05-04",
+          "genre": "Pop / remix",
+          "why": "A playful Japan–US collaboration, released around a Tokyo double-headline show. Cornelius also remixed Beck on volume א of the mixtape, giving this remix a direct precedent in the series.",
+          "album": "Do Things My Own Way (Cornelius Remix) - Single",
+          "spotify_album_url": "https://open.spotify.com/album/5Dpk8Sxrnri2zLVDUgDyrc"
+        }
+      ],
+      "curator": "Perplexity"
+    }
+  ]
+}
