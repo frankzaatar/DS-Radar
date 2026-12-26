@@ -11,3 +11,13 @@ Before doing any music taste analysis, music recommendations, or playlist creati
 7. If either canonical file is unavailable or unreadable, say so; do not guess or silently proceed as though it was read.
 
 The Daily5 website is in `Daily5/`. Its Netlify publish root is that folder; files outside it are not part of the public website.
+
+## External curator access and archive verification
+
+Before any external or independent curator performs taste analysis or proposes a Daily5 edition, require the `Personal Archive/Gemini Upload/CURATOR_ACCESS_PROTOCOL.md` workflow.
+
+- The curator must read `Personal Archive/Gemini Upload/manifest.json` first, then retrieve and validate all eight compact archive parts against it.
+- The compact parts are a portable read package; the canonical source remains `Personal Archive/playlist-archive.json`.
+- Require separate, explicit reporting of repository access, archive integrity, programmatic duplicate-check completeness, and curation quality.
+- A complete duplicate audit must compare the proposal against the entire personal archive and the separate `Daily5/data/playlists.json` history. Partial/manual checks must be labelled incomplete.
+- Passing the access protocol does not authorize publishing or repository edits. Publishing requires separate explicit authorization. Never edit the personal archive without the user's explicit request.
