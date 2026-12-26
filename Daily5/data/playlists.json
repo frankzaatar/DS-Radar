@@ -441,6 +441,78 @@
         }
       ],
       "curator": "Claude"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Daily5 #6 — Greenhouse, Orchestra, Remix",
+      "note": "Two 1976 oddities open the edition: a Brazilian songwriter dismantling the samba, and a Moog concerto written for houseplants. A 2026 orchestral tribute to Isao Tomita swells the middle. The most tender reading follows, and a brand-new Cornelius remix of Sparks closes with a grin.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Exotic_flora_%28Plate_206%29_%289145460542%29.jpg",
+        "alt": "Hand-coloured botanical engraving of Philodendron pedatum, labelled Caladium pedatum, from Exotic Flora, plate 206",
+        "credit": "W. J. Hooker, Exotic Flora, vol. 3, plate 206 (1827), engraved by Joseph Swan; scan from the Biodiversity Heritage Library, via Wikimedia Commons",
+        "license": "Public domain scan of a public-domain 1827 work (PD-scan); Wikimedia Commons file additionally licensed CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exotic_flora_(Plate_206)_(9145460542).jpg"
+      },
+      "tracks": [
+        {
+          "title": "Tô",
+          "artist": "Tom Zé",
+          "year": 1976,
+          "release_date": "1976-01-01",
+          "genre": "Experimental samba / Brazilian",
+          "why": "Tom Zé takes samba apart and rebuilds it as a lean, eccentric study: playful and strange without losing its melodic pull. It belongs to the same off-centre family as the archive's Zappa, Residents and Weird Al selections.",
+          "album": "Estudando o Samba",
+          "spotify_url": "https://open.spotify.com/track/4ItcrabKnoojgDQHwxvbw",
+          "apple_music_url": "https://music.apple.com/us/song/1272259456",
+          "youtube_url": "https://www.youtube.com/watch?v=f4_HhejGaQg"
+        },
+        {
+          "title": "Concerto for Philodendron & Pothos",
+          "artist": "Mort Garson",
+          "year": 1976,
+          "release_date": "1976-01-01",
+          "genre": "Moog / electronic",
+          "why": "Moog music written for plants: deadpan and tender at once. It continues the archive's Moog strand, running from the Moog Cookbook and First Moog Quartet through Perrey & Kingsley.",
+          "album": "Mother Earth's Plantasia",
+          "spotify_url": "https://open.spotify.com/track/46MqtjQLk79eOkbgfPU8IX",
+          "apple_music_url": "https://music.apple.com/us/song/1454691601",
+          "bandcamp_url": "https://mortgarson.bandcamp.com/track/concerto-for-philodendron-and-pothos"
+        },
+        {
+          "title": "Tomita (Live)",
+          "artist": "Jaga Jazzist",
+          "year": 2026,
+          "release_date": "2026-08-25",
+          "genre": "Orchestral jazz / post-rock",
+          "why": "A 15-minute orchestral expansion of a piece the band wrote as a nod to synth pioneer Isao Tomita, whose recordings appear in the mixtape series and several playlists. Huge, melodic and patient.",
+          "album": "Live with the Norwegian Radio Orchestra",
+          "bandcamp_url": "https://jagajazzist.bandcamp.com/album/live-with-the-norwegian-radio-orchestra",
+          "youtube_url": "https://www.youtube.com/watch?v=-dN9ZeHmYi8"
+        },
+        {
+          "title": "Shipbuilding",
+          "artist": "Robert Wyatt",
+          "year": 1982,
+          "release_date": "1982-08-20",
+          "genre": "Art-pop / original recording",
+          "why": "Wyatt's was the first recording of Clive Langer and Elvis Costello's song, and became its definitive reading. After the orchestral swell, this is the tender centre of the edition.",
+          "album": "EPs",
+          "apple_music_url": "https://music.apple.com/us/album/eps/293741028",
+          "youtube_url": "https://www.youtube.com/watch?v=3HgtvQdwW8A",
+          "note": "The streaming copy is the 1998 remaster of the original 1982 recording."
+        },
+        {
+          "title": "Do Things My Own Way (Cornelius Remix)",
+          "artist": "Sparks",
+          "year": 2026,
+          "release_date": "2026-05-04",
+          "genre": "Pop / remix",
+          "why": "A playful Japan–US collaboration, released around a Tokyo double-headline show. Cornelius also remixed Beck on volume א of the mixtape, giving this remix a direct precedent in the series.",
+          "album": "Do Things My Own Way (Cornelius Remix) - Single",
+          "spotify_album_url": "https://open.spotify.com/album/5Dpk8Sxrnri2zLVDUgDyrc"
+        }
+      ],
+      "curator": "Perplexity"
     }
   ]
 }
