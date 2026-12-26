@@ -148,6 +148,70 @@
           "artwork_alt": "Q — The Voice Of Q album cover"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #3 — A crooked route through the familiar",
+      "note": "A carol turned into a dark soundscape, an Arthur Russell reinterpretation, abrasive electronics, an unruly instrumental collision and a long, warm house glide. Five different kinds of detour, all in the spirit of לא אחיד ברמתו.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/4a006f29-91f2-4428-80c4-281c88803a07/full/full/0/default.jpg?attachment_filename=amida_buddha_1980.45.67.jpg",
+        "alt": "Repeated rows of seated figures in a thirteenth-century Japanese woodcut fragment",
+        "credit": "Japanese 13th Century, Amida Buddha, woodcut fragment — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access (CC0)",
+        "source": "https://www.nga.gov/artworks/57716-amida-buddha"
+      },
+      "tracks": [
+        {
+          "title": "Lucky Cloud (feat. Peter Zummo)",
+          "artist": "Glissandro 70",
+          "year": 2026,
+          "release_date": "2026-05-01",
+          "genre": "Leftfield electronic / dub / art-pop",
+          "why": "A beautiful example of the mixtape's love of transformation: Glissandro 70 recast Arthur Russell's song as an eight-minute, gently hypnotic piece, with Peter Zummo's trombone gradually opening up the second half. It belongs beside the series' covers and unexpected reinterpretations, without merely repeating one of them.",
+          "bandcamp_url": "https://glissandro70.bandcamp.com/track/lucky-cloud-feat-peter-zummo",
+          "album": "G70 2: Bones Of Dundasa"
+        },
+        {
+          "title": "Winter",
+          "artist": "Scanner",
+          "year": 2026,
+          "release_date": "2026-12-18",
+          "genre": "Experimental electronic / ambient / sound art",
+          "why": "A 16-minute, tape-loop-shaped reimagining of the traditional carol 'In the Bleak Midwinter'—dark, patient and cinematic. It connects with the mixtapes' soundtrack and instrumental detours, while taking the idea of a familiar song being transformed somewhere much stranger.",
+          "bandcamp_url": "https://scanner.bandcamp.com/track/winter",
+          "album": "WINTER"
+        },
+        {
+          "title": "Signal",
+          "artist": "Monoconda",
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "genre": "Experimental electronic / distorted bass / breakbeat",
+          "why": "A more physical, abrasive turn: distorted electronic textures with a strong rhythmic pull. It picks up the harder-edged energy found in selections such as The Faint, Xploding Plastix and Infectious Organisms, but comes from a new corner of the current underground.",
+          "bandcamp_url": "https://katharsis-label.bandcamp.com/track/signal",
+          "album": "SATURA"
+        },
+        {
+          "title": "New Monster Drink",
+          "artist": "Joyfultalk vs. Dungeon Eye",
+          "year": 2026,
+          "release_date": "2026-12-04",
+          "genre": "Experimental / analogue electronic / jazz",
+          "why": "Guitar and guitar-synth from Jay Crocker collide with Eric Hamelin's drums in a compact, unruly instrumental. The pleasure is in the live, human interplay meeting electronic sound design—a bridge to the mixtapes' more playful jazz/rock/electronic hybrids.",
+          "bandcamp_url": "https://joyfultalk.bandcamp.com/track/new-monster-drink",
+          "album": "MIND TELLER"
+        },
+        {
+          "title": "The Countryside",
+          "artist": "DJ Sabrina The Teenage DJ",
+          "year": 2026,
+          "release_date": "2026-12-24",
+          "genre": "Lo-fi house / Chicago house / Detroit house",
+          "why": "A ten-minute house excursion that lets the groove stretch out rather than rushing toward a hook. It gives the edition a warmer, more melodic dancefloor turn, in the spirit of the mixtapes' Lindstrøm & Prins Thomas, Black Devil Disco Club and Señor Coconut selections.",
+          "bandcamp_url": "https://djsabrinatheteenagedj.bandcamp.com/track/the-countryside",
+          "album": "Mystic"
+        }
+      ]
     }
   ]
 }
