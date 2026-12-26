@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>My Music Radar — Curator Access</title>
+<meta name="description" content="Direct, model-friendly access to My Music Radar's curation rules, archive snapshot, verification manifest and Daily5 history.">
+<style>
+:root{color-scheme:light;--ink:#24251f;--muted:#686b61;--paper:#f7f6f0;--line:#deded4;--accent:#526b54}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:850px;margin:0 auto;padding:42px 22px 64px}h1{font:600 clamp(2rem,5vw,3rem)/1.1 Georgia,serif;margin:0 0 12px}
+h2{font:600 1.25rem Georgia,serif;margin:32px 0 10px}p{max-width:70ch}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+.intro{font-size:1.08rem;color:var(--muted)}.panel{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0;background:#fffdf8}
+ul{padding-left:22px}li{margin:7px 0}.small{font-size:.9rem;color:var(--muted)}
+code{font-size:.9em;background:#eeeee6;padding:2px 5px;border-radius:4px}
+</style>
+</head>
+<body><main>
+<p class="small">MY MUSIC RADAR / SHARED CURATOR MATERIALS</p>
+<h1>Curator Access</h1>
+<p class="intro">A direct, model-friendly entry point to the rules, personal archive snapshot and published Daily5 history. You do not need to browse GitHub folders to retrieve these files.</p>
+<div class="panel">
+<strong>Start here</strong>
+<ol>
+<li>Read <a href="files/AGENTS.md">AGENTS.md</a> and the complete <a href="files/PLAYLIST_RULES.md">Playlist Rules</a>.</li>
+<li>Read the <a href="files/CURATOR_ACCESS_PROTOCOL.md">Curator Access and Archive Verification Protocol</a> and <a href="files/manifest.json">verification manifest</a>.</li>
+<li>Retrieve and parse all eight archive parts below. Validate the part numbers, counts and Git blob IDs against the manifest.</li>
+<li>Read the separate <a href="files/daily5-history.json">published Daily5 history</a> and perform a programmatic duplicate comparison.</li>
+</ol>
+</div>
+<h2>Canonical guidance</h2>
+<ul>
+<li><a href="files/AGENTS.md">AGENTS.md</a></li>
+<li><a href="files/PLAYLIST_RULES.md">Playlist Rules — PLAYLIST_RULES.md</a></li>
+<li><a href="files/CURATOR_ACCESS_PROTOCOL.md">Curator Access and Archive Verification Protocol</a></li>
+<li><a href="files/manifest.json">Archive verification manifest (JSON)</a></li>
+</ul>
+<h2>Personal archive — all eight parts required</h2>
+<ul>
+<li><a href="files/compact-archive-part-1-of-8.json">Compact archive part 1 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-2-of-8.json">Compact archive part 2 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-3-of-8.json">Compact archive part 3 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-4-of-8.json">Compact archive part 4 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-5-of-8.json">Compact archive part 5 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-6-of-8.json">Compact archive part 6 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-7-of-8.json">Compact archive part 7 of 8 (JSON)</a></li>
+<li><a href="files/compact-archive-part-8-of-8.json">Compact archive part 8 of 8 (JSON)</a></li>
+</ul>
+<h2>Separate publication history</h2>
+<ul><li><a href="files/daily5-history.json">Daily5 published editions (JSON)</a></li></ul>
+<p class="small">The compact archive package is a read-optimized snapshot of the canonical personal archive. It is not a replacement for the source archive. The personal archive and Daily5 publication history are separate datasets. A partial read or manual skim is not a complete duplicate check.</p>
+</main></body></html>
