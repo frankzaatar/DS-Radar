@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: curator-package-build
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,6 +30,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Sync latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
       - name: Validate sources and build package
         run: python scripts/build_curator_package.py
       - name: Commit generated package
@@ -37,8 +45,6 @@ jobs:
             echo "Generated package is already up to date."
           else
             git commit -m "Build model-neutral curator package"
-            git fetch origin main
-            git rebase origin/main
             git push origin HEAD:main
           fi
       - name: Upload ZIP artifact
