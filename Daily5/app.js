@@ -15,7 +15,11 @@ function prettyDate(date) {
 }
 
 function sortedPlaylists(items) {
-  return [...items].filter(item => item && item.date).sort((a, b) => b.date.localeCompare(a.date));
+  return items
+    .map((item, index) => ({ item, index }))
+    .filter(entry => entry.item && entry.item.date)
+    .sort((a, b) => b.item.date.localeCompare(a.item.date) || b.index - a.index)
+    .map(entry => entry.item);
 }
 
 function imageFor(item) {
