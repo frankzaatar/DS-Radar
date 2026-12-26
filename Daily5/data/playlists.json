@@ -212,6 +212,77 @@
           "album": "Mystic"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #3A — A wider field of view",
+      "note": "A broader cross-section: contemporary indie songwriting, widescreen Irish art-rock, Neapolitan disco, Montreal leftfield electronics, and playful folktronica. Mainstream services and independent discovery sit side by side; neither gets preference over the music.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/5cbb7d21-8c3d-48f4-a728-d71f28ae36b2/full/!800,800/0/default.jpg",
+        "alt": "Patrick Henry Bruce's abstract still life, built from vivid geometric shapes and bands of color",
+        "credit": "Patrick Henry Bruce, Peinture/Nature Morte, c. 1924 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access",
+        "source": "https://www.nga.gov/artworks/166434-peinturenature-morte"
+      },
+      "tracks": [
+        {
+          "title": "I'll Change for You",
+          "artist": "Mitski",
+          "year": 2026,
+          "release_date": "2026-02-03",
+          "genre": "Alternative pop / bossa nova",
+          "why": "A gently swaying bossa-nova pulse carries a wonderfully over-arranged vocal performance: piano, vibraphone, flute and strings gather around a song whose emotional desperation is undercut by Mitski's dry humour. The contrast between elegant arrangement and messy feeling makes it more than a straightforward indie ballad.",
+          "youtube_url": "https://www.youtube.com/watch?v=BPy1NIiKKW0",
+          "apple_music_url": "https://music.apple.com/us/song/1860622841",
+          "album": "Nothing's About to Happen to Me",
+          "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/1c/7d/6f1c7d5a-3d6b-2c6d-8a0e-7f8f5f2a8f7d/placeholder.jpg",
+          "artwork_alt": "Mitski — Nothing's About to Happen to Me album cover"
+        },
+        {
+          "title": "Marianne",
+          "artist": "Fontaines D.C.",
+          "year": 2026,
+          "release_date": "2026-08-18",
+          "genre": "Alternative rock / art rock",
+          "why": "A more cinematic, escapist turn from a band whose sound keeps expanding beyond its post-punk beginnings. The track's widescreen melody and restless atmosphere make it a strong counterweight to the more intimate and rhythm-led selections around it.",
+          "youtube_url": "https://www.youtube.com/watch?v=lWNxWy012Ro",
+          "spotify_album_url": "https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci",
+          "album": "Dopamine Chamber"
+        },
+        {
+          "title": "People of the Moon",
+          "artist": "Nu Genea",
+          "year": 2026,
+          "release_date": "2026-05-01",
+          "genre": "Neapolitan disco / global groove",
+          "why": "Nu Genea turn a space-age refrain into a warm, communal dance track, with a buoyant groove and Spanish-language vocal that feels both playful and instantly melodic. It brings a brighter, more open-air energy into the sequence.",
+          "spotify_url": "https://open.spotify.com/track/0hnet7s0hzoSWozISu4TQ8",
+          "youtube_url": "https://www.youtube.com/watch?v=AvwDtCwOEAg",
+          "album": "People of the Moon"
+        },
+        {
+          "title": "Shattered (feat. Helena Deland & Ross Meen)",
+          "artist": "Jump Source",
+          "year": 2026,
+          "release_date": "2026-02-26",
+          "genre": "Leftfield house / indie dance",
+          "why": "A dance track that gradually loosens its grip on the floor: Helena Deland's voice and Ross Meen's contribution give the production a song-like, human centre, while the arrangement moves between hazy melody and club momentum. A useful reminder that a leftfield release can be both exploratory and immediately inviting.",
+          "apple_music_url": "https://music.apple.com/us/song/1876022819",
+          "bandcamp_url": "https://jumpsource.bandcamp.com/track/shattered-ft-helena-deland-ross-meen",
+          "album": "Fold"
+        },
+        {
+          "title": "Enjoy Your Worries, You May Never Have Them Again",
+          "artist": "The Books",
+          "year": 2002,
+          "genre": "Folktronica / sound collage",
+          "why": "Acoustic guitar and cello fragments, found voices and tiny sonic details are assembled into something funny, oddly tender and meticulously constructed. It is a natural bridge between melodic songwriting and the playful, collage-minded side of experimental music.",
+          "youtube_url": "https://www.youtube.com/watch?v=cxEkP_19QsM",
+          "apple_music_url": "https://music.apple.com/us/album/thought-for-food-remastered/409826323",
+          "spotify_artist_url": "https://open.spotify.com/embed/artist/4UvhuGdFf75Cfan7lEU1J1",
+          "album": "Thought for Food"
+        }
+      ]
     }
   ]
 }
