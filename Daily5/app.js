@@ -14,10 +14,20 @@ function prettyDate(date) {
   }).format(parsed);
 }
 
+function todayInJerusalem() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Jerusalem",
+    year: "numeric", month: "2-digit", day: "2-digit"
+  }).formatToParts(new Date());
+  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  return `${values.year}-${values.month}-${values.day}`;
+}
+
 function sortedPlaylists(items) {
+  const today = todayInJerusalem();
   return items
     .map((item, index) => ({ item, index }))
-    .filter(entry => entry.item && entry.item.date)
+    .filter(entry => entry.item && entry.item.date && entry.item.date <= today)
     .sort((a, b) => b.item.date.localeCompare(a.item.date) || b.index - a.index)
     .map(entry => entry.item);
 }
