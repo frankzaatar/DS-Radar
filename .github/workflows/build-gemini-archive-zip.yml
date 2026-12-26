@@ -1,0 +1,53 @@
+name: Build Gemini compact archive ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-gemini-archive-zip.yml'
+      - 'Personal Archive/Gemini Upload/compact-archive-part-*-of-8.json'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify parts and build ZIP
+        run: |
+          python - <<'PY'
+          import glob, json, os, zipfile
+          folder = 'Personal Archive/Gemini Upload'
+          files = sorted(glob.glob(os.path.join(folder, 'compact-archive-part-*-of-8.json')))
+          if len(files) != 8:
+              raise SystemExit(f'Expected 8 parts, found {len(files)}')
+          playlists = tracks = 0
+          for path in files:
+              with open(path, encoding='utf-8') as f:
+                  data = json.load(f)
+              playlists += len(data['playlists'])
+              tracks += sum(len(p.get('tracks', [])) for p in data['playlists'])
+          if (playlists, tracks) != (386, 9679):
+              raise SystemExit(f'Unexpected archive totals: {playlists} playlists, {tracks} tracks')
+          output = os.path.join(folder, 'gemini-compact-archive-8-parts.zip')
+          with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+              for path in files:
+                  z.write(path, arcname=os.path.basename(path))
+          with zipfile.ZipFile(output) as z:
+              if len(z.namelist()) != 8 or z.testzip() is not None:
+                  raise SystemExit('ZIP verification failed')
+          print(f'Created {output}; verified {playlists} playlists and {tracks} tracks.')
+          PY
+      - name: Commit ZIP
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Personal Archive/Gemini Upload/gemini-compact-archive-8-parts.zip"
+          if git diff --cached --quiet; then
+            echo "ZIP is already up to date."
+          else
+            git commit -m "Add ZIP of Gemini compact archive parts"
+            git push
+          fi
