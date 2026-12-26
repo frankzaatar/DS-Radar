@@ -286,6 +286,79 @@
         }
       ],
       "curator": "ChatGPT"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily5 #4 — Sea anemones, Moog beasts, and thumb pianos",
+      "note": "Five very different detours across 57 years: shimmering contemporary sound design, Anatolian psych-folk, an early modular Moog single, Cameroonian sanza-pop, and Parisian jazz-funk.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Haeckel_Actiniae.jpg",
+        "alt": "Ernst Haeckel color lithograph showing diverse sea anemones in coral, gold, green, and violet",
+        "credit": "Ernst Haeckel, Kunstformen der Natur (1904), plate 49: Actiniae — Wikimedia Commons",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg"
+      },
+      "tracks": [
+        {
+          "title": "Disque (feat. Motion Graphics)",
+          "artist": "Visible Cloaks",
+          "year": 2026,
+          "release_date": "2026-02-17",
+          "genre": "Electronic / ambient / digital sound design",
+          "why": "Hyperreal synth miniature worlds—piano cascades, bubbly digital percussion, and woodwinds—echoing Yellow Magic Orchestra, Logic System, Isao Tomita, and Ryuichi Sakamoto without feeling like retro cosplay.",
+          "album": "Paradessence",
+          "youtube_url": "https://www.youtube.com/watch?v=mzXMkCXfGoU",
+          "apple_music_url": "https://music.apple.com/gb/song/disque-feat-motion-graphics/1874379254",
+          "smart_link_url": "https://orcd.co/jbgxnr8"
+        },
+        {
+          "title": "Zülüf Dökülmüş Yüze",
+          "artist": "Altın Gün",
+          "year": 2026,
+          "release_date": "2026-02-17",
+          "genre": "Anatolian psychedelic rock / Turkish folk",
+          "why": "Following their one-off appearance with 'Goca Dünya' in 2018, Altın Gün devote their entire 2026 album Garip to reimagining Neşet Ertaş. Crisp electric saz, nimble bass, and taut psychedelic groove turn tradition inside out.",
+          "album": "Garip",
+          "youtube_url": "https://www.youtube.com/watch?v=LYh7EzBWNPw",
+          "apple_music_url": "https://music.apple.com/au/song/z%C3%BCl%C3%BCf-d%C3%B6k%C3%BClm%C3%BC%C5%9F-y%C3%BCze/1853799075",
+          "bandcamp_album_url": "https://altingun.bandcamp.com/album/garip"
+        },
+        {
+          "title": "The Minotaur",
+          "artist": "Dick Hyman",
+          "year": 1969,
+          "release_date": "1969-01-01",
+          "genre": "Early modular Moog / jazz-psych electronic",
+          "why": "A playful cousin to The Moog Cookbook, First Moog Quartet, and Hot Butter: jazz pianist Dick Hyman wrestles a modular Moog into a goofy, elastic, unexpectedly funky 8-minute creature feature whose edited single hit #38 on the Billboard Hot 100.",
+          "album": "Moog: The Electric Eclectics of Dick Hyman",
+          "youtube_url": "https://www.youtube.com/watch?v=m14ycwf8kbQ",
+          "apple_music_url": "https://music.apple.com/us/song/the-minotaur/1450025456"
+        },
+        {
+          "title": "The Coffee Cola Song",
+          "artist": "Francis Bebey",
+          "year": 1982,
+          "release_date": "1982-01-01",
+          "genre": "Afro-electronic / sanza / eccentric pop",
+          "why": "Sparkling thumb-piano loops meet early drum machines and deadpan humor. A warm, oddball gem from Cameroon's polymath musician that feels right at home alongside the playful surprises of לא אחיד ברמתו.",
+          "album": "Pygmy Love Song",
+          "youtube_url": "https://www.youtube.com/watch?v=xHBEvLNE27Q",
+          "apple_music_url": "https://music.apple.com/us/song/the-coffee-cola-song/6784026950",
+          "bandcamp_album_url": "https://francisbebey.bandcamp.com/album/african-electronic-music-1975-1982"
+        },
+        {
+          "title": "Huit octobre 1971",
+          "artist": "Cortex",
+          "year": 1975,
+          "release_date": "1975-07-15",
+          "genre": "French jazz-funk / electric piano groove",
+          "why": "Tracing the Madlib/MF DOOM thread from 'Madvillain - Rainbows' in show #111 leads straight here: the glowing 1975 Parisian jazz-funk cut sampled for 'One Beer' and Tyler, the Creator's 'Odd Toddlers,' carried by warm Rhodes chords and Mireille Dalbray's wordless vocals.",
+          "album": "Troupeau bleu",
+          "youtube_url": "https://www.youtube.com/watch?v=-VqRYD4qPmI",
+          "apple_music_url": "https://music.apple.com/us/song/1154111662"
+        }
+      ],
+      "curator": "Gemini"
     }
   ]
 }
