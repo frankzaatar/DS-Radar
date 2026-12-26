@@ -78,7 +78,8 @@
           "artwork_alt": "Burial — Untrue album cover",
           "apple_music_url": "https://music.apple.com/il/song/893175788"
         }
-      ]
+      ],
+      "curator": "ChatGPT"
     },
     {
       "date": "2026-12-25",
@@ -147,7 +148,8 @@
           "artwork_url": "https://f4.bcbits.com/img/0011859954_10.jpg",
           "artwork_alt": "Q — The Voice Of Q album cover"
         }
-      ]
+      ],
+      "curator": "ChatGPT"
     },
     {
       "date": "2026-12-26",
@@ -211,7 +213,8 @@
           "bandcamp_url": "https://djsabrinatheteenagedj.bandcamp.com/track/the-countryside",
           "album": "Mystic"
         }
-      ]
+      ],
+      "curator": "ChatGPT"
     },
     {
       "date": "2026-12-26",
@@ -281,7 +284,8 @@
           "release_date": "2002-06-03",
           "spotify_album_url": "https://open.spotify.com/album/48a3f6QKcnP6Wuo4P96Uvj"
         }
-      ]
+      ],
+      "curator": "ChatGPT"
     }
   ]
 }
