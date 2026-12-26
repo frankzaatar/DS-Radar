@@ -92,7 +92,7 @@ def main():
         shutil.copy2(path, archive_out / path.name)
 
     with (OUT / "dedupe-index.tsv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.writer(f, delimiter="\\t", lineterminator="\\n")
+        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
         writer.writerow(["source", "artist", "title", "artist_normalized", "title_normalized", "match_key"])
         for source, artist, title in rows:
             an, tn = norm(artist), norm(title)
@@ -119,7 +119,7 @@ def main():
             "note": "Convenience index only. Review candidate matches for recording identity; do not collapse remixes, covers, edits, demos, or live versions automatically.",
         },
     }
-    (OUT / "manifest.json").write_text(json.dumps(package_manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (OUT / "manifest.json").write_text(json.dumps(package_manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     readme = """# My Music Radar — Curator Package
 
 Generated automatically from the canonical GitHub repository. GitHub remains the sole source of truth; do not edit these generated files.
