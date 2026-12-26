@@ -134,3 +134,8 @@ body[data-page="home"] h1 em { display: inline-block; margin-top: 5px; font-size
 .bandcamp-play:hover { border-color: var(--accent); color: var(--accent); }
 .bandcamp-play:disabled { opacity: .6; cursor: wait; }
 .bandcamp-player iframe { display: block; width: 100%; height: 120px; border: 0; }
+
+
+/* Playlist curator credit */
+.playlist-curator { margin: 0 0 8px; color: var(--accent); font-size: 11px; letter-spacing: .3px; }
+.archive-card-curator { margin: -3px 0 8px !important; color: var(--accent) !important; font-size: 10px !important; letter-spacing: .3px; }
