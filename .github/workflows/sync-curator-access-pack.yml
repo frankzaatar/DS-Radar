@@ -36,12 +36,25 @@ jobs:
             cp "$src" "$target/compact-archive-part-$i-of-8.json"
           done
           python - <<'PY'
-          import json, pathlib
+          import hashlib, json, pathlib, subprocess
           base = pathlib.Path('Daily5/curator-access/files')
           manifest = json.loads((base / 'manifest.json').read_text(encoding='utf-8'))
+          canonical = manifest['canonical_archive']
+          actual_source_sha = subprocess.check_output(
+              ['git', 'rev-parse', f"HEAD:{canonical['path']}"], text=True
+          ).strip()
+          assert actual_source_sha == canonical['git_blob_sha1'], (
+              f"Canonical archive changed: expected {canonical['git_blob_sha1']}, got {actual_source_sha}. Regenerate compact parts and manifest."
+          )
           playlists = tracks = 0
           for part in manifest['compact_archive']['parts']:
-              data = json.loads((base / pathlib.Path(part['path']).name).read_text(encoding='utf-8'))
+              filename = pathlib.Path(part['path']).name
+              file_path = base / filename
+              blob = hashlib.sha1(
+                  b'blob ' + str(file_path.stat().st_size).encode() + b'\\0' + file_path.read_bytes()
+              ).hexdigest()
+              assert blob == part['git_blob_sha1'], f"Git blob checksum mismatch: {filename}"
+              data = json.loads(file_path.read_text(encoding='utf-8'))
               assert data['part'] == f"{part['part']} of 8"
               assert len(data['playlists']) == part['playlist_count']
               count = sum(len(p.get('tracks', [])) for p in data['playlists'])
@@ -50,7 +63,7 @@ jobs:
               tracks += count
           assert playlists == manifest['compact_archive']['total_playlist_count']
           assert tracks == manifest['compact_archive']['total_track_entry_count']
-          print(f'Published curator pack: {playlists} playlists, {tracks} track entries.')
+          print(f'Published curator pack: {playlists} playlists, {tracks} track entries; source and part Git blob IDs verified.')
           PY
       - name: Commit refreshed files
         run: |
