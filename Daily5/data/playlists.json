@@ -359,6 +359,88 @@
         }
       ],
       "curator": "Gemini"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Daily5 #5 — Made of other things",
+      "note": "A choir that turns out to be one woman, a pop song assembled with a razor blade, a guitar with extra notes in it. Five tracks where part of the pleasure is working out what you are hearing, and the rest is that they are good tunes.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Arcimboldo_Librarian_Stokholm.jpg",
+        "alt": "Giuseppe Arcimboldo's portrait of a man assembled from books",
+        "credit": "Giuseppe Arcimboldo, The Librarian, c. 1566 — Skokloster Castle",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_Librarian_Stokholm.jpg"
+      },
+      "tracks": [
+        {
+          "title": "Armenia City in the Sky",
+          "artist": "Petra Haden",
+          "year": 2005,
+          "release_date": "2005-02-22",
+          "genre": "A cappella / psychedelic pop",
+          "why": "Haden rebuilds the opener of The Who Sell Out using only her voice, including the parts that imitate the original's backwards tape. Funny for about ten seconds, then properly thrilling as an arrangement.",
+          "spotify_url": "https://open.spotify.com/track/2CoytauuSx4ET2LDhDsbDX",
+          "apple_music_url": "https://music.apple.com/us/album/sings-the-who-sell-out/1518061492",
+          "album": "Petra Haden Sings: The Who Sell Out",
+          "artwork_url": "https://storage.googleapis.com/shfl-music-images-25118359223/7c3913bb890cefc4e0d18f815d1b615202f8975ae86cb42a3a1a34c93b8cff26.jpg",
+          "artwork_alt": "Petra Haden — Sings: The Who Sell Out album cover"
+        },
+        {
+          "title": "Firebird",
+          "artist": "White Noise",
+          "year": 1969,
+          "release_date": "1969-06",
+          "genre": "Experimental pop / early electronics",
+          "why": "From human voice as machinery to tape as an instrument. Delia Derbyshire and David Vorhaus co-wrote this short, bright song, made in the cut-and-splice days of electronic music: sunshine pop with the seams showing.",
+          "spotify_url": "https://open.spotify.com/track/4fjvoc3BZJGdtHbynH9gCg",
+          "apple_music_url": "https://music.apple.com/au/album/an-electric-storm/1443189179",
+          "album": "An Electric Storm",
+          "artwork_url": "https://cdn.shoplightspeed.com/shops/621399/files/64434892/white-noise-an-electric-storm-proper.jpg",
+          "artwork_alt": "White Noise — An Electric Storm album cover"
+        },
+        {
+          "title": "Sports Men",
+          "artist": "Haruomi Hosono",
+          "year": 1982,
+          "release_date": "1982-05-21",
+          "genre": "Synth-pop",
+          "why": "A solo corner of the Yellow Magic Orchestra co-founder's catalogue. A wistful, very catchy melody sits inside a playful electronic construction, and it is the emotional centre of the set.",
+          "spotify_album_url": "https://open.spotify.com/album/2TaSn6wK5NfIZqhVQRMV0w",
+          "youtube_url": "https://www.youtube.com/watch?v=-uv-FhIOPvE",
+          "album": "Philharmony",
+          "artwork_url": "https://organicmusic.jp/cdn/shop/products/152521296_1000x.jpg?v=1609922562",
+          "artwork_alt": "Haruomi Hosono — Philharmony album cover",
+          "note": "Links are to the 2019 remaster; the Spotify link is the album."
+        },
+        {
+          "title": "Sarniezz",
+          "artist": "Angine de Poitrine",
+          "year": 2026,
+          "release_date": "2026-04-03",
+          "genre": "Microtonal math rock",
+          "why": "The recent release. A masked Quebec duo, microtonal guitar and drums, building knotty loops that are absurd and danceable at once. Picked over the better-known Fabienk for being tighter.",
+          "spotify_url": "https://open.spotify.com/track/6iDKiCR13L8Ba6bkK6cqqt",
+          "apple_music_url": "https://music.apple.com/us/song/sarniezz/1876355944",
+          "album": "Vol.II",
+          "artwork_url": "https://resources.tidal.com/images/3a55b060/b718/465c/a140/f08eaaeff80c/1280x1280.jpg",
+          "artwork_alt": "Angine de Poitrine — Vol.II album cover"
+        },
+        {
+          "title": "The Moving Finger",
+          "artist": "Dorothy Ashby",
+          "year": 1970,
+          "genre": "Spiritual jazz / soul",
+          "why": "Ashby plays harp and koto and sings, with vibraphone, oboe and kalimba around her in Richard Evans's production. After four kinds of trickery, a room full of players opening outwards.",
+          "spotify_url": "https://open.spotify.com/track/2CPFaD7XlLP1ahIhjrvR84",
+          "youtube_url": "https://music.youtube.com/playlist?list=OLAK5uy_moI_1oqFwhbnOGrLLE-40MBBvSdSdR_dg",
+          "apple_music_url": "https://music.apple.com/il/song/the-moving-finger/1497564792",
+          "album": "The Rubáiyát of Dorothy Ashby",
+          "artwork_url": "https://encorerecords.ca/cdn/shop/files/91a9DS3wzWL._AC_SL1500.jpg?v=1683823027",
+          "artwork_alt": "Dorothy Ashby — The Rubáiyát of Dorothy Ashby album cover",
+          "note": "The YouTube Music link is the album; first-release year is listed as 1970, though some catalogues date the single to 1969."
+        }
+      ],
+      "curator": "Claude"
     }
   ]
 }
