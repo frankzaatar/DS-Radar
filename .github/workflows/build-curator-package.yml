@@ -37,6 +37,7 @@ jobs:
             echo "Generated package is already up to date."
           else
             git commit -m "Build model-neutral curator package"
+            git pull --rebase origin main
             git push
           fi
       - name: Upload ZIP artifact
