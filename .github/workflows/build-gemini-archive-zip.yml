@@ -40,14 +40,10 @@ jobs:
                   raise SystemExit('ZIP verification failed')
           print(f'Created {output}; verified {playlists} playlists and {tracks} tracks.')
           PY
-      - name: Commit ZIP
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "Personal Archive/Gemini Upload/gemini-compact-archive-8-parts.zip"
-          if git diff --cached --quiet; then
-            echo "ZIP is already up to date."
-          else
-            git commit -m "Add ZIP of Gemini compact archive parts"
-            git push
-          fi
+      - name: Upload ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: Gemini-compact-archive-8-parts
+          path: Personal Archive/Gemini Upload/gemini-compact-archive-8-parts.zip
+          if-no-files-found: error
+          retention-days: 30
