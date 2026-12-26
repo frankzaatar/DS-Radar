@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build a deterministic, model-neutral My Music Radar curator package."""
+# Rebuild trigger: regenerate after package workflow concurrency fix.
 import csv, html, json, re, shutil, subprocess, unicodedata, zipfile
 from pathlib import Path
 
