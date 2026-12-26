@@ -1,0 +1,61 @@
+{
+  "package": "My Music Radar curator package",
+  "schema_version": 1,
+  "canonical_source": "GitHub repository frankzaatar/DS-Radar",
+  "source_commit": "0e169225e5d5cbb74fd82611a83248f2f47fc781",
+  "canonical_archive": {
+    "git_blob_sha1": "2bd21403f339e838e18848cfab097786a7d90e46",
+    "playlist_count": 386,
+    "track_entry_count": 9679
+  },
+  "compact_archive": {
+    "part_count": 8,
+    "playlist_count": 386,
+    "track_entry_count": 9679,
+    "parts": [
+      {
+        "file": "archive/compact-archive-part-1-of-8.json",
+        "git_blob_sha1": "0ff4a44591de819a95ab88948f703e3da8f6b517"
+      },
+      {
+        "file": "archive/compact-archive-part-2-of-8.json",
+        "git_blob_sha1": "d7fae64a7eaee10c925f0961e6ec62bf3dc7c793"
+      },
+      {
+        "file": "archive/compact-archive-part-3-of-8.json",
+        "git_blob_sha1": "be46acd06ebcdbd58cbd4acb35bfde77fb4bf22b"
+      },
+      {
+        "file": "archive/compact-archive-part-4-of-8.json",
+        "git_blob_sha1": "4f9f1cc1375e304963405de32fcd7a148a166be8"
+      },
+      {
+        "file": "archive/compact-archive-part-5-of-8.json",
+        "git_blob_sha1": "2b2de967ada7750d316bd1edd38b44b0bd46d8b6"
+      },
+      {
+        "file": "archive/compact-archive-part-6-of-8.json",
+        "git_blob_sha1": "f255d2b8e7a0950b8678f34cea24961138246f0b"
+      },
+      {
+        "file": "archive/compact-archive-part-7-of-8.json",
+        "git_blob_sha1": "ad9d6136007946772cbf91d2a95b04f4af88739e"
+      },
+      {
+        "file": "archive/compact-archive-part-8-of-8.json",
+        "git_blob_sha1": "ebbeba6b49650bec095d2f2e22d1f1f1719b1634"
+      }
+    ]
+  },
+  "daily5_history": {
+    "edition_count": 7,
+    "track_entry_count": 35,
+    "git_blob_sha1": "9ddc0354d126fba092c0faa4054a5a392b524ea4"
+  },
+  "dedupe_index": {
+    "file": "dedupe-index.tsv",
+    "entries": 9714,
+    "normalization": "Unicode NFKC + casefold + diacritic removal + punctuation/whitespace normalization; version words retained",
+    "note": "Convenience index only. Review candidate matches for recording identity; do not collapse remixes, covers, edits, demos, or live versions automatically."
+  }
+}
