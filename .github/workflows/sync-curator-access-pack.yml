@@ -1,0 +1,65 @@
+name: Sync public curator access pack
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'AGENTS.md'
+      - 'Playlist Rules/PLAYLIST_RULES.md'
+      - 'Personal Archive/Gemini Upload/CURATOR_ACCESS_PROTOCOL.md'
+      - 'Personal Archive/Gemini Upload/manifest.json'
+      - 'Personal Archive/Gemini Upload/compact-archive-part-*-of-8.json'
+      - 'Daily5/data/playlists.json'
+      - '.github/workflows/sync-curator-access-pack.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public curator files
+        run: |
+          set -euo pipefail
+          target='Daily5/curator-access/files'
+          mkdir -p "$target"
+          cp 'AGENTS.md' "$target/AGENTS.md"
+          cp 'Playlist Rules/PLAYLIST_RULES.md' "$target/PLAYLIST_RULES.md"
+          cp 'Personal Archive/Gemini Upload/CURATOR_ACCESS_PROTOCOL.md' "$target/CURATOR_ACCESS_PROTOCOL.md"
+          cp 'Personal Archive/Gemini Upload/manifest.json' "$target/manifest.json"
+          cp 'Daily5/data/playlists.json' "$target/daily5-history.json"
+          for i in {1..8}; do
+            src="Personal Archive/Gemini Upload/compact-archive-part-$i-of-8.json"
+            test -s "$src"
+            cp "$src" "$target/compact-archive-part-$i-of-8.json"
+          done
+          python - <<'PY'
+          import json, pathlib
+          base = pathlib.Path('Daily5/curator-access/files')
+          manifest = json.loads((base / 'manifest.json').read_text(encoding='utf-8'))
+          playlists = tracks = 0
+          for part in manifest['compact_archive']['parts']:
+              data = json.loads((base / pathlib.Path(part['path']).name).read_text(encoding='utf-8'))
+              assert data['part'] == f"{part['part']} of 8"
+              assert len(data['playlists']) == part['playlist_count']
+              count = sum(len(p.get('tracks', [])) for p in data['playlists'])
+              assert count == part['track_entry_count']
+              playlists += len(data['playlists'])
+              tracks += count
+          assert playlists == manifest['compact_archive']['total_playlist_count']
+          assert tracks == manifest['compact_archive']['total_track_entry_count']
+          print(f'Published curator pack: {playlists} playlists, {tracks} track entries.')
+          PY
+      - name: Commit refreshed files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Daily5/curator-access/files
+          if ! git diff --cached --quiet; then
+            git commit -m 'Sync public curator access pack'
+            git push
+          else
+            echo 'Curator access pack is already current.'
+          fi
