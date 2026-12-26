@@ -60,7 +60,7 @@ function renderPlaylist(item) {
       <span class="hero-caption">${escapeHTML(credit)}</span>
     </div>
     <div class="playlist-meta">
-      <div><p class="playlist-date">${escapeHTML(prettyDate(item.date))}</p><h2 class="playlist-title">${escapeHTML(item.title || "The Daily5 selection")}</h2></div>
+      <div><p class="playlist-date">${escapeHTML(prettyDate(item.date))}</p><p class="playlist-curator">Curated by ${escapeHTML(item.curator || "Dovi")}</p><h2 class="playlist-title">${escapeHTML(item.title || "The Daily5 selection")}</h2></div>
       <p class="playlist-note">${escapeHTML(item.note || "Five songs selected for a little daily discovery.")}</p>
     </div>
     <ol class="track-list">${tracks.map(renderTrack).join("")}</ol>
@@ -276,6 +276,7 @@ function archiveCard(item) {
       <img src="${escapeHTML(imageFor(item))}" alt="" loading="lazy">
       <div class="archive-card-body">
         <p class="archive-card-date">${escapeHTML(prettyDate(item.date))}</p>
+        <p class="archive-card-curator">Curated by ${escapeHTML(item.curator || "Dovi")}</p>
         <h2>${escapeHTML(item.title || "The Daily5 selection")}</h2>
         <p>${escapeHTML(item.note || summary)}</p>
         <span class="archive-card-count">${tracks.length} SONGS &nbsp; ↗</span>
