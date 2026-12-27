@@ -258,15 +258,36 @@ function setupSpotifyPlaylistActions(playlist) {
   });
 }
 
+function renderPostNavigation(items, index) {
+  const newer = index > 0 ? items[index - 1] : null;
+  const older = index >= 0 && index < items.length - 1 ? items[index + 1] : null;
+  const link = (item, direction, label) => item
+    ? `<a class="post-nav-link post-nav-${direction}" href="./?date=${encodeURIComponent(item.date)}" aria-label="${label}: ${escapeHTML(item.title || "Daily5 selection")}">
+        <span class="post-nav-direction">${label}</span>
+        <span class="post-nav-title">${escapeHTML(item.title || "The Daily5 selection")}</span>
+        <span class="post-nav-date">${escapeHTML(prettyDate(item.date))}</span>
+      </a>`
+    : `<span class="post-nav-link post-nav-disabled post-nav-${direction}" aria-disabled="true"><span class="post-nav-direction">${label}</span><span class="post-nav-title">No more posts</span></span>`;
+  return `<nav class="post-navigation" aria-label="Archive post navigation">
+    ${link(older, "previous", "← Previous")}
+    ${link(newer, "next", "Next →")}
+  </nav>`;
+}
+
 async function initHome() {
   const root = document.getElementById("latest-playlist");
   try {
     const items = await loadData();
     const requestedDate = new URLSearchParams(window.location.search).get("date");
     const selected = requestedDate ? items.find(item => item.date === requestedDate) : items[0];
-    root.innerHTML = selected
-      ? (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") + renderPlaylist(selected)
-      : renderEmpty();
+    if (selected) {
+      const selectedIndex = items.indexOf(selected);
+      root.innerHTML = (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") +
+        renderPlaylist(selected) +
+        (requestedDate ? renderPostNavigation(items, selectedIndex) : "");
+    } else {
+      root.innerHTML = renderEmpty();
+    }
     if (selected) {
       setupBandcampPlayers(root);
       let callbackError = "";
