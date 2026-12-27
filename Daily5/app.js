@@ -71,7 +71,7 @@ function renderPlaylist(item) {
   return `<article class="playlist">
     <div class="playlist-hero">
       <img src="${escapeHTML(image)}" alt="${escapeHTML(item.image && item.image.alt ? item.image.alt : "Artwork for this Daily5 playlist")}" onerror="this.src='${FALLBACK_IMAGE}'">
-      <span class="hero-caption">${escapeHTML(credit)}</span>
+      ${item.image && item.image.source ? `<a class="hero-caption" href="${escapeHTML(item.image.source)}" target="_blank" rel="noopener noreferrer" aria-label="View image source: ${escapeHTML(credit)}">${escapeHTML(credit)}</a>` : `<span class="hero-caption">${escapeHTML(credit)}</span>`}
     </div>
     <div class="playlist-meta">
       <div><p class="playlist-date">${escapeHTML(prettyDate(item.date))}</p><p class="playlist-curator">Curated by ${escapeHTML(item.curator || "Dovi")}</p><h2 class="playlist-title">${escapeHTML(item.title || "The Daily5 selection")}</h2></div>
