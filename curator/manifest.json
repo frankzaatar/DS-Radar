@@ -2,7 +2,7 @@
   "package": "My Music Radar curator package",
   "schema_version": 1,
   "canonical_source": "GitHub repository frankzaatar/DS-Radar",
-  "source_commit": "0699a0caa9bc0cb75d8b2446ccd2aa8e9bb2cdeb",
+  "source_commit": "595b88ee2d927b7c910792bff287a232d44819a4",
   "canonical_archive": {
     "git_blob_sha1": "2bd21403f339e838e18848cfab097786a7d90e46",
     "playlist_count": 386,
@@ -50,7 +50,7 @@
   "daily5_history": {
     "edition_count": 8,
     "track_entry_count": 40,
-    "git_blob_sha1": "1da1468af087f5b92ecaf88019531dba5d5ae948"
+    "git_blob_sha1": "11027554bb9746d77e65853bca32b5cd79aeb8e5"
   },
   "dedupe_index": {
     "file": "dedupe-index.tsv",
