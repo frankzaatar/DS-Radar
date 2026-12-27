@@ -79,7 +79,8 @@
           "apple_music_url": "https://music.apple.com/il/song/893175788"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2026-12-24-1"
     },
     {
       "date": "2026-12-25",
@@ -149,7 +150,8 @@
           "artwork_alt": "Q — The Voice Of Q album cover"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2026-12-25-2"
     },
     {
       "date": "2026-12-26",
@@ -214,7 +216,8 @@
           "album": "Mystic"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2026-12-26-3"
     },
     {
       "date": "2026-12-26",
@@ -285,7 +288,8 @@
           "spotify_album_url": "https://open.spotify.com/album/48a3f6QKcnP6Wuo4P96Uvj"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2026-12-26-3a"
     },
     {
       "date": "2026-12-26",
@@ -358,7 +362,8 @@
           "apple_music_url": "https://music.apple.com/us/song/1154111662"
         }
       ],
-      "curator": "Gemini"
+      "curator": "Gemini",
+      "id": "daily5-2026-12-26-4"
     },
     {
       "date": "2026-12-27",
@@ -440,7 +445,8 @@
           "note": "The YouTube Music link is the album; first-release year is listed as 1970, though some catalogues date the single to 1969."
         }
       ],
-      "curator": "Claude"
+      "curator": "Claude",
+      "id": "daily5-2026-12-27-5"
     },
     {
       "date": "2026-12-28",
@@ -512,7 +518,8 @@
           "spotify_album_url": "https://open.spotify.com/album/5Dpk8Sxrnri2zLVDUgDyrc"
         }
       ],
-      "curator": "Perplexity"
+      "curator": "Perplexity",
+      "id": "daily5-2026-12-28-6"
     },
     {
       "date": "2026-12-27",
@@ -583,7 +590,8 @@
           "album": "崩れた記録 Kuzureta Kiroku"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2026-12-27-7"
     }
   ]
 }
