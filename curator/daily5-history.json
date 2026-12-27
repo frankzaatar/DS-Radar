@@ -513,6 +513,77 @@
         }
       ],
       "curator": "Perplexity"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Daily5 #7 — Five familiar threads, pulled sideways",
+      "note": "A Stereolab arranger wanders into cinematic pop; Broadcast dissolves into library-music collage; Massive Attack gets a guitar-band rethink; Detroit electronics turn nocturnal; then Scotch Rolex closes with shō drones and shimmering gongs. Five detours connected by transformation rather than genre.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/bb9ab123-9da8-450e-9384-e7bc618e77bd/full/full/0/default.jpg",
+        "alt": "Edmond Lebel's sepia albumen photograph of an unusual collection of musical instruments, including horns, drums, bells and a xylophone",
+        "credit": "Edmond Lebel, Still Life of Musical Instruments, c. 1863 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access, CC0",
+        "source": "https://www.nga.gov/artworks/135199-still-life-musical-instruments"
+      },
+      "tracks": [
+        {
+          "title": "Checking In, Checking Out",
+          "artist": "The High Llamas",
+          "year": 1994,
+          "genre": "Chamber pop / orchestral pop",
+          "why": "Sean O’Hagan was an auxiliary member of Stereolab and supplied orchestral arrangements to their records; Stereolab turns up across five of your included playlists. Here he takes that compositional curiosity into a different, cinematic pop world: clipped guitar, lush harmonies and carefully placed orchestral colour, with a little Beach Boys and film-score sunshine filtered through a distinctly odd British sensibility.",
+          "spotify_album_url": "https://open.spotify.com/album/5MIElFmNmusJre2Ibu3G8R",
+          "youtube_url": "https://www.youtube.com/watch?v=aFwGXNrq_Gw",
+          "amazon_music_url": "https://music.amazon.com/tracks/B073N37X9C",
+          "album": "Gideon Gaye"
+        },
+        {
+          "title": "The Be Colony",
+          "artist": "Broadcast & The Focus Group",
+          "year": 2009,
+          "release_date": "2009-10-26",
+          "genre": "Hauntological psych-pop / sound collage",
+          "why": "Broadcast is a recurring thread in your archive, but this collaboration pushes them into stranger territory. Julian House of The Focus Group folds found sounds and library-music fragments into Broadcast’s dreamy psych-pop; Trish Keenan’s sweet melody sits inside a little haunted-radio world that keeps changing at the edges.",
+          "bandcamp_url": "https://broadcast.bandcamp.com/track/the-be-colony",
+          "apple_music_url": "https://music.apple.com/us/song/330778250",
+          "album": "Broadcast and The Focus Group Investigate Witch Cults of the Radio Age"
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Deep Sea Diver",
+          "year": 2026,
+          "release_date": "2026-07-14",
+          "genre": "Alternative rock / cover",
+          "why": "Massive Attack’s original is already part of your archive; this is a genuinely different recording, not a repeat. Jessica Dobson has said she grew up loving the original and wanted to inhabit its atmosphere, then turns that floating trip-hop classic into a more revved-up, guitar-led alternative reading. It is a useful test of how much a song can change while keeping its emotional centre.",
+          "youtube_url": "https://www.youtube.com/watch?v=M5XuzYvC_nk",
+          "apple_music_url": "https://music.apple.com/us/album/teardrop-single/6777175584",
+          "bandcamp_url": "https://thedeepseadiver.bandcamp.com/album/teardrop",
+          "album": "Teardrop"
+        },
+        {
+          "title": "Dizzy",
+          "artist": "Matthew Dear",
+          "year": 2026,
+          "release_date": "2026-11-11",
+          "genre": "Dark electronic pop / minimal techno",
+          "why": "A direct bridge between two strong archive threads: Depeche Mode and The Chemical Brothers. Dear has remixed the latter, while this new single brings back his darker avant-pop with buzzing riffs and distorted, Depeche-like kicks. The result sits between a nocturnal synth-rock song and a Detroit producer’s tightly controlled club instincts.",
+          "spotify_url": "https://open.spotify.com/track/4mYcrBVBKX6xmWOLDlFOnJ",
+          "apple_music_url": "https://music.apple.com/us/album/dizzy-single/6808384028",
+          "bandcamp_url": "https://matthewdear.bandcamp.com/track/dizzy",
+          "album": "Dizzy"
+        },
+        {
+          "title": "影光楽 Eikouraku",
+          "artist": "Scotch Rolex",
+          "year": 2026,
+          "release_date": "2026-12-03",
+          "genre": "Experimental electronic / electroacoustic",
+          "why": "The left turn. The track’s pounding centre is framed by a tense, droning shō-like ensemble on one side and shimmering gongs on the other; the sections stay distinct, so the percussion’s clang and resonance become part of the composition. Scotch Rolex is usually more maximal and playful, making this austere, rhythm-focused new direction especially intriguing.",
+          "bandcamp_url": "https://svbkvlt.bandcamp.com/track/eikouraku",
+          "album": "崩れた記録 Kuzureta Kiroku"
+        }
+      ],
+      "curator": "ChatGPT"
     }
   ]
 }
