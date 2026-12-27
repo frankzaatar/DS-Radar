@@ -170,8 +170,9 @@ async function handleSpotifyCallback() {
   const query=new URLSearchParams(window.location.search), code=query.get("code"), error=query.get("error");
   if(!code&&!error) return;
   const savedState=sessionStorage.getItem("daily5_spotify_state"), state=query.get("state"), verifier=sessionStorage.getItem("daily5_spotify_verifier");
-  const date=query.get("date");
-  history.replaceState({},document.title,window.location.pathname+(date?"?date="+encodeURIComponent(date):""));
+  const post=query.get("post"), date=query.get("date");
+  const permalink = post ? "?post="+encodeURIComponent(post) : date ? "?date="+encodeURIComponent(date) : "";
+  history.replaceState({},document.title,window.location.pathname+permalink);
   sessionStorage.removeItem("daily5_spotify_state"); sessionStorage.removeItem("daily5_spotify_verifier");
   if(error) throw new Error("Spotify authorization was cancelled.");
   if(!savedState||state!==savedState||!verifier) throw new Error("Spotify sign-in could not be verified. Please try again.");
@@ -262,7 +263,7 @@ function renderPostNavigation(items, index) {
   const newer = index > 0 ? items[index - 1] : null;
   const older = index >= 0 && index < items.length - 1 ? items[index + 1] : null;
   const link = (item, direction, label) => item
-    ? `<a class="post-nav-link post-nav-${direction}" href="./?date=${encodeURIComponent(item.date)}" aria-label="${label}: ${escapeHTML(item.title || "Daily5 selection")}">
+    ? `<a class="post-nav-link post-nav-${direction}" href="./?post=${encodeURIComponent(item.id)}" aria-label="${label}: ${escapeHTML(item.title || "Daily5 selection")}">
         <span class="post-nav-direction">${label}</span>
         <span class="post-nav-title">${escapeHTML(item.title || "The Daily5 selection")}</span>
         <span class="post-nav-date">${escapeHTML(prettyDate(item.date))}</span>
@@ -278,13 +279,18 @@ async function initHome() {
   const root = document.getElementById("latest-playlist");
   try {
     const items = await loadData();
-    const requestedDate = new URLSearchParams(window.location.search).get("date");
-    const selected = requestedDate ? items.find(item => item.date === requestedDate) : items[0];
+    const params = new URLSearchParams(window.location.search);
+    const requestedPost = params.get("post");
+    const requestedDate = params.get("date");
+    const selected = requestedPost
+      ? items.find(item => item.id === requestedPost)
+      : requestedDate ? items.find(item => item.date === requestedDate) : items[0];
+    const isArchivePost = Boolean(requestedPost || requestedDate);
     if (selected) {
       const selectedIndex = items.indexOf(selected);
-      root.innerHTML = (requestedDate ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") +
+      root.innerHTML = (isArchivePost ? '<p class="archive-back"><a href="archive.html">← Back to archive</a></p>' : "") +
         renderPlaylist(selected) +
-        (requestedDate ? renderPostNavigation(items, selectedIndex) : "");
+        (isArchivePost ? renderPostNavigation(items, selectedIndex) : "");
     } else {
       root.innerHTML = renderEmpty();
     }
