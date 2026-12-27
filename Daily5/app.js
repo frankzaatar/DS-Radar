@@ -313,7 +313,7 @@ function archiveCard(item) {
   const tracks = Array.isArray(item.tracks) ? item.tracks : [];
   const summary = tracks.slice(0, 3).map(track => track.title).filter(Boolean).join(" · ");
   return `<article class="archive-card">
-    <a href="./?date=${encodeURIComponent(item.date)}" aria-label="Open playlist for ${escapeHTML(prettyDate(item.date))}">
+    <a href="./?post=${encodeURIComponent(item.id || item.date)}" aria-label="Open ${escapeHTML(item.title || "Daily5 playlist")}">
       <img src="${escapeHTML(imageFor(item))}" alt="" loading="lazy">
       <div class="archive-card-body">
         <p class="archive-card-date">${escapeHTML(prettyDate(item.date))}</p>
