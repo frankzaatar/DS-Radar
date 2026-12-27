@@ -30,7 +30,7 @@ h1 em { color: var(--accent); font-weight: 500; }
 .playlist-hero { position: relative; height: clamp(210px, 33vw, 350px); overflow: hidden; border-radius: 3px; background: #d8d1c2; }
 .playlist-hero img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .playlist-hero:after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(20,20,18,.55)); pointer-events: none; }
-.hero-caption { position: absolute; z-index: 1; bottom: 22px; left: 27px; color: white; font-size: 10px; letter-spacing: .4px; text-shadow: 0 1px 5px #222; }
+.hero-caption { position: absolute; z-index: 1; bottom: 22px; left: 27px; color: white; font-size: 10px; letter-spacing: .4px; text-shadow: 0 1px 5px #222; text-decoration: none; cursor: pointer; }\n.hero-caption[href]:hover { text-decoration: underline; text-underline-offset: 3px; }\n.hero-caption[href]:focus-visible { outline: 2px solid white; outline-offset: 4px; }
 .playlist-meta { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding: 27px 0 19px; border-bottom: 1px solid var(--line); }
 .playlist-date { margin: 0 0 7px; color: var(--muted); font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; }
 .playlist-title { margin: 0; font: 500 31px/1.2 var(--serif); }
