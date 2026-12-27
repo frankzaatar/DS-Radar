@@ -2,7 +2,7 @@
   "package": "My Music Radar curator package",
   "schema_version": 1,
   "canonical_source": "GitHub repository frankzaatar/DS-Radar",
-  "source_commit": "595b88ee2d927b7c910792bff287a232d44819a4",
+  "source_commit": "8089da3f4227b171288acce313a7eda82c765414",
   "canonical_archive": {
     "git_blob_sha1": "2bd21403f339e838e18848cfab097786a7d90e46",
     "playlist_count": 386,
@@ -48,13 +48,13 @@
     ]
   },
   "daily5_history": {
-    "edition_count": 8,
-    "track_entry_count": 40,
-    "git_blob_sha1": "11027554bb9746d77e65853bca32b5cd79aeb8e5"
+    "edition_count": 9,
+    "track_entry_count": 45,
+    "git_blob_sha1": "9a63701c853582f8793f613374e7c3c673ae80d7"
   },
   "dedupe_index": {
     "file": "dedupe-index.tsv",
-    "entries": 9719,
+    "entries": 9724,
     "normalization": "Unicode NFKC + casefold + diacritic removal + punctuation/whitespace normalization; version words retained",
     "note": "Convenience index only. Review candidate matches for recording identity; do not collapse remixes, covers, edits, demos, or live versions automatically."
   }

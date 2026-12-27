@@ -592,6 +592,80 @@
       ],
       "curator": "ChatGPT",
       "id": "daily5-8"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Daily5 #9 — Soft machines, slightly off-centre",
+      "note": "Five tracks that keep their emotional centre while the framing drifts: intimate keyboard balladry, Bristol song-form in a haze, Yu Su and Seefeel's dubby guitar-electronics, Vanishing Twin's percussive psych-pop, and a 1968 oscillator primitive that still sounds like the future misremembered.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/e28edc45-db45-4ebe-981c-73fa755dd503/full/full/0/default.jpg",
+        "alt": "Paul Klee's abstract composition of intersecting architectural lines, blocks and bright circles",
+        "credit": "Paul Klee, Baum und Architektur--Rhythmen (Tree and Architecture--Rhythms), 1920 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access (CC0)",
+        "source": "https://www.nga.gov/artworks/130844-baum-und-architektur-rhythmen-tree-and-architecture-rhythms"
+      },
+      "tracks": [
+        {
+          "title": "How long has it been",
+          "artist": "Reckonwrong",
+          "year": 2026,
+          "release_date": "2026-03-25",
+          "genre": "Experimental pop / intimate electronic ballad",
+          "why": "Alex Peringer's debut album gathers intimate ballads and keyboard miniatures. The title track brings that small-scale, slightly unsettled songwriting to the front: a gentle opening that still carries the off-centre instincts of his earlier leftfield electronic work.",
+          "album": "How long has it been?",
+          "youtube_url": "https://www.youtube.com/watch?v=7OLibn63y7A",
+          "bandcamp_album_url": "https://new-year.bandcamp.com/album/how-long-has-it-been"
+        },
+        {
+          "title": "Somewhere Good",
+          "artist": "Tara Clerkin Trio",
+          "year": 2026,
+          "release_date": "2026-03-12",
+          "genre": "Experimental song / dubby psych / art-pop",
+          "why": "A song-shaped piece that leaves plenty of air for dubby haze, unusual textures and slow structural shifts. Its melodic centre remains clear even as the arrangement keeps changing around it, opening the playlist out without abandoning its intimacy.",
+          "album": "Somewhere Good",
+          "spotify_album_url": "https://open.spotify.com/album/4dGGdBotbFZuEYfuTdtFB6",
+          "apple_music_url": "https://music.apple.com/us/album/somewhere-good-single/1878806014",
+          "bandcamp_url": "https://taraclerkintrio.bandcamp.com/track/somewhere-good",
+          "note": "The Spotify link opens the album; the selected track is track 6. The original single appeared March 12, 2026; the album followed June 5."
+        },
+        {
+          "title": "One Place After Another (feat. Seefeel)",
+          "artist": "Yu Su",
+          "year": 2026,
+          "release_date": "2026-04-24",
+          "genre": "Ambient / dub-leaning electronic",
+          "why": "Yu Su's voice is joined by Sarah Peacock's, while Mark Clifford's gauzy guitar brings Seefeel's tactile guitar-electronic language into a warm, hazy drift. It is the edition's clearest meeting point between contemporary production and an older experimental lineage.",
+          "album": "Foundry",
+          "apple_music_url": "https://music.apple.com/us/song/1892129207",
+          "bandcamp_url": "https://yusu.bandcamp.com/track/one-place-after-another-ft-seefeel"
+        },
+        {
+          "title": "Familiar Fruit",
+          "artist": "Vanishing Twin",
+          "year": 2026,
+          "release_date": "2026-10-02",
+          "genre": "Psychedelic pop / experimental",
+          "why": "Vanishing Twin fold psychedelic pop into a more oblique, collage-minded sound world. Valentina Magaletti's percussive presence gives the music a physical, restless edge, while the track's shifting textures keep it connected to the playlist's interest in transformation rather than genre labels.",
+          "album": "Archives",
+          "bandcamp_url": "https://vanishingtwinmusic.bandcamp.com/track/familiar-fruit",
+          "qobuz_album_url": "https://www.qobuz.com/ie-en/album/archives-vanishing-twin/zm2yvwd0zmfpv"
+        },
+        {
+          "title": "Oscillations",
+          "artist": "Silver Apples",
+          "year": 1968,
+          "release_date": "1968-06-01",
+          "genre": "Early electronic / proto-synth",
+          "why": "The historical counterweight: Simeon's oscillators and Danny Taylor's drums reduce the whole idea to a hypnotic, handmade pulse. After the softer contemporary machines earlier in the sequence, this original 1968 recording sounds less like a period piece than a prototype that never stopped pointing forward.",
+          "album": "Silver Apples",
+          "spotify_url": "https://open.spotify.com/track/10iyrkqHdykjmBG9ZuiQKy",
+          "apple_music_url": "https://music.apple.com/us/song/1444073525",
+          "youtube_url": "https://www.youtube.com/watch?v=7HTOmW-fJ_4"
+        }
+      ],
+      "curator": "Grok",
+      "id": "daily5-9"
     }
   ]
 }
