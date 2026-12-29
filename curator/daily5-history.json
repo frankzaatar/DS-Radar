@@ -522,6 +522,80 @@
       "id": "daily5-6"
     },
     {
+      "date": "2026-12-29",
+      "title": "Daily5 #7 — The voice becomes the instrument",
+      "note": "Tuesday special: five different ways of making the human voice do more than carry lyrics. A wordless melody is reimagined by Björk and strings; a vocoder loop becomes a hypnotic pulse; layered takes grow into a slow electronic crescendo; spoken fragments turn into sound poetry; and a Belfast jazz-punk band lets speech, singing and shouting collide. The archive's Imogen Heap — Hide and Seek — is one starting clue, while its recurring Björk selections lead to a particularly unexpected reinterpretation.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/68800150-51ce-4fc5-9917-83a98736a1b7/full/full/0/default.jpg?attachment_filename=a_chorus_of_singers_1944.5.108.jpg",
+        "alt": "William Hogarth's animated etching of a crowded group singing together, some holding sheet music.",
+        "credit": "William Hogarth, A Chorus of Singers, 1732 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access, CC0",
+        "source": "https://www.nga.gov/artworks/30454-chorus-singers"
+      },
+      "tracks": [
+        {
+          "title": "Gotham Lullaby (feat. Björk With The Brodsky Quartet)",
+          "artist": "Meredith Monk",
+          "year": 2012,
+          "release_date": "2012-02-20",
+          "genre": "Vocal minimalism / chamber music",
+          "why": "A direct bridge from the archive's recurring Björk selections (13 included playlists) into a less expected corner: Björk sings Meredith Monk's wordless composition with the Brodsky Quartet. The voice and strings seem to exchange roles, so the melody feels almost instrumental. This recording was released on Monk Mix in 2012; it is a distinct interpretation, not Monk's original recording.",
+          "spotify_url": "https://open.spotify.com/track/5ZPZazijXuZK4gWuGCWNJn",
+          "apple_music_url": "https://music.apple.com/us/song/503239052",
+          "youtube_url": "https://www.youtube.com/watch?v=fbxBt_BNk1E",
+          "album": "Monk Mix: Remixes & Interpretations of Music by Meredith Monk, Vol. 1"
+        },
+        {
+          "title": "O Superman",
+          "artist": "Laurie Anderson",
+          "year": 1981,
+          "release_date": "1981-10",
+          "genre": "Minimalist electronic / art-pop",
+          "why": "The archive's Imogen Heap — Hide and Seek — is a useful starting point; Anderson takes the processed-voice idea back to its stark early-1980s New York art-pop roots. A repeated vocal phrase, vocoder and delay become the pulse and harmonic fabric, making one human voice sound like a whole electronic ensemble.",
+          "spotify_url": "https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR",
+          "apple_music_url": "https://music.apple.com/us/song/40455526",
+          "youtube_url": "https://www.youtube.com/watch?v=Vkfpi2H8tOE",
+          "album": "Big Science"
+        },
+        {
+          "title": "I Never Learnt To Share",
+          "artist": "James Blake",
+          "year": 2011,
+          "genre": "Post-dubstep / electronic soul",
+          "why": "A different kind of voice-loop composition: several takes of Blake's own voice accumulate into the arrangement, with the beat held back until well into the track. That gradual build connects with the archive's Burial/Four Tet/James Holden side, but the emotional centre is unusually exposed and human. Spotify and Apple links open the album; this is track 4 on the Spotify edition.",
+          "spotify_album_url": "https://open.spotify.com/album/4L9qXAXmnMEIvnvG8xon3F",
+          "apple_music_url": "https://music.apple.com/us/album/james-blake/1440797243",
+          "youtube_url": "https://www.youtube.com/watch?v=b1PYy3fELpY",
+          "album": "James Blake",
+          "note": "The YouTube link is an official live performance; the Spotify and Apple Music links are the studio album."
+        },
+        {
+          "title": "In Future Memory of the Mushroom House",
+          "artist": "Asha Sheshadri",
+          "year": 2026,
+          "release_date": "2026-07-30",
+          "genre": "Sound poetry / musique concrète / spoken word",
+          "why": "The most collage-like entry: a spoken voice doubles into echoes, then loops and changes shape, while field recordings become part of the composition. It moves from narration towards rhythm and texture, a fresh extension of the archive's appetite for sound design and music that sits just outside song form.",
+          "bandcamp_url": "https://regionalbears.bandcamp.com/track/in-future-memory-of-the-mushroom-house",
+          "album": "Will you try to stand by me and look at something beautiful"
+        },
+        {
+          "title": "Haha",
+          "artist": "Robocobra Quartet",
+          "year": 2026,
+          "release_date": "2026-11-13",
+          "genre": "Experimental jazz / post-punk / spoken word",
+          "why": "A lively, funny way out: Chris W Ryan switches between spoken, sung and shouted delivery, with digital alterations threaded through rolling bass, saxophone and distortion. It keeps the voice in constant motion, and the dry humour stops this exploration of vocal technique from becoming solemn.",
+          "bandcamp_url": "https://robocobraquartet.bandcamp.com/track/haha",
+          "apple_music_album_url": "https://music.apple.com/us/album/hundred-pieces/6830766576",
+          "album": "Hundred Pieces",
+          "note": "The Apple Music link opens the 100-track album; Haha is track 23. The Bandcamp link is the exact track."
+        }
+      ],
+      "curator": "ChatGPT",
+      "id": "daily5-7"
+    },
+    {
       "date": "2026-12-30",
       "title": "Daily5 #8 — Five familiar threads, pulled sideways",
       "note": "A Stereolab arranger wanders into cinematic pop; Broadcast dissolves into library-music collage; Massive Attack gets a guitar-band rethink; Detroit electronics turn nocturnal; then Scotch Rolex closes with shō drones and shimmering gongs. Five detours connected by transformation rather than genre.",
