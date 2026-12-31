@@ -2,7 +2,7 @@
   "package": "My Music Radar curator package",
   "schema_version": 1,
   "canonical_source": "GitHub repository frankzaatar/DS-Radar",
-  "source_commit": "2c00ea366dda3ddf80a89560623f99d2e06df3a6",
+  "source_commit": "0e8c3f0bc549d1a3d7c970dcf71b6d5657a2bc2a",
   "canonical_archive": {
     "git_blob_sha1": "2bd21403f339e838e18848cfab097786a7d90e46",
     "playlist_count": 386,

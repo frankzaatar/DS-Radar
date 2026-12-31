@@ -7,10 +7,10 @@ This protocol applies to every AI curator, agent, script, or person preparing a 
 Report these as independent results:
 
 1. **Repository access** — which required files were actually retrieved, in full, and whether access was read-only or included write capability.
-2. **Archive verification** — whether every compact archive part passed the manifest checks, and whether the separate Daily5 history was checked for repeats. No personal-archive duplicate check is required.
+2. **Archive verification** — whether every compact archive part passed the manifest checks and whether the complete personal archive and published Daily5 history were checked programmatically for duplicates.
 3. **Curation quality** — the musical judgment, discovery, sequencing, metadata accuracy, and listening-link quality of the proposed edition.
 
-A successful connection is not proof of a complete archive read. A complete archive read is not a duplicate check and must not be used as one. Neither is a measure of curation quality.
+A successful connection is not proof of a complete archive read. A complete archive read is not proof of a correct duplicate check. Neither is a measure of curation quality.
 
 ## 2. Required first step: repository and rules access
 
@@ -42,17 +42,18 @@ A pass requires all eight parts to pass. If the environment cannot compute or ve
 
 The manifest is tied to the canonical archive's Git blob SHA. If the canonical archive changes, the compact package and manifest must be regenerated and revalidated before they are used as a complete snapshot.
 
-## 4. Daily5-history repeat checking
+## 4. Duplicate checking
 
 For every proposed Daily5 track, check against:
 
+- all 9,679 track entries in the complete personal archive snapshot; and
 - every track in the existing `Daily5/data/playlists.json` publication history.
 
-The comparison must cover the complete `Daily5/data/playlists.json` history and report the number of Daily5 entries and track entries actually loaded. Compare normalized artist/title pairs, not title alone. Normalization may standardize Unicode, case, whitespace, and punctuation, but must not erase meaningful version information. Do not compare against the personal archive.
+The comparison must be programmatic and must report the number of archive entries and Daily5 entries actually loaded. Compare normalized artist/title pairs, not title alone. Normalization may standardize Unicode, case, whitespace, and punctuation, but must not erase meaningful version information.
 
 Treat live versions, remixes, edits, demos, remasters, covers, alternate recordings, and featured-artist credits carefully. Do not automatically collapse distinct recordings into one match. Surface uncertain or near matches for human review.
 
-A manual skim, partial Daily5-history read, title-only search, or unverified model assertion is not a complete repeat check. If a deterministic comparison cannot be run, report **Daily5 repeat check incomplete** and list the limitation. Never claim that a proposal is clear of Daily5 repeats unless the complete history was loaded and compared.
+A manual skim, partial archive read, title-only search, or unverified model assertion is not a complete duplicate check. If a deterministic comparison cannot be run, report **duplicate check incomplete** and list the limitation. Never claim that a proposal is duplicate-free unless both datasets were fully loaded and compared.
 
 ## 5. Required curator report
 
@@ -62,7 +63,7 @@ Include a short verification report with:
 - Rules: whether `AGENTS.md` and `PLAYLIST_RULES.md` were read in full.
 - Archive integrity: parts passed out of 8; playlists and track entries counted; checksum status.
 - Daily5 history: number of editions and track entries loaded.
-- Daily5-history repeat check: complete / incomplete; method; exact matches and possible matches. No personal-archive duplicate audit is performed or required.
+- Duplicate check: complete / incomplete; method; exact matches and possible matches.
 - Curation: assessed separately from access and verification.
 
 Do not use a single overall "verified" or "complete" label to hide a failure in one of these dimensions.
