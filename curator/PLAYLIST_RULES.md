@@ -37,7 +37,7 @@ Calculate affinity at the playlist level, not by giving more weight to larger se
 - One-off selections matter: an unusual single appearance may reveal an important interest and should not be discarded as noise.
 - Interpret ספיישלים in their editorial context. Distinguish genuine musical taste from a one-time subject, tribute, theme, or editorial requirement.
 - Do not assume that absence from the archive means dislike. Use the archive to discover affinities and useful connections, while remaining open to unexpected discoveries.
-- Avoid recommending exact tracks already present in the personal archive or Daily5 history when practical. Do not impose a blanket ban on an artist simply because that artist appears in the archive.
+- Do not compare candidate tracks against the personal archive or avoid them merely because they appear there. The personal archive is a taste-analysis and musical-connection resource, not a duplicate blacklist. Check repeats only against the complete Daily5 publication history.
 
 ## 3A. Foundational taste philosophy — the spirit of לא אחיד ברמתו
 
@@ -57,7 +57,7 @@ The title לא אחיד ברמתו captures a productive tension between careful
 
 Practical recommendation test: beyond asking whether a candidate resembles something the user has liked, ask what might make it unexpectedly interesting to this listener. Is there a surprising stylistic turn, a compelling reinterpretation, an unusual sound or production detail, a meaningful associative bridge, an emotional/melodic reward, or a playful oddity? Prefer candidates with a concrete answer. Across an edition, balance familiarity and discovery, coherence and contrast, beauty and strangeness. Never sacrifice track quality or factual accuracy merely to satisfy a conceptual category.
 
-This philosophy applies to regular Daily5, Tuesday specials, and all future My Music Radar profiling, ranking, discovery, and product design. Existing operational constraints (five tracks, recent original release, duplicate exclusion, verification, archive scope, equal playlist weighting, and publishing boundaries) remain in force.
+This philosophy applies to regular Daily5, Tuesday specials, and all future My Music Radar profiling, ranking, discovery, and product design. Existing operational constraints (five tracks, recent original release, Daily5-history duplicate exclusion, verification, archive scope, equal playlist weighting, and publishing boundaries) remain in force.
 
 ## 4. Daily5 recommendation method: personal musical connections
 
@@ -114,16 +114,17 @@ For each Daily5 edition:
 - Do not change unrelated files or projects.
 - Do not claim that a playlist was published unless the GitHub write succeeded and was confirmed.
 - If a required track detail, link, release date, artwork license, or source file cannot be verified, be transparent; do not fabricate it.
-## 6. Mandatory Daily5 duplicate exclusion
+## 6. Daily5-history duplicate exclusion (only)
 
 Before creating every new Daily5 edition, read the current complete `Daily5/data/playlists.json` file from GitHub and inspect every existing playlist entry in it.
 
-- Exclude every track already present anywhere in the Daily5 archive. This is a strict rule, not a preference.
+- Exclude every track already present anywhere in `Daily5/data/playlists.json`. This is a strict rule, not a preference.
+- The personal archive is not part of this duplicate check. Never compare candidate tracks against it, run an archive duplicate audit, or require a dedupe index for selection.
 - Match duplicates by recording identity, using artist plus track title and checking alternate spellings, featured-artist credits, punctuation, and versions/remixes where needed. Do not recommend the same recording under a slightly different title or artist string.
 - Do not re-add a track simply because it is newly popular, newly remastered, or newly uploaded. A genuinely different recording/version may be considered only when it is musically distinct and clearly identified.
-- Check the archive immediately before finalizing the five selections, not just from a remembered or cached list.
+- Re-fetch and check the complete Daily5 history immediately before finalizing the five selections, not just from a remembered or cached list.
 - If `Daily5/data/playlists.json` cannot be fetched or parsed completely, do not create or publish a playlist until the issue is resolved. Report the limitation instead.
-- This exclusion applies to all historical Daily5 editions, not only the most recent one. The personal archive remains a separate taste reference and its duplicate-avoidance guidance remains as described above.
+- This exclusion applies to all historical Daily5 editions, not only the most recent one. The personal archive remains a separate taste reference only; it has no duplicate-avoidance requirement.
 
 ## 7. Broad, balanced, platform-independent music discovery
 
