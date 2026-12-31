@@ -18,6 +18,6 @@ Before any external or independent curator performs taste analysis or proposes a
 
 - The curator must read `Personal Archive/Gemini Upload/manifest.json` first, then retrieve and validate all eight compact archive parts against it.
 - The compact parts are a portable read package; the canonical source remains `Personal Archive/playlist-archive.json`.
-- Require separate, explicit reporting of repository access, archive integrity, programmatic duplicate-check completeness, and curation quality.
-- A complete duplicate audit must compare the proposal against the entire personal archive and the separate `Daily5/data/playlists.json` history. Partial/manual checks must be labelled incomplete.
+- Require separate, explicit reporting of repository access, archive integrity, Daily5-history repeat-check completeness, and curation quality.
+- Check proposed tracks only against the complete `Daily5/data/playlists.json` history for repeats. Never compare proposals against the personal archive; it is used only for taste analysis and musical connections. Partial/manual Daily5 checks must be labelled incomplete.
 - Passing the access protocol does not authorize publishing or repository edits. Publishing requires separate explicit authorization. Never edit the personal archive without the user's explicit request.
