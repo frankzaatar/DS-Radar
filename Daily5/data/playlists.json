@@ -740,6 +740,82 @@
       ],
       "curator": "Grok",
       "id": "daily5-9"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Daily5 #10 — Familiar circuitry, new detours",
+      "note": "A regular Thursday edition, not a themed special. The route begins with the archive's recurring electronic and alternative threads—Depeche Mode, Radiohead, Beck and Soulwax—but follows them outward through side projects, collaborators and transformations instead of repeating familiar names. Ulver's new breakbeat haze leads into Alan Wilder's Recoil reworking of a glam-rock song; Thom Yorke's Atoms for Peace brings electronic pulse and live players together; Soulwax turn an art-pop song into a euphoric club remix; and Keanu Nelson's new Mad Professor dub closes the loop with a very different kind of rhythmic imagination.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/8d7eff38-fff0-4f9b-9e36-9088b412864e/full/full/0/default.jpg?attachment_filename=the_old_musician_1963.10.162.jpg",
+        "alt": "Édouard Manet's The Old Musician: a seated violinist surrounded by a loosely assembled group of people outdoors.",
+        "credit": "Édouard Manet, The Old Musician, 1862 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access",
+        "source": "https://www.nga.gov/artworks/46637-old-musician"
+      },
+      "tracks": [
+        {
+          "title": "Shadows of '96",
+          "artist": "Ulver",
+          "year": 2026,
+          "release_date": "2026-11-25",
+          "genre": "Ambient electronica / breakbeat",
+          "why": "The archive's long-running electronic and alternative threads include Depeche Mode, The Chemical Brothers and Radiohead; Ulver's current reinvention is a fresh route into that territory. Glassy tones and a hesitant organ gradually give way to dusty breakbeats, supple bass and a melody with a blurred, late-night glow. It feels nostalgic without simply looking backwards.",
+          "album": "Neverland II",
+          "bandcamp_url": "https://ulver.bandcamp.com/track/shadows-of-96",
+          "youtube_url": "https://www.youtube.com/watch?v=zhXbPt8lOSY",
+          "note": "First advance single from Neverland II; the album's full digital release is December 31, 2026."
+        },
+        {
+          "title": "Faith Healer",
+          "artist": "Recoil",
+          "year": 1992,
+          "genre": "Industrial electronic rock / glam-rock cover",
+          "why": "A particularly rewarding Depeche Mode side road: Alan Wilder's Recoil project, with Nitzer Ebb's Douglas McCarthy on vocals, turns the Sensational Alex Harvey Band's glam-rock 'Faith Healer' into tense, propulsive electronic rock. The shift in arrangement and atmosphere is the attraction; it is a cover that becomes its own strange machine.",
+          "album": "Bloodline",
+          "youtube_url": "https://www.youtube.com/watch?v=eE5Uqevqk4I",
+          "apple_music_url": "https://music.apple.com/us/song/827823920",
+          "note": "The YouTube link is the official Recoil video. Apple Music links to the 2010 remaster of the original 1992 recording."
+        },
+        {
+          "title": "Default",
+          "artist": "Atoms For Peace",
+          "year": 2012,
+          "release_date": "2012-09-11",
+          "genre": "Electronic / experimental rock",
+          "why": "The Radiohead thread meets the Beck thread through the personnel: Thom Yorke leads Atoms for Peace, Nigel Godrich produces, and Joey Waronker—also a Beck collaborator—plays drums, alongside Flea and Mauro Refosco. The skittering electronic pulse and restless live percussion make the group's electronic-meets-human approach audible rather than theoretical.",
+          "album": "Default / What the Eyeballs Did",
+          "spotify_url": "https://open.spotify.com/track/4SuCydRvxN5EgnC9jvJlQN",
+          "apple_music_url": "https://music.apple.com/us/album/default-what-the-eyeballs-did-single/6786281904",
+          "youtube_url": "https://www.youtube.com/watch?v=yxWBd840E9g"
+        },
+        {
+          "title": "Cliché (Soulwax Remix)",
+          "artist": "Charlotte Adigéry & Bolis Pupul",
+          "year": 2022,
+          "release_date": "2022-07-27",
+          "genre": "Indie dance / electro",
+          "why": "Soulwax is one of the archive's most recurrent names. Rather than another Soulwax original, this is their reworking of Charlotte Adigéry and Bolis Pupul's 'Cliché': a playful, sharply constructed art-pop idea blown into a six-minute, synth-heavy four-to-the-floor rush. The remix changes the track's centre of gravity without losing its cheeky character.",
+          "album": "Cliché (Soulwax Remix) - Single",
+          "spotify_url": "https://open.spotify.com/album/6rsdi2mdgjHpe91LgEXXtZ",
+          "apple_music_url": "https://music.apple.com/us/album/clich%C3%A9-soulwax-remix-single/1632658892",
+          "youtube_url": "https://www.youtube.com/watch?v=jTMNSmGjl64",
+          "bandcamp_url": "https://charlotteandbolis.bandcamp.com/track/clich-soulwax-remix-2"
+        },
+        {
+          "title": "Ngayunya Kungkangku Wangkapayi (Mad Professor Dub 2)",
+          "artist": "Keanu Nelson & Mad Professor",
+          "year": 2026,
+          "release_date": "2026-12-02",
+          "genre": "Luritja song / experimental dub",
+          "why": "The left turn: Luritja artist Keanu Nelson's off-kilter melody meets Yuta Matsumura's DIY production, then Mad Professor stretches it into a dub with analogue tape-delay trails and additional percussion from Black Steel, King Karmz and Joe Ariwa. That leap from Papunya to the Ariwa dub tradition gives the edition a human, rhythmic landing after the electronics.",
+          "album": "Ngayunya Kungkangku Wangkapayi",
+          "bandcamp_url": "https://keanunelson.bandcamp.com/track/ngayunya-kungkangku-wangkapayi-mad-professor-dub-2",
+          "amazon_music_url": "https://music.amazon.com/tracks/B0HT25KLJY",
+          "note": "This is the distinct Mad Professor Dub 2 version, released December 2, 2026—not the original October single mix."
+        }
+      ],
+      "curator": "ChatGPT",
+      "id": "daily5-10"
     }
   ]
 }
