@@ -2,72 +2,73 @@
 
 This protocol applies to every AI curator, agent, script, or person preparing a Daily5 proposal from My Music Radar materials.
 
-## 1. Separate the three jobs
+## 1. Keep access, integrity, duplicate checking, and curation separate
 
-Report these as independent results:
+Report these independently:
 
-1. **Repository access** — which required files were actually retrieved, in full, and whether access was read-only or included write capability.
-2. **Archive verification** — whether every compact archive part passed the manifest checks and whether the complete personal archive and published Daily5 history were checked programmatically for duplicates.
-3. **Curation quality** — the musical judgment, discovery, sequencing, metadata accuracy, and listening-link quality of the proposed edition.
+1. **Repository access** — which required files were retrieved in full, and whether access was read-only or included write capability.
+2. **Archive integrity** — whether all compact personal-archive parts passed the manifest checks.
+3. **Daily5 duplicate check** — whether the proposed tracks were compared against the complete Daily5 history.
+4. **Curation quality** — musical judgment, discovery, sequencing, metadata accuracy, and listening-link quality.
 
-A successful connection is not proof of a complete archive read. A complete archive read is not proof of a correct duplicate check. Neither is a measure of curation quality.
+A successful connection is not proof of a complete archive read. Archive integrity is not a duplicate check. None of these measures curation quality.
 
-## 2. Required first step: repository and rules access
+## 2. Required files
 
 Before taste analysis or playlist creation:
 
-- Retrieve `AGENTS.md` and read it in full.
-- Retrieve `Playlist Rules/PLAYLIST_RULES.md` and read it in full.
-- Retrieve this protocol and `Personal Archive/Gemini Upload/manifest.json`.
+- Retrieve \`AGENTS.md\` and read it in full.
+- Retrieve \`Playlist Rules/PLAYLIST_RULES.md\` and read it in full.
+- Retrieve this protocol and \`Personal Archive/Gemini Upload/manifest.json\`.
 - Retrieve all eight compact archive JSON files listed in the manifest.
-- Retrieve `Daily5/data/playlists.json` separately when checking Daily5 publication history.
-- Do not treat a search excerpt, partial preview, filename listing, or a successful repository connection as having read a file in full.
+- Retrieve the complete \`Daily5/data/playlists.json\` separately for the Daily5 duplicate check.
+- Do not treat a search excerpt, partial preview, filename listing, or successful repository connection as having read a file in full.
 - State explicitly if any file is missing, truncated, inaccessible, or only partially parsed.
 
-The canonical source archive remains `Personal Archive/playlist-archive.json`. The compact parts are a portable verification/read package, not a replacement source of truth. The website history at `Daily5/data/playlists.json` is a separate dataset and must never be merged into the personal archive.
+The canonical personal archive remains \`Personal Archive/playlist-archive.json\`. The compact parts are a portable verification/read package, not a replacement source of truth. The website history at \`Daily5/data/playlists.json\` is a separate dataset and must never be merged into the personal archive.
 
-## 3. Mandatory archive integrity checks
+## 3. Personal archive integrity
 
-Use the manifest as the expected inventory. For each part:
+Use the manifest as the expected inventory. For each of the eight compact parts:
 
 1. Confirm the exact filename and part number.
 2. Retrieve the complete file, not a snippet.
-3. Verify its Git blob SHA-1 against `git_blob_sha1`. This is the Git object ID for the exact file contents, not a claim of a SHA-256 checksum.
+3. Verify its Git blob SHA-1 against \`git_blob_sha1\`. This is the Git object ID for the exact file contents, not a claim of a SHA-256 checksum.
 4. Parse the entire file as JSON.
-5. Confirm `source_sha`, `total_playlists`, `part`, and `playlist_count` match the manifest.
-6. Count the playlist objects and the track entries in their `tracks` arrays; compare both counts with the manifest.
-7. Confirm all eight parts are present exactly once, their playlist counts sum to 386, and their track-entry counts sum to 9,679.
+5. Confirm the part metadata and playlist/track counts match the manifest.
+6. Confirm all eight parts are present exactly once and their totals match the manifest.
 
 A pass requires all eight parts to pass. If the environment cannot compute or verify Git blob IDs, report that checksum verification was not performed; do not silently mark it passed. If any count differs, stop and report the discrepancy.
 
-The manifest is tied to the canonical archive's Git blob SHA. If the canonical archive changes, the compact package and manifest must be regenerated and revalidated before they are used as a complete snapshot.
+The personal archive is used to understand the user's taste and discover meaningful musical connections. **It is not a duplicate blacklist.** Do not compare candidate tracks against the personal archive, run an archive duplicate audit, or require a dedupe index. A track's presence in the personal archive is not a reason to exclude it.
 
-## 4. Duplicate checking
+## 4. Daily5 duplicate checking — the only duplicate ban
 
-For every proposed Daily5 track, check against:
+For every proposed Daily5 edition:
 
-- all 9,679 track entries in the complete personal archive snapshot; and
-- every track in the existing `Daily5/data/playlists.json` publication history.
+- Retrieve and parse the complete, current \`Daily5/data/playlists.json\`.
+- Compare every proposed track against every track in that file, across all historical, scheduled, and published editions.
+- Report the number of Daily5 editions and track entries actually loaded.
+- Compare normalized artist/title pairs, not title alone. Normalization may standardize Unicode, case, whitespace, and punctuation, but must preserve meaningful version information.
+- Treat live versions, remixes, edits, demos, remasters, covers, alternate recordings, and featured-artist credits carefully. Do not automatically collapse distinct recordings into one match. Surface uncertain or near matches for human review.
+- Re-fetch the complete history immediately before finalizing or scheduling the five selections.
+- If the history cannot be fetched or parsed completely, report **Daily5 duplicate check incomplete** and do not claim the proposal is repeat-free.
 
-The comparison must be programmatic and must report the number of archive entries and Daily5 entries actually loaded. Compare normalized artist/title pairs, not title alone. Normalization may standardize Unicode, case, whitespace, and punctuation, but must not erase meaningful version information.
-
-Treat live versions, remixes, edits, demos, remasters, covers, alternate recordings, and featured-artist credits carefully. Do not automatically collapse distinct recordings into one match. Surface uncertain or near matches for human review.
-
-A manual skim, partial archive read, title-only search, or unverified model assertion is not a complete duplicate check. If a deterministic comparison cannot be run, report **duplicate check incomplete** and list the limitation. Never claim that a proposal is duplicate-free unless both datasets were fully loaded and compared.
+A manual skim, partial history read, title-only search, or unverified model assertion is not a complete Daily5 duplicate check. No personal-archive comparison is required or permitted as part of this check.
 
 ## 5. Required curator report
 
-Include a short verification report with:
+Include a short report with:
 
 - Repository access: pass / partial / fail; files retrieved in full; read/write capability known or unknown.
-- Rules: whether `AGENTS.md` and `PLAYLIST_RULES.md` were read in full.
-- Archive integrity: parts passed out of 8; playlists and track entries counted; checksum status.
+- Rules: whether \`AGENTS.md\` and \`PLAYLIST_RULES.md\` were read in full.
+- Personal archive integrity: parts passed out of 8; playlist and track totals; checksum status.
 - Daily5 history: number of editions and track entries loaded.
-- Duplicate check: complete / incomplete; method; exact matches and possible matches.
+- Daily5 duplicate check: complete / incomplete; method; exact matches and possible matches.
 - Curation: assessed separately from access and verification.
 
 Do not use a single overall "verified" or "complete" label to hide a failure in one of these dimensions.
 
 ## 6. Publishing boundary
 
-Curators may prepare proposals and supporting evidence. Passing this protocol does not itself grant permission to publish, modify repository files, or change the personal archive. Publishing must remain an explicit, separately authorized action by the user or designated publisher. Never modify the canonical personal archive unless the user explicitly requests an archive edit.
+Curators may prepare proposals and supporting evidence. Passing this protocol does not itself grant permission to publish, schedule, modify repository files, or change the personal archive. Scheduling or publishing requires the user's explicit authorization. Never modify the canonical personal archive unless the user explicitly requests an archive edit.

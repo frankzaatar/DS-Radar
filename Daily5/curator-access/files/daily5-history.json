@@ -18,7 +18,7 @@
           "artist": "Talk Talk",
           "year": 1991,
           "genre": "Art rock / post-rock",
-          "why": "The patient build, open spaces and finely shifting textures make this a particularly good fit for your adventurous side. It takes its time, but every small change feels purposeful.",
+          "why": "The opening track on Laughing Stock feels less like a band playing a song than a small weather system finding its shape. A few piano chords, a circling guitar figure and soft, heartbeat-steady drums leave enormous space around Mark Hollis’s voice; the organ seems to appear out of the air and disappear again. After Talk Talk’s glossy pop years, this is music built from patience, restraint and the quiet drama of tiny changes.",
           "spotify_url": "https://open.spotify.com/track/3MSXyJUuFs9SZ7K5hd54nA",
           "youtube_url": "https://www.youtube.com/results?search_query=Talk+Talk+New+Grass+official+audio",
           "album": "Laughing Stock",
@@ -31,7 +31,7 @@
           "artist": "Lhasa de Sela",
           "year": 2003,
           "genre": "Folk / world",
-          "why": "A turn away from electronics and alternative rock, chosen for its emotional directness, unusual atmosphere and the way it quietly draws you in.",
+          "why": "Lhasa sings this in English, almost as if she’s telling the story to herself while the road keeps moving. Handclaps tick underneath a droning keyboard, then Ibrahim Maalouf’s trumpet slowly rises into view, giving the song its strange, far-horizon glow. The arrangement gathers momentum without ever turning into a conventional crescendo; by the time the trumpet opens out, the journey has become the whole point.",
           "spotify_url": "https://open.spotify.com/track/32MoeMOabjFd92XBhrhCgM",
           "youtube_url": "https://www.youtube.com/watch?v=KnzuUCoUIjU",
           "album": "The Living Road",
@@ -44,7 +44,7 @@
           "artist": "Arooj Aftab",
           "year": 2021,
           "genre": "Contemporary ghazal / jazz",
-          "why": "A beautiful meeting of ghazal phrasing and restrained contemporary jazz. Its understatement and spacious arrangement make the song feel intimate without becoming slight.",
+          "why": "Aftab sets an Urdu ghazal in a space that feels suspended between a late-night jazz room and somewhere much older. Her voice stays close and unhurried while Gyan Riley’s guitar, Maeve Gilchrist’s harp, Nadje Noordhuis’s flugelhorn and Shahzad Ismaily’s synth leave delicate traces around it. Nothing competes for the foreground. The result is intimate but never small: a love song whose silences seem to carry as much weight as its melody.",
           "spotify_url": "https://open.spotify.com/track/4lcQHckNMeUkM8jx67j28G",
           "youtube_url": "https://www.youtube.com/watch?v=iRZ98HX1MO8",
           "album": "Vulture Prince",
@@ -57,7 +57,7 @@
           "artist": "Emahoy Tsege Mariam Gebru",
           "year": 1963,
           "genre": "Ethiopian piano / classical",
-          "why": "A tiny piano world of its own: melancholic, melodic and quietly surprising. A good instrumental detour, with a strong sense of place.",
+          "why": "A solo piano piece with the feeling of a folk tune remembered in a dream. Emahoy’s melody skips and turns with an almost conversational freedom, balancing the harmonic language of European classical music with melodic shapes rooted in Ethiopian tradition. The title comes with its own little story: a lone wanderer playing a flute in the mountains, until the animals gather to listen. The piano seems to tell that story without illustrating it.",
           "spotify_url": "https://open.spotify.com/track/5P8UnnGI08TcPqxAD2T84C",
           "youtube_url": "https://www.youtube.com/watch?v=nKU7iz9RYV0",
           "album": "Éthiopiques, Vol. 21: Piano Solo",
@@ -70,7 +70,7 @@
           "artist": "Burial",
           "year": 2007,
           "genre": "UK garage / dubstep",
-          "why": "Burial turns fragmented voices and broken beats into something strangely intimate. The darker textures and restless electronic pulse should sit naturally alongside the leftfield sounds you enjoy.",
+          "why": "A late-night UK garage pulse, but the human voice is the thing that keeps pulling the floor away. Burial chops and pitches Ray J’s R&B vocal from “One Wish” into a yearning, half-remembered refrain, setting it against shuffling, rain-soft percussion and a deep, unsettled bass weight. The fragments sound both intimate and distant—as if a love song is coming through a wall, or from a phone call you can’t quite reconnect.",
           "spotify_url": "https://open.spotify.com/track/55gnBQAhU5rGzLsXTAx2MM",
           "youtube_url": "https://www.youtube.com/results?search_query=Burial+Archangel+official+audio",
           "album": "Untrue",
@@ -79,7 +79,8 @@
           "apple_music_url": "https://music.apple.com/il/song/893175788"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-1"
     },
     {
       "date": "2026-12-25",
@@ -149,7 +150,8 @@
           "artwork_alt": "Q — The Voice Of Q album cover"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-2"
     },
     {
       "date": "2026-12-26",
@@ -214,7 +216,8 @@
           "album": "Mystic"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-3"
     },
     {
       "date": "2026-12-26",
@@ -285,7 +288,8 @@
           "spotify_album_url": "https://open.spotify.com/album/48a3f6QKcnP6Wuo4P96Uvj"
         }
       ],
-      "curator": "ChatGPT"
+      "curator": "ChatGPT",
+      "id": "daily5-3a"
     },
     {
       "date": "2026-12-26",
@@ -358,7 +362,8 @@
           "apple_music_url": "https://music.apple.com/us/song/1154111662"
         }
       ],
-      "curator": "Gemini"
+      "curator": "Gemini",
+      "id": "daily5-4"
     },
     {
       "date": "2026-12-27",
@@ -440,7 +445,8 @@
           "note": "The YouTube Music link is the album; first-release year is listed as 1970, though some catalogues date the single to 1969."
         }
       ],
-      "curator": "Claude"
+      "curator": "Claude",
+      "id": "daily5-5"
     },
     {
       "date": "2026-12-28",
@@ -512,7 +518,304 @@
           "spotify_album_url": "https://open.spotify.com/album/5Dpk8Sxrnri2zLVDUgDyrc"
         }
       ],
-      "curator": "Perplexity"
+      "curator": "Perplexity",
+      "id": "daily5-6"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Daily5 #7 — The voice becomes the instrument",
+      "note": "Tuesday special: five different ways of making the human voice do more than carry lyrics. A wordless melody is reimagined by Björk and strings; a vocoder loop becomes a hypnotic pulse; layered takes grow into a slow electronic crescendo; spoken fragments turn into sound poetry; and a Belfast jazz-punk band lets speech, singing and shouting collide. The archive's Imogen Heap — Hide and Seek — is one starting clue, while its recurring Björk selections lead to a particularly unexpected reinterpretation.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/68800150-51ce-4fc5-9917-83a98736a1b7/full/full/0/default.jpg?attachment_filename=a_chorus_of_singers_1944.5.108.jpg",
+        "alt": "William Hogarth's animated etching of a crowded group singing together, some holding sheet music.",
+        "credit": "William Hogarth, A Chorus of Singers, 1732 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access, CC0",
+        "source": "https://www.nga.gov/artworks/30454-chorus-singers"
+      },
+      "tracks": [
+        {
+          "title": "Gotham Lullaby (feat. Björk With The Brodsky Quartet)",
+          "artist": "Meredith Monk",
+          "year": 2012,
+          "release_date": "2012-02-20",
+          "genre": "Vocal minimalism / chamber music",
+          "why": "A direct bridge from the archive's recurring Björk selections (13 included playlists) into a less expected corner: Björk sings Meredith Monk's wordless composition with the Brodsky Quartet. The voice and strings seem to exchange roles, so the melody feels almost instrumental. This recording was released on Monk Mix in 2012; it is a distinct interpretation, not Monk's original recording.",
+          "spotify_url": "https://open.spotify.com/track/5ZPZazijXuZK4gWuGCWNJn",
+          "apple_music_url": "https://music.apple.com/us/song/503239052",
+          "youtube_url": "https://www.youtube.com/watch?v=fbxBt_BNk1E",
+          "album": "Monk Mix: Remixes & Interpretations of Music by Meredith Monk, Vol. 1"
+        },
+        {
+          "title": "O Superman",
+          "artist": "Laurie Anderson",
+          "year": 1981,
+          "release_date": "1981-10",
+          "genre": "Minimalist electronic / art-pop",
+          "why": "The archive's Imogen Heap — Hide and Seek — is a useful starting point; Anderson takes the processed-voice idea back to its stark early-1980s New York art-pop roots. A repeated vocal phrase, vocoder and delay become the pulse and harmonic fabric, making one human voice sound like a whole electronic ensemble.",
+          "spotify_url": "https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR",
+          "apple_music_url": "https://music.apple.com/us/song/40455526",
+          "youtube_url": "https://www.youtube.com/watch?v=Vkfpi2H8tOE",
+          "album": "Big Science"
+        },
+        {
+          "title": "I Never Learnt To Share",
+          "artist": "James Blake",
+          "year": 2011,
+          "genre": "Post-dubstep / electronic soul",
+          "why": "A different kind of voice-loop composition: several takes of Blake's own voice accumulate into the arrangement, with the beat held back until well into the track. That gradual build connects with the archive's Burial/Four Tet/James Holden side, but the emotional centre is unusually exposed and human. Spotify and Apple links open the album; this is track 4 on the Spotify edition.",
+          "spotify_album_url": "https://open.spotify.com/album/4L9qXAXmnMEIvnvG8xon3F",
+          "apple_music_url": "https://music.apple.com/us/album/james-blake/1440797243",
+          "youtube_url": "https://www.youtube.com/watch?v=b1PYy3fELpY",
+          "album": "James Blake",
+          "note": "The YouTube link is an official live performance; the Spotify and Apple Music links are the studio album."
+        },
+        {
+          "title": "In Future Memory of the Mushroom House",
+          "artist": "Asha Sheshadri",
+          "year": 2026,
+          "release_date": "2026-07-30",
+          "genre": "Sound poetry / musique concrète / spoken word",
+          "why": "The most collage-like entry: a spoken voice doubles into echoes, then loops and changes shape, while field recordings become part of the composition. It moves from narration towards rhythm and texture, a fresh extension of the archive's appetite for sound design and music that sits just outside song form.",
+          "bandcamp_url": "https://regionalbears.bandcamp.com/track/in-future-memory-of-the-mushroom-house",
+          "album": "Will you try to stand by me and look at something beautiful"
+        },
+        {
+          "title": "Haha",
+          "artist": "Robocobra Quartet",
+          "year": 2026,
+          "release_date": "2026-11-13",
+          "genre": "Experimental jazz / post-punk / spoken word",
+          "why": "A lively, funny way out: Chris W Ryan switches between spoken, sung and shouted delivery, with digital alterations threaded through rolling bass, saxophone and distortion. It keeps the voice in constant motion, and the dry humour stops this exploration of vocal technique from becoming solemn.",
+          "bandcamp_url": "https://robocobraquartet.bandcamp.com/track/haha",
+          "apple_music_album_url": "https://music.apple.com/us/album/hundred-pieces/6830766576",
+          "album": "Hundred Pieces",
+          "note": "The Apple Music link opens the 100-track album; Haha is track 23. The Bandcamp link is the exact track."
+        }
+      ],
+      "curator": "ChatGPT",
+      "id": "daily5-7"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Daily5 #8 — Five familiar threads, pulled sideways",
+      "note": "A Stereolab arranger wanders into cinematic pop; Broadcast dissolves into library-music collage; Massive Attack gets a guitar-band rethink; Detroit electronics turn nocturnal; then Scotch Rolex closes with shō drones and shimmering gongs. Five detours connected by transformation rather than genre.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/bb9ab123-9da8-450e-9384-e7bc618e77bd/full/full/0/default.jpg",
+        "alt": "Edmond Lebel's sepia albumen photograph of an unusual collection of musical instruments, including horns, drums, bells and a xylophone",
+        "credit": "Edmond Lebel, Still Life of Musical Instruments, c. 1863 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access, CC0",
+        "source": "https://www.nga.gov/artworks/135199-still-life-musical-instruments"
+      },
+      "tracks": [
+        {
+          "title": "Checking In, Checking Out",
+          "artist": "The High Llamas",
+          "year": 1994,
+          "genre": "Chamber pop / orchestral pop",
+          "why": "Sean O’Hagan was an auxiliary member of Stereolab and supplied orchestral arrangements to their records; Stereolab turns up across five of your included playlists. Here he takes that compositional curiosity into a different, cinematic pop world: clipped guitar, lush harmonies and carefully placed orchestral colour, with a little Beach Boys and film-score sunshine filtered through a distinctly odd British sensibility.",
+          "spotify_album_url": "https://open.spotify.com/album/5MIElFmNmusJre2Ibu3G8R",
+          "youtube_url": "https://www.youtube.com/watch?v=aFwGXNrq_Gw",
+          "amazon_music_url": "https://music.amazon.com/tracks/B073N37X9C",
+          "album": "Gideon Gaye"
+        },
+        {
+          "title": "The Be Colony",
+          "artist": "Broadcast & The Focus Group",
+          "year": 2009,
+          "release_date": "2009-10-26",
+          "genre": "Hauntological psych-pop / sound collage",
+          "why": "Broadcast is a recurring thread in your archive, but this collaboration pushes them into stranger territory. Julian House of The Focus Group folds found sounds and library-music fragments into Broadcast’s dreamy psych-pop; Trish Keenan’s sweet melody sits inside a little haunted-radio world that keeps changing at the edges.",
+          "bandcamp_url": "https://broadcast.bandcamp.com/track/the-be-colony",
+          "apple_music_url": "https://music.apple.com/us/song/330778250",
+          "album": "Broadcast and The Focus Group Investigate Witch Cults of the Radio Age"
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Deep Sea Diver",
+          "year": 2026,
+          "release_date": "2026-07-14",
+          "genre": "Alternative rock / cover",
+          "why": "Massive Attack’s original is already part of your archive; this is a genuinely different recording, not a repeat. Jessica Dobson has said she grew up loving the original and wanted to inhabit its atmosphere, then turns that floating trip-hop classic into a more revved-up, guitar-led alternative reading. It is a useful test of how much a song can change while keeping its emotional centre.",
+          "youtube_url": "https://www.youtube.com/watch?v=M5XuzYvC_nk",
+          "apple_music_url": "https://music.apple.com/us/album/teardrop-single/6777175584",
+          "bandcamp_url": "https://thedeepseadiver.bandcamp.com/album/teardrop",
+          "album": "Teardrop"
+        },
+        {
+          "title": "Dizzy",
+          "artist": "Matthew Dear",
+          "year": 2026,
+          "release_date": "2026-11-11",
+          "genre": "Dark electronic pop / minimal techno",
+          "why": "A direct bridge between two strong archive threads: Depeche Mode and The Chemical Brothers. Dear has remixed the latter, while this new single brings back his darker avant-pop with buzzing riffs and distorted, Depeche-like kicks. The result sits between a nocturnal synth-rock song and a Detroit producer’s tightly controlled club instincts.",
+          "spotify_url": "https://open.spotify.com/track/4mYcrBVBKX6xmWOLDlFOnJ",
+          "apple_music_url": "https://music.apple.com/us/album/dizzy-single/6808384028",
+          "bandcamp_url": "https://matthewdear.bandcamp.com/track/dizzy",
+          "album": "Dizzy"
+        },
+        {
+          "title": "影光楽 Eikouraku",
+          "artist": "Scotch Rolex",
+          "year": 2026,
+          "release_date": "2026-12-03",
+          "genre": "Experimental electronic / electroacoustic",
+          "why": "The left turn. The track’s pounding centre is framed by a tense, droning shō-like ensemble on one side and shimmering gongs on the other; the sections stay distinct, so the percussion’s clang and resonance become part of the composition. Scotch Rolex is usually more maximal and playful, making this austere, rhythm-focused new direction especially intriguing.",
+          "bandcamp_url": "https://svbkvlt.bandcamp.com/track/eikouraku",
+          "album": "崩れた記録 Kuzureta Kiroku"
+        }
+      ],
+      "curator": "ChatGPT",
+      "id": "daily5-8"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Daily5 #9 — Soft machines, slightly off-centre",
+      "note": "Five tracks that keep their emotional centre while the framing drifts: intimate keyboard balladry, Bristol song-form in a haze, Yu Su and Seefeel's dubby guitar-electronics, Vanishing Twin's percussive psych-pop, and a 1968 oscillator primitive that still sounds like the future misremembered.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/e28edc45-db45-4ebe-981c-73fa755dd503/full/full/0/default.jpg",
+        "alt": "Paul Klee's abstract composition of intersecting architectural lines, blocks and bright circles",
+        "credit": "Paul Klee, Baum und Architektur--Rhythmen (Tree and Architecture--Rhythms), 1920 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access (CC0)",
+        "source": "https://www.nga.gov/artworks/130844-baum-und-architektur-rhythmen-tree-and-architecture-rhythms"
+      },
+      "tracks": [
+        {
+          "title": "How long has it been",
+          "artist": "Reckonwrong",
+          "year": 2026,
+          "release_date": "2026-03-25",
+          "genre": "Experimental pop / intimate electronic ballad",
+          "why": "Alex Peringer's debut album gathers intimate ballads and keyboard miniatures. The title track brings that small-scale, slightly unsettled songwriting to the front: a gentle opening that still carries the off-centre instincts of his earlier leftfield electronic work.",
+          "album": "How long has it been?",
+          "youtube_url": "https://www.youtube.com/watch?v=7OLibn63y7A",
+          "bandcamp_album_url": "https://new-year.bandcamp.com/album/how-long-has-it-been"
+        },
+        {
+          "title": "Somewhere Good",
+          "artist": "Tara Clerkin Trio",
+          "year": 2026,
+          "release_date": "2026-03-12",
+          "genre": "Experimental song / dubby psych / art-pop",
+          "why": "A song-shaped piece that leaves plenty of air for dubby haze, unusual textures and slow structural shifts. Its melodic centre remains clear even as the arrangement keeps changing around it, opening the playlist out without abandoning its intimacy.",
+          "album": "Somewhere Good",
+          "spotify_album_url": "https://open.spotify.com/album/4dGGdBotbFZuEYfuTdtFB6",
+          "apple_music_url": "https://music.apple.com/us/album/somewhere-good-single/1878806014",
+          "bandcamp_url": "https://taraclerkintrio.bandcamp.com/track/somewhere-good",
+          "note": "The Spotify link opens the album; the selected track is track 6. The original single appeared March 12, 2026; the album followed June 5."
+        },
+        {
+          "title": "One Place After Another (feat. Seefeel)",
+          "artist": "Yu Su",
+          "year": 2026,
+          "release_date": "2026-04-24",
+          "genre": "Ambient / dub-leaning electronic",
+          "why": "Yu Su's voice is joined by Sarah Peacock's, while Mark Clifford's gauzy guitar brings Seefeel's tactile guitar-electronic language into a warm, hazy drift. It is the edition's clearest meeting point between contemporary production and an older experimental lineage.",
+          "album": "Foundry",
+          "apple_music_url": "https://music.apple.com/us/song/1892129207",
+          "bandcamp_url": "https://yusu.bandcamp.com/track/one-place-after-another-ft-seefeel"
+        },
+        {
+          "title": "Familiar Fruit",
+          "artist": "Vanishing Twin",
+          "year": 2026,
+          "release_date": "2026-10-02",
+          "genre": "Psychedelic pop / experimental",
+          "why": "Vanishing Twin fold psychedelic pop into a more oblique, collage-minded sound world. Valentina Magaletti's percussive presence gives the music a physical, restless edge, while the track's shifting textures keep it connected to the playlist's interest in transformation rather than genre labels.",
+          "album": "Archives",
+          "bandcamp_url": "https://vanishingtwinmusic.bandcamp.com/track/familiar-fruit",
+          "qobuz_album_url": "https://www.qobuz.com/ie-en/album/archives-vanishing-twin/zm2yvwd0zmfpv"
+        },
+        {
+          "title": "Oscillations",
+          "artist": "Silver Apples",
+          "year": 1968,
+          "release_date": "1968-06-01",
+          "genre": "Early electronic / proto-synth",
+          "why": "The historical counterweight: Simeon's oscillators and Danny Taylor's drums reduce the whole idea to a hypnotic, handmade pulse. After the softer contemporary machines earlier in the sequence, this original 1968 recording sounds less like a period piece than a prototype that never stopped pointing forward.",
+          "album": "Silver Apples",
+          "spotify_url": "https://open.spotify.com/track/10iyrkqHdykjmBG9ZuiQKy",
+          "apple_music_url": "https://music.apple.com/us/song/1444073525",
+          "youtube_url": "https://www.youtube.com/watch?v=7HTOmW-fJ_4"
+        }
+      ],
+      "curator": "Grok",
+      "id": "daily5-9"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Daily5 #10 — Familiar circuitry, new detours",
+      "note": "A regular Thursday edition, not a themed special. The route begins with the archive's recurring electronic and alternative threads—Depeche Mode, Radiohead, Beck and Soulwax—but follows them outward through side projects, collaborators and transformations instead of repeating familiar names. Ulver's new breakbeat haze leads into Alan Wilder's Recoil reworking of a glam-rock song; Thom Yorke's Atoms for Peace brings electronic pulse and live players together; Soulwax turn an art-pop song into a euphoric club remix; and Keanu Nelson's new Mad Professor dub closes the loop with a very different kind of rhythmic imagination.",
+      "image": {
+        "url": "https://api.nga.gov/iiif/8d7eff38-fff0-4f9b-9e36-9088b412864e/full/full/0/default.jpg?attachment_filename=the_old_musician_1963.10.162.jpg",
+        "alt": "Édouard Manet's The Old Musician: a seated violinist surrounded by a loosely assembled group of people outdoors.",
+        "credit": "Édouard Manet, The Old Musician, 1862 — National Gallery of Art",
+        "license": "Public domain; National Gallery of Art Open Access",
+        "source": "https://www.nga.gov/artworks/46637-old-musician"
+      },
+      "tracks": [
+        {
+          "title": "Shadows of '96",
+          "artist": "Ulver",
+          "year": 2026,
+          "release_date": "2026-11-25",
+          "genre": "Ambient electronica / breakbeat",
+          "why": "The archive's long-running electronic and alternative threads include Depeche Mode, The Chemical Brothers and Radiohead; Ulver's current reinvention is a fresh route into that territory. Glassy tones and a hesitant organ gradually give way to dusty breakbeats, supple bass and a melody with a blurred, late-night glow. It feels nostalgic without simply looking backwards.",
+          "album": "Neverland II",
+          "bandcamp_url": "https://ulver.bandcamp.com/track/shadows-of-96",
+          "youtube_url": "https://www.youtube.com/watch?v=zhXbPt8lOSY",
+          "note": "First advance single from Neverland II; the album's full digital release is December 31, 2026."
+        },
+        {
+          "title": "Faith Healer",
+          "artist": "Recoil",
+          "year": 1992,
+          "genre": "Industrial electronic rock / glam-rock cover",
+          "why": "A particularly rewarding Depeche Mode side road: Alan Wilder's Recoil project, with Nitzer Ebb's Douglas McCarthy on vocals, turns the Sensational Alex Harvey Band's glam-rock 'Faith Healer' into tense, propulsive electronic rock. The shift in arrangement and atmosphere is the attraction; it is a cover that becomes its own strange machine.",
+          "album": "Bloodline",
+          "youtube_url": "https://www.youtube.com/watch?v=eE5Uqevqk4I",
+          "apple_music_url": "https://music.apple.com/us/song/827823920",
+          "note": "The YouTube link is the official Recoil video. Apple Music links to the 2010 remaster of the original 1992 recording."
+        },
+        {
+          "title": "Default",
+          "artist": "Atoms For Peace",
+          "year": 2012,
+          "release_date": "2012-09-11",
+          "genre": "Electronic / experimental rock",
+          "why": "The Radiohead thread meets the Beck thread through the personnel: Thom Yorke leads Atoms for Peace, Nigel Godrich produces, and Joey Waronker—also a Beck collaborator—plays drums, alongside Flea and Mauro Refosco. The skittering electronic pulse and restless live percussion make the group's electronic-meets-human approach audible rather than theoretical.",
+          "album": "Default / What the Eyeballs Did",
+          "spotify_url": "https://open.spotify.com/track/4SuCydRvxN5EgnC9jvJlQN",
+          "apple_music_url": "https://music.apple.com/us/album/default-what-the-eyeballs-did-single/6786281904",
+          "youtube_url": "https://www.youtube.com/watch?v=yxWBd840E9g"
+        },
+        {
+          "title": "Cliché (Soulwax Remix)",
+          "artist": "Charlotte Adigéry & Bolis Pupul",
+          "year": 2022,
+          "release_date": "2022-07-27",
+          "genre": "Indie dance / electro",
+          "why": "Soulwax is one of the archive's most recurrent names. Rather than another Soulwax original, this is their reworking of Charlotte Adigéry and Bolis Pupul's 'Cliché': a playful, sharply constructed art-pop idea blown into a six-minute, synth-heavy four-to-the-floor rush. The remix changes the track's centre of gravity without losing its cheeky character.",
+          "album": "Cliché (Soulwax Remix) - Single",
+          "spotify_url": "https://open.spotify.com/album/6rsdi2mdgjHpe91LgEXXtZ",
+          "apple_music_url": "https://music.apple.com/us/album/clich%C3%A9-soulwax-remix-single/1632658892",
+          "youtube_url": "https://www.youtube.com/watch?v=jTMNSmGjl64",
+          "bandcamp_url": "https://charlotteandbolis.bandcamp.com/track/clich-soulwax-remix-2"
+        },
+        {
+          "title": "Ngayunya Kungkangku Wangkapayi (Mad Professor Dub 2)",
+          "artist": "Keanu Nelson & Mad Professor",
+          "year": 2026,
+          "release_date": "2026-12-02",
+          "genre": "Luritja song / experimental dub",
+          "why": "The left turn: Luritja artist Keanu Nelson's off-kilter melody meets Yuta Matsumura's DIY production, then Mad Professor stretches it into a dub with analogue tape-delay trails and additional percussion from Black Steel, King Karmz and Joe Ariwa. That leap from Papunya to the Ariwa dub tradition gives the edition a human, rhythmic landing after the electronics.",
+          "album": "Ngayunya Kungkangku Wangkapayi",
+          "bandcamp_url": "https://keanunelson.bandcamp.com/track/ngayunya-kungkangku-wangkapayi-mad-professor-dub-2",
+          "amazon_music_url": "https://music.amazon.com/tracks/B0HT25KLJY",
+          "note": "This is the distinct Mad Professor Dub 2 version, released December 2, 2026—not the original October single mix."
+        }
+      ],
+      "curator": "ChatGPT",
+      "id": "daily5-10"
     }
   ]
 }
