@@ -155,3 +155,8 @@ body[data-page="home"] h1 em { display: inline-block; margin-top: 5px; font-size
   .post-nav-link { min-height:78px; padding:13px 11px; }
   .post-nav-title { font-size:14px; }
 }
+
+
+/* Keep archive card descriptions free of link underlines. */
+.archive-card > a { display: block; text-decoration: none; }
+.archive-card > a p { text-decoration: none; }
