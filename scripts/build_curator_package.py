@@ -3,7 +3,7 @@
 # Rebuild trigger: regenerate after package workflow concurrency fix.
 # Keep generated curator exports synchronized with every source revision.
 # Build runs against the latest main branch before exporting.
-import csv, html, json, re, shutil, subprocess, unicodedata, zipfile
+import html, json, shutil, subprocess, zipfile
 from pathlib import Path
 
 ROOT = Path(".")
@@ -23,15 +23,6 @@ def read_json(path):
 
 def blob_sha(path):
     return subprocess.check_output(["git", "hash-object", str(path)], text=True).strip()
-
-def split_track(value):
-    value = html.unescape(str(value)).strip()
-    return tuple(value.split(" - ", 1)) if " - " in value else ("", value)
-
-def norm(value):
-    value = unicodedata.normalize("NFKC", html.unescape(str(value))).casefold()
-    value = "".join(c for c in unicodedata.normalize("NFKD", value) if not unicodedata.combining(c))
-    return " ".join(re.sub(r"[^\w]+", " ", value, flags=re.UNICODE).split())
 
 def main():
     required = [MANIFEST, ARCHIVE, DAILY5, RULES, PROTOCOL, AGENTS, *PARTS]
@@ -72,14 +63,6 @@ def main():
         raise SystemExit("Compact archive totals do not match manifest")
 
     daily_playlists = daily.get("playlists", [])
-    rows = []
-    for playlist in canonical_playlists:
-        for raw in playlist.get("tracks", []):
-            artist, title = split_track(raw)
-            rows.append(("personal_archive", artist, title))
-    for playlist in daily_playlists:
-        for track in playlist.get("tracks", []):
-            rows.append(("daily5_history", str(track.get("artist", "")), str(track.get("title", ""))))
 
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.iterdir():
@@ -93,13 +76,6 @@ def main():
     archive_out.mkdir()
     for path in PARTS:
         shutil.copy2(path, archive_out / path.name)
-
-    with (OUT / "dedupe-index.tsv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
-        writer.writerow(["source", "artist", "title", "artist_normalized", "title_normalized", "match_key"])
-        for source, artist, title in rows:
-            an, tn = norm(artist), norm(title)
-            writer.writerow([source, artist, title, an, tn, an + "||" + tn])
 
     package_manifest = {
         "package": "My Music Radar curator package",
@@ -116,11 +92,6 @@ def main():
             "track_entry_count": sum(len(p.get("tracks", [])) for p in daily_playlists),
             "git_blob_sha1": blob_sha(DAILY5),
         },
-        "dedupe_index": {
-            "file": "dedupe-index.tsv", "entries": len(rows),
-            "normalization": "Unicode NFKC + casefold + diacritic removal + punctuation/whitespace normalization; version words retained",
-            "note": "Convenience index only. Review candidate matches for recording identity; do not collapse remixes, covers, edits, demos, or live versions automatically.",
-        },
     }
     (OUT / "manifest.json").write_text(json.dumps(package_manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     readme = """# My Music Radar — Curator Package
@@ -136,19 +107,20 @@ Generated automatically from the canonical GitHub repository. GitHub remains the
 ## Archive
 - archive/ contains eight compact JSON parts.
 - daily5-history.json is the separate published Daily5 history.
-- dedupe-index.tsv is a convenience index covering the personal archive and Daily5 history. It is not a substitute for checking track entries or reviewing version ambiguity.
+- The personal archive is a taste-analysis resource, not a duplicate blacklist.
+- Check candidate repeats only against the complete `daily5-history.json` file. No archive-wide dedupe index is generated or required.
 
 ## Verification
 The package is rebuilt only after a GitHub Actions job validates the canonical archive, manifest, all eight part checksums, and playlist/track counts. See manifest.json for the verified snapshot and source commit.
 
-AI curators must read all required rules and archive parts before taste analysis. Report access and duplicate-check limitations honestly. A proposal is not permission to publish.
+AI curators must read all required rules and archive parts before taste analysis. Verify archive integrity separately from checking candidate repeats against Daily5 history. A proposal is not permission to publish or schedule.
 """
     (OUT / "README.md").write_text(readme, encoding="utf-8")
     with zipfile.ZipFile(ROOT / "my-music-radar-curator-package.zip", "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in sorted(OUT.rglob("*")):
             if path.is_file():
                 z.write(path, path.relative_to(ROOT))
-    print(f"Validated {playlist_total} playlists / {track_total} compact tracks; generated {len(rows)} dedupe entries across {len(daily_playlists)} Daily5 editions.")
+    print(f"Validated {playlist_total} personal-archive playlists / {track_total} track entries and {len(daily_playlists)} Daily5 editions; generated curator package without an archive-wide dedupe index.")
 
 if __name__ == "__main__":
     main()
