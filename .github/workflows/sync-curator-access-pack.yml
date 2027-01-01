@@ -76,3 +76,16 @@ jobs:
           else
             echo 'Curator access pack is already current.'
           fi
+
+      - name: Create downloadable curator package
+        run: |
+          set -euo pipefail
+          cd Daily5/curator-access/files
+          zip -qr ../../../curator-package.zip .
+      - name: Upload curator package
+        uses: actions/upload-artifact@v4
+        with:
+          name: curator-package
+          path: curator-package.zip
+          if-no-files-found: error
+          retention-days: 90
