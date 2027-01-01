@@ -51,7 +51,7 @@ jobs:
               filename = pathlib.Path(part['path']).name
               file_path = base / filename
               blob = hashlib.sha1(
-                  b'blob ' + str(file_path.stat().st_size).encode() + b'\\0' + file_path.read_bytes()
+                  b'blob ' + str(file_path.stat().st_size).encode() + b'\0' + file_path.read_bytes()
               ).hexdigest()
               assert blob == part['git_blob_sha1'], f"Git blob checksum mismatch: {filename}"
               data = json.loads(file_path.read_text(encoding='utf-8'))
