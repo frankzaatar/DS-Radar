@@ -816,6 +816,75 @@
       ],
       "curator": "ChatGPT",
       "id": "daily5-10"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Daily5 #11 — Translated by Ear: Gafrurim",
+      "note": "Five songs that travel across borders by way of a familiar musical hook. From Moroccan funk and Thai luk thung to Bollywood disco, Czech soul and Hong Kong dream-pop, each recording takes a Western song or musical idea somewhere distinctly its own. The original recordings span the 1970s to the 1990s; this Tuesday Special is an intentional exception to the usual recent-release requirement.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/OrteliusWorldMap1570.jpg",
+        "alt": "Abraham Ortelius's 1570 world map, Typus Orbis Terrarum",
+        "credit": "Abraham Ortelius, Typus Orbis Terrarum, 1570 — via Wikimedia Commons",
+        "license": "Public domain; Public Domain Mark 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:OrteliusWorldMap1570.jpg"
+      },
+      "tracks": [
+        {
+          "title": "Sid Redad",
+          "artist": "Fadoul",
+          "year": 1971,
+          "genre": "Moroccan funk / Arabic psychedelic funk",
+          "why": "Fadoul takes James Brown's 'Papa's Got a Brand New Bag' to Casablanca and rebuilds it as raw Arabic-language funk. The familiar rhythmic DNA is there, but the vocal phrasing and rough-edged three-piece backing give it a character all its own.",
+          "album": "Al Zman Saib (Habibi Funk 002)",
+          "spotify_url": "https://open.spotify.com/track/4cQKZXBIHEkrtOV6tnL4nS",
+          "bandcamp_url": "https://habibifunkrecords.bandcamp.com/track/sid-redad",
+          "youtube_url": "https://www.youtube.com/results?search_query=Fadoul+Sid+Redad"
+        },
+        {
+          "title": "Kuen Kuen Lueng Lueng",
+          "artist": "Sroeng Santi",
+          "year": 1970,
+          "genre": "Thai luk thung / psychedelic rock",
+          "why": "A Thai luk thung singer borrows the unmistakable riff from Black Sabbath's 'Iron Man', then reshapes the song with new Thai lyrics and a distinctly local rhythmic feel. It is not simply a copy: the collision between heavy-metal guitar and the song's own vocal world is the point.",
+          "album": "Thai! Dai? — The Heavier Side of the Luk Thung Underground",
+          "spotify_url": "https://open.spotify.com/album/2Mj97bBK1y8BMeTf720mZ1",
+          "youtube_url": "https://www.youtube.com/results?search_query=Sroeng+Santi+Kuen+Kuen+Lueng+Lueng"
+        },
+        {
+          "title": "Auva Auva Koi Yahan Nache",
+          "artist": "Usha Uthup & Bappi Lahiri",
+          "year": 1982,
+          "release_date": "1982-10-12",
+          "genre": "Bollywood disco / Indian pop",
+          "why": "The synth-pop hook of The Buggles' 'Video Killed the Radio Star' is recast as exuberant Bollywood disco. Usha Uthup's unmistakable voice and Bappi Lahiri's production turn the borrowed musical idea into something bigger, brighter and unmistakably cinematic. This is best described as an uncredited interpolation rather than a formal cover.",
+          "album": "Disco Dancer (Original Motion Picture Soundtrack)",
+          "youtube_url": "https://www.youtube.com/watch?v=3vylXQbEULQ",
+          "apple_music_url": "https://www.saregama.com/song/auva-auva-koi-yahan-nache_26813"
+        },
+        {
+          "title": "Lásko, voníš deštěm",
+          "artist": "Marie Rottrová",
+          "year": 1980,
+          "genre": "Czech pop / orchestral soul",
+          "why": "Black Sabbath's 'She's Gone' becomes a Czech-language soul ballad, with new lyrics by Jaromír Nohavica and Marie Rottrová's expressive, unhurried delivery. The transformation is striking: the original's hard-rock melancholy is recast as something warm, orchestral and deeply melodic.",
+          "album": "12× Marie Rottrová",
+          "youtube_url": "https://www.youtube.com/watch?v=1LaAMX_u4iI",
+          "spotify_url": "https://open.spotify.com/search/L%C3%A1sko%2C%20von%C3%AD%C5%A1%20de%C5%A1t%C4%9Bm%20Marie%20Rottrov%C3%A1"
+        },
+        {
+          "title": "胡思亂想",
+          "artist": "Faye Wong",
+          "year": 1994,
+          "genre": "Cantonese dream-pop / alternative pop",
+          "why": "The title track of Faye Wong's 1994 album reimagines Cocteau Twins' 'Bluebeard' in Cantonese. Elizabeth Fraser, Robin Guthrie and Simon Raymonde are credited as composers, while Wong's vocal and the new-language setting shift the song into a different emotional register without losing its dream-pop atmosphere.",
+          "album": "胡思亂想",
+          "spotify_url": "https://open.spotify.com/album/2JkAgriVRoNJ2vv4ZWfm2R",
+          "apple_music_url": "https://music.apple.com/us/song/1443296216",
+          "youtube_url": "https://www.youtube.com/results?search_query=Faye+Wong+%E8%83%A1%E6%80%9D%E4%BA%82%E6%83%B3"
+        }
+      ],
+      "curator": "Gemini",
+      "id": "daily5-11"
     }
   ]
 }
